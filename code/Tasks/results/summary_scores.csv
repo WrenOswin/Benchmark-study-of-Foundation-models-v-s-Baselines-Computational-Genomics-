@@ -1,0 +1,361 @@
+dataset,variant,model,version,kind,value,task,higher_better
+hao-pbmc,geneformer,geneformer,as-is,foundation,0.6017089153969006,Integration,True
+hao-pbmc,geneformer_pca50,geneformer,pca50,foundation,0.59241551340685,Integration,True
+hao-pbmc,geneformer_pca50_harmony,geneformer,pca50+harmony,foundation,0.6669341298028155,Integration,True
+hao-pbmc,hvg_pca,hvg_pca,as-is,baseline,0.6275679200134373,Integration,True
+hao-pbmc,hvg_pca_harmony,hvg_pca_harmony,as-is,baseline,0.691253461977956,Integration,True
+hao-pbmc,scdreamer,scdreamer,as-is,baseline,0.7280767930276493,Integration,True
+hao-pbmc,scgpt,scgpt,as-is,foundation,0.6053727283033472,Integration,True
+hao-pbmc,scgpt_pca50,scgpt,pca50,foundation,0.6036998469005286,Integration,True
+hao-pbmc,scgpt_pca50_harmony,scgpt,pca50+harmony,foundation,0.6714912806959732,Integration,True
+hao-pbmc,scimilarity,scimilarity,as-is,foundation,0.6769526397270174,Integration,True
+hao-pbmc,scimilarity_pca50,scimilarity,pca50,foundation,0.6779148051266047,Integration,True
+hao-pbmc,scimilarity_pca50_harmony,scimilarity,pca50+harmony,foundation,0.7098957733634811,Integration,True
+hao-pbmc,scvi,scvi,as-is,baseline,0.6548128137092151,Integration,True
+hao-pbmc,tahoe_x1,tahoe_x1,as-is,foundation,0.6118916780901864,Integration,True
+hao-pbmc,tahoe_x1_pca50,tahoe_x1,pca50,foundation,0.6113369259921146,Integration,True
+hao-pbmc,tahoe_x1_pca50_harmony,tahoe_x1,pca50+harmony,foundation,0.6881618866011875,Integration,True
+hao-pbmc,transcriptformer,transcriptformer,as-is,foundation,0.6064412237464574,Integration,True
+hao-pbmc,transcriptformer_pca50,transcriptformer,pca50,foundation,0.5932037069141242,Integration,True
+hao-pbmc,transcriptformer_pca50_harmony,transcriptformer,pca50+harmony,foundation,0.6527185946940306,Integration,True
+hao-pbmc,uce,uce,as-is,foundation,0.6040493208070599,Integration,True
+hao-pbmc,uce_pca50,uce,pca50,foundation,0.6377220958869761,Integration,True
+hao-pbmc,uce_pca50_harmony,uce,pca50+harmony,foundation,0.6757960228766219,Integration,True
+heart-atlas,geneformer,geneformer,as-is,foundation,0.5277090379162821,Integration,True
+heart-atlas,geneformer_pca50,geneformer,pca50,foundation,0.5330182955235339,Integration,True
+heart-atlas,geneformer_pca50_harmony,geneformer,pca50+harmony,foundation,0.5450497751271495,Integration,True
+heart-atlas,hvg_pca,hvg_pca,as-is,baseline,0.6243048288833941,Integration,True
+heart-atlas,hvg_pca_harmony,hvg_pca_harmony,as-is,baseline,0.6562820478179685,Integration,True
+heart-atlas,scdreamer,scdreamer,as-is,baseline,0.729622644413649,Integration,True
+heart-atlas,scgpt,scgpt,as-is,foundation,0.6006007030184216,Integration,True
+heart-atlas,scgpt_pca50,scgpt,pca50,foundation,0.6018559079308093,Integration,True
+heart-atlas,scgpt_pca50_harmony,scgpt,pca50+harmony,foundation,0.6444613662930504,Integration,True
+heart-atlas,scimilarity,scimilarity,as-is,foundation,0.6334944345714915,Integration,True
+heart-atlas,scimilarity_pca50,scimilarity,pca50,foundation,0.6399142656869092,Integration,True
+heart-atlas,scimilarity_pca50_harmony,scimilarity,pca50+harmony,foundation,0.6318603637326368,Integration,True
+heart-atlas,scvi,scvi,as-is,baseline,0.6407927521465101,Integration,True
+heart-atlas,tahoe_x1,tahoe_x1,as-is,foundation,0.6191425881971054,Integration,True
+heart-atlas,tahoe_x1_pca50,tahoe_x1,pca50,foundation,0.6040832769095483,Integration,True
+heart-atlas,tahoe_x1_pca50_harmony,tahoe_x1,pca50+harmony,foundation,0.6618251809759643,Integration,True
+heart-atlas,transcriptformer,transcriptformer,as-is,foundation,0.5509255242242186,Integration,True
+heart-atlas,transcriptformer_pca50,transcriptformer,pca50,foundation,0.5519284193699198,Integration,True
+heart-atlas,transcriptformer_pca50_harmony,transcriptformer,pca50+harmony,foundation,0.5724401526138649,Integration,True
+heart-atlas,uce,uce,as-is,foundation,0.6174241196404947,Integration,True
+heart-atlas,uce_pca50,uce,pca50,foundation,0.6165074177389315,Integration,True
+heart-atlas,uce_pca50_harmony,uce,pca50+harmony,foundation,0.6666876723354964,Integration,True
+immune-all-human,geneformer,geneformer,as-is,foundation,0.5501842485459167,Integration,True
+immune-all-human,geneformer_pca50,geneformer,pca50,foundation,0.5481928758961736,Integration,True
+immune-all-human,geneformer_pca50_harmony,geneformer,pca50+harmony,foundation,0.5875886360640684,Integration,True
+immune-all-human,hvg_pca,hvg_pca,as-is,baseline,0.5881814666627256,Integration,True
+immune-all-human,hvg_pca_harmony,hvg_pca_harmony,as-is,baseline,0.6270220007799843,Integration,True
+immune-all-human,scdreamer,scdreamer,as-is,baseline,0.6775962423982456,Integration,True
+immune-all-human,scgpt,scgpt,as-is,foundation,0.5846442737034863,Integration,True
+immune-all-human,scgpt_pca50,scgpt,pca50,foundation,0.5859968471347146,Integration,True
+immune-all-human,scgpt_pca50_harmony,scgpt,pca50+harmony,foundation,0.6602178883837356,Integration,True
+immune-all-human,scimilarity,scimilarity,as-is,foundation,0.6377042510105855,Integration,True
+immune-all-human,scimilarity_pca50,scimilarity,pca50,foundation,0.637620773831201,Integration,True
+immune-all-human,scimilarity_pca50_harmony,scimilarity,pca50+harmony,foundation,0.6364114795163306,Integration,True
+immune-all-human,scvi,scvi,as-is,baseline,0.6353768329260134,Integration,True
+immune-all-human,tahoe_x1,tahoe_x1,as-is,foundation,0.5525106917650819,Integration,True
+immune-all-human,tahoe_x1_pca50,tahoe_x1,pca50,foundation,0.555715513995812,Integration,True
+immune-all-human,tahoe_x1_pca50_harmony,tahoe_x1,pca50+harmony,foundation,0.6434560356090279,Integration,True
+immune-all-human,transcriptformer,transcriptformer,as-is,foundation,0.5597198556885452,Integration,True
+immune-all-human,transcriptformer_pca50,transcriptformer,pca50,foundation,0.5550826643977367,Integration,True
+immune-all-human,transcriptformer_pca50_harmony,transcriptformer,pca50+harmony,foundation,0.5944735674644265,Integration,True
+immune-all-human,uce,uce,as-is,foundation,0.5880612144193222,Integration,True
+immune-all-human,uce_pca50,uce,pca50,foundation,0.5886505916722315,Integration,True
+immune-all-human,uce_pca50_harmony,uce,pca50+harmony,foundation,0.65542621216521,Integration,True
+hao-pbmc,geneformer,geneformer,as-is,foundation,0.768984875789985,Transfer kNN,True
+hao-pbmc,geneformer_pca50,geneformer,pca50,foundation,0.7578663404393952,Transfer kNN,True
+hao-pbmc,geneformer_pca50_harmony,geneformer,pca50+harmony,foundation,0.7703489782262415,Transfer kNN,True
+hao-pbmc,hvg_pca,hvg_pca,as-is,baseline,0.8272697167356772,Transfer kNN,True
+hao-pbmc,hvg_pca_harmony,hvg_pca_harmony,as-is,baseline,0.8076532586954567,Transfer kNN,True
+hao-pbmc,scdreamer,scdreamer,as-is,baseline,0.8690118437348472,Transfer kNN,True
+hao-pbmc,scgpt,scgpt,as-is,foundation,0.70456850519513,Transfer kNN,True
+hao-pbmc,scgpt_pca50,scgpt,pca50,foundation,0.7005388093615562,Transfer kNN,True
+hao-pbmc,scgpt_pca50_harmony,scgpt,pca50+harmony,foundation,0.695258334101578,Transfer kNN,True
+hao-pbmc,scimilarity,scimilarity,as-is,foundation,0.851430084718438,Transfer kNN,True
+hao-pbmc,scimilarity_pca50,scimilarity,pca50,foundation,0.851430084718438,Transfer kNN,True
+hao-pbmc,scimilarity_pca50_harmony,scimilarity,pca50+harmony,foundation,0.8368683486885683,Transfer kNN,True
+hao-pbmc,scvi,scvi,as-is,baseline,0.8558298922971272,Transfer kNN,True
+hao-pbmc,tahoe_x1,tahoe_x1,as-is,foundation,0.8567094103546088,Transfer kNN,True
+hao-pbmc,tahoe_x1_pca50,tahoe_x1,pca50,foundation,0.8451061151662785,Transfer kNN,True
+hao-pbmc,tahoe_x1_pca50_harmony,tahoe_x1,pca50+harmony,foundation,0.8527042654687126,Transfer kNN,True
+hao-pbmc,transcriptformer,transcriptformer,as-is,foundation,0.8133425431836394,Transfer kNN,True
+hao-pbmc,transcriptformer_pca50,transcriptformer,pca50,foundation,0.7935501262265415,Transfer kNN,True
+hao-pbmc,transcriptformer_pca50_harmony,transcriptformer,pca50+harmony,foundation,0.7875889358812406,Transfer kNN,True
+hao-pbmc,uce,uce,as-is,foundation,0.8453243158659913,Transfer kNN,True
+hao-pbmc,uce_pca50,uce,pca50,foundation,0.8295531858557953,Transfer kNN,True
+hao-pbmc,uce_pca50_harmony,uce,pca50+harmony,foundation,0.8202835935338382,Transfer kNN,True
+heart-atlas,geneformer,geneformer,as-is,foundation,0.9302233879407691,Transfer kNN,True
+heart-atlas,geneformer_pca50,geneformer,pca50,foundation,0.9171792416489203,Transfer kNN,True
+heart-atlas,geneformer_pca50_harmony,geneformer,pca50+harmony,foundation,0.8960252908095555,Transfer kNN,True
+heart-atlas,hvg_pca,hvg_pca,as-is,baseline,0.9653390557919396,Transfer kNN,True
+heart-atlas,hvg_pca_harmony,hvg_pca_harmony,as-is,baseline,0.9428010933620824,Transfer kNN,True
+heart-atlas,scdreamer,scdreamer,as-is,baseline,0.9616402490407493,Transfer kNN,True
+heart-atlas,scgpt,scgpt,as-is,foundation,0.9368842922195557,Transfer kNN,True
+heart-atlas,scgpt_pca50,scgpt,pca50,foundation,0.9337883583516319,Transfer kNN,True
+heart-atlas,scgpt_pca50_harmony,scgpt,pca50+harmony,foundation,0.9310092333566456,Transfer kNN,True
+heart-atlas,scimilarity,scimilarity,as-is,foundation,0.9389203700803866,Transfer kNN,True
+heart-atlas,scimilarity_pca50,scimilarity,pca50,foundation,0.9389203700803866,Transfer kNN,True
+heart-atlas,scimilarity_pca50_harmony,scimilarity,pca50+harmony,foundation,0.9277268351950078,Transfer kNN,True
+heart-atlas,scvi,scvi,as-is,baseline,0.9628623194201006,Transfer kNN,True
+heart-atlas,tahoe_x1,tahoe_x1,as-is,foundation,0.9663102033017034,Transfer kNN,True
+heart-atlas,tahoe_x1_pca50,tahoe_x1,pca50,foundation,0.9633209938715451,Transfer kNN,True
+heart-atlas,tahoe_x1_pca50_harmony,tahoe_x1,pca50+harmony,foundation,0.9594362638130902,Transfer kNN,True
+heart-atlas,transcriptformer,transcriptformer,as-is,foundation,0.9575816673359169,Transfer kNN,True
+heart-atlas,transcriptformer_pca50,transcriptformer,pca50,foundation,0.9569501711974068,Transfer kNN,True
+heart-atlas,transcriptformer_pca50_harmony,transcriptformer,pca50+harmony,foundation,0.9428468209458846,Transfer kNN,True
+heart-atlas,uce,uce,as-is,foundation,0.950279492207979,Transfer kNN,True
+heart-atlas,uce_pca50,uce,pca50,foundation,0.9510831232006738,Transfer kNN,True
+heart-atlas,uce_pca50_harmony,uce,pca50+harmony,foundation,0.9343645243896948,Transfer kNN,True
+immune-all-human,geneformer,geneformer,as-is,foundation,0.7208888130429054,Transfer kNN,True
+immune-all-human,geneformer_pca50,geneformer,pca50,foundation,0.7096239093141465,Transfer kNN,True
+immune-all-human,geneformer_pca50_harmony,geneformer,pca50+harmony,foundation,0.6232307047790479,Transfer kNN,True
+immune-all-human,hvg_pca,hvg_pca,as-is,baseline,0.7556936082235898,Transfer kNN,True
+immune-all-human,hvg_pca_harmony,hvg_pca_harmony,as-is,baseline,0.7115178335593983,Transfer kNN,True
+immune-all-human,scdreamer,scdreamer,as-is,baseline,0.8110047456202534,Transfer kNN,True
+immune-all-human,scgpt,scgpt,as-is,foundation,0.7950693852050817,Transfer kNN,True
+immune-all-human,scgpt_pca50,scgpt,pca50,foundation,0.7941692302846041,Transfer kNN,True
+immune-all-human,scgpt_pca50_harmony,scgpt,pca50+harmony,foundation,0.7755905261598232,Transfer kNN,True
+immune-all-human,scimilarity,scimilarity,as-is,foundation,0.832517504388407,Transfer kNN,True
+immune-all-human,scimilarity_pca50,scimilarity,pca50,foundation,0.8325385750957504,Transfer kNN,True
+immune-all-human,scimilarity_pca50_harmony,scimilarity,pca50+harmony,foundation,0.7674977092018589,Transfer kNN,True
+immune-all-human,scvi,scvi,as-is,baseline,0.7941560457932583,Transfer kNN,True
+immune-all-human,tahoe_x1,tahoe_x1,as-is,foundation,0.8248862217807437,Transfer kNN,True
+immune-all-human,tahoe_x1_pca50,tahoe_x1,pca50,foundation,0.776558173866944,Transfer kNN,True
+immune-all-human,tahoe_x1_pca50_harmony,tahoe_x1,pca50+harmony,foundation,0.7673386096323576,Transfer kNN,True
+immune-all-human,transcriptformer,transcriptformer,as-is,foundation,0.679022456532533,Transfer kNN,True
+immune-all-human,transcriptformer_pca50,transcriptformer,pca50,foundation,0.6922503920518219,Transfer kNN,True
+immune-all-human,transcriptformer_pca50_harmony,transcriptformer,pca50+harmony,foundation,0.6543538021464906,Transfer kNN,True
+immune-all-human,uce,uce,as-is,foundation,0.8315344300707516,Transfer kNN,True
+immune-all-human,uce_pca50,uce,pca50,foundation,0.8242367494484762,Transfer kNN,True
+immune-all-human,uce_pca50_harmony,uce,pca50+harmony,foundation,0.8060286308359847,Transfer kNN,True
+hao-pbmc,geneformer,geneformer,as-is,foundation,0.8668919037371056,Transfer LogReg,True
+hao-pbmc,geneformer_pca50,geneformer,pca50,foundation,0.835121188325377,Transfer LogReg,True
+hao-pbmc,geneformer_pca50_harmony,geneformer,pca50+harmony,foundation,0.8376953428751216,Transfer LogReg,True
+hao-pbmc,hvg_pca,hvg_pca,as-is,baseline,0.8506351461171465,Transfer LogReg,True
+hao-pbmc,hvg_pca_harmony,hvg_pca_harmony,as-is,baseline,0.8401699667569158,Transfer LogReg,True
+hao-pbmc,scdreamer,scdreamer,as-is,baseline,0.8607383254429681,Transfer LogReg,True
+hao-pbmc,scgpt,scgpt,as-is,foundation,0.8033723297560631,Transfer LogReg,True
+hao-pbmc,scgpt_pca50,scgpt,pca50,foundation,0.765430344576104,Transfer LogReg,True
+hao-pbmc,scgpt_pca50_harmony,scgpt,pca50+harmony,foundation,0.7473545745390188,Transfer LogReg,True
+hao-pbmc,scimilarity,scimilarity,as-is,foundation,0.8583387845955445,Transfer LogReg,True
+hao-pbmc,scimilarity_pca50,scimilarity,pca50,foundation,0.8537764172869962,Transfer LogReg,True
+hao-pbmc,scimilarity_pca50_harmony,scimilarity,pca50+harmony,foundation,0.8518316386590118,Transfer LogReg,True
+hao-pbmc,scvi,scvi,as-is,baseline,0.8811831397710154,Transfer LogReg,True
+hao-pbmc,tahoe_x1,tahoe_x1,as-is,foundation,0.9005291178010534,Transfer LogReg,True
+hao-pbmc,tahoe_x1_pca50,tahoe_x1,pca50,foundation,0.8678790203835997,Transfer LogReg,True
+hao-pbmc,tahoe_x1_pca50_harmony,tahoe_x1,pca50+harmony,foundation,0.8815064138456827,Transfer LogReg,True
+hao-pbmc,transcriptformer,transcriptformer,as-is,foundation,0.8869943153567502,Transfer LogReg,True
+hao-pbmc,transcriptformer_pca50,transcriptformer,pca50,foundation,0.8641054402075066,Transfer LogReg,True
+hao-pbmc,transcriptformer_pca50_harmony,transcriptformer,pca50+harmony,foundation,0.8555222711995071,Transfer LogReg,True
+hao-pbmc,uce,uce,as-is,foundation,0.8513392965792829,Transfer LogReg,True
+hao-pbmc,uce_pca50,uce,pca50,foundation,0.8516011967026158,Transfer LogReg,True
+hao-pbmc,uce_pca50_harmony,uce,pca50+harmony,foundation,0.8470118982154863,Transfer LogReg,True
+heart-atlas,geneformer,geneformer,as-is,foundation,0.9574669151839382,Transfer LogReg,True
+heart-atlas,geneformer_pca50,geneformer,pca50,foundation,0.9406394808815367,Transfer LogReg,True
+heart-atlas,geneformer_pca50_harmony,geneformer,pca50+harmony,foundation,0.9289182448919897,Transfer LogReg,True
+heart-atlas,hvg_pca,hvg_pca,as-is,baseline,0.9592819797304258,Transfer LogReg,True
+heart-atlas,hvg_pca_harmony,hvg_pca_harmony,as-is,baseline,0.9496807820825973,Transfer LogReg,True
+heart-atlas,scdreamer,scdreamer,as-is,baseline,0.948181845446924,Transfer LogReg,True
+heart-atlas,scgpt,scgpt,as-is,foundation,0.9573414094032945,Transfer LogReg,True
+heart-atlas,scgpt_pca50,scgpt,pca50,foundation,0.9457801239385786,Transfer LogReg,True
+heart-atlas,scgpt_pca50_harmony,scgpt,pca50+harmony,foundation,0.9382869852101928,Transfer LogReg,True
+heart-atlas,scimilarity,scimilarity,as-is,foundation,0.9573885561799433,Transfer LogReg,True
+heart-atlas,scimilarity_pca50,scimilarity,pca50,foundation,0.9559106529345623,Transfer LogReg,True
+heart-atlas,scimilarity_pca50_harmony,scimilarity,pca50+harmony,foundation,0.8896089853178123,Transfer LogReg,True
+heart-atlas,scvi,scvi,as-is,baseline,0.9579187826488043,Transfer LogReg,True
+heart-atlas,tahoe_x1,tahoe_x1,as-is,foundation,0.9692263838104666,Transfer LogReg,True
+heart-atlas,tahoe_x1_pca50,tahoe_x1,pca50,foundation,0.9643579762429945,Transfer LogReg,True
+heart-atlas,tahoe_x1_pca50_harmony,tahoe_x1,pca50+harmony,foundation,0.956411148056358,Transfer LogReg,True
+heart-atlas,transcriptformer,transcriptformer,as-is,foundation,0.9645151055072073,Transfer LogReg,True
+heart-atlas,transcriptformer_pca50,transcriptformer,pca50,foundation,0.9577968239760889,Transfer LogReg,True
+heart-atlas,transcriptformer_pca50_harmony,transcriptformer,pca50+harmony,foundation,0.9043294081594504,Transfer LogReg,True
+heart-atlas,uce,uce,as-is,foundation,0.9601104164657647,Transfer LogReg,True
+heart-atlas,uce_pca50,uce,pca50,foundation,0.9455950722422589,Transfer LogReg,True
+heart-atlas,uce_pca50_harmony,uce,pca50+harmony,foundation,0.9248317484263849,Transfer LogReg,True
+immune-all-human,geneformer,geneformer,as-is,foundation,0.6674854387961893,Transfer LogReg,True
+immune-all-human,geneformer_pca50,geneformer,pca50,foundation,0.611515276968724,Transfer LogReg,True
+immune-all-human,geneformer_pca50_harmony,geneformer,pca50+harmony,foundation,0.6224315438827807,Transfer LogReg,True
+immune-all-human,hvg_pca,hvg_pca,as-is,baseline,0.7564868592596145,Transfer LogReg,True
+immune-all-human,hvg_pca_harmony,hvg_pca_harmony,as-is,baseline,0.7322882854348898,Transfer LogReg,True
+immune-all-human,scdreamer,scdreamer,as-is,baseline,0.7906135747578651,Transfer LogReg,True
+immune-all-human,scgpt,scgpt,as-is,foundation,0.7747654485919144,Transfer LogReg,True
+immune-all-human,scgpt_pca50,scgpt,pca50,foundation,0.7166020328779023,Transfer LogReg,True
+immune-all-human,scgpt_pca50_harmony,scgpt,pca50+harmony,foundation,0.7784081981986868,Transfer LogReg,True
+immune-all-human,scimilarity,scimilarity,as-is,foundation,0.7791134965374429,Transfer LogReg,True
+immune-all-human,scimilarity_pca50,scimilarity,pca50,foundation,0.7669356803898698,Transfer LogReg,True
+immune-all-human,scimilarity_pca50_harmony,scimilarity,pca50+harmony,foundation,0.7180780914191287,Transfer LogReg,True
+immune-all-human,scvi,scvi,as-is,baseline,0.7672521580202751,Transfer LogReg,True
+immune-all-human,tahoe_x1,tahoe_x1,as-is,foundation,0.7343120424329767,Transfer LogReg,True
+immune-all-human,tahoe_x1_pca50,tahoe_x1,pca50,foundation,0.6235491371064559,Transfer LogReg,True
+immune-all-human,tahoe_x1_pca50_harmony,tahoe_x1,pca50+harmony,foundation,0.7957123165675426,Transfer LogReg,True
+immune-all-human,transcriptformer,transcriptformer,as-is,foundation,0.709140186062321,Transfer LogReg,True
+immune-all-human,transcriptformer_pca50,transcriptformer,pca50,foundation,0.6546151312190116,Transfer LogReg,True
+immune-all-human,transcriptformer_pca50_harmony,transcriptformer,pca50+harmony,foundation,0.6463166823833213,Transfer LogReg,True
+immune-all-human,uce,uce,as-is,foundation,0.7933033596412492,Transfer LogReg,True
+immune-all-human,uce_pca50,uce,pca50,foundation,0.7427017110914045,Transfer LogReg,True
+immune-all-human,uce_pca50_harmony,uce,pca50+harmony,foundation,0.7984819841620799,Transfer LogReg,True
+hao-pbmc,geneformer,geneformer,as-is,foundation,0.7277958081886663,Novelty,True
+hao-pbmc,geneformer_pca50,geneformer,pca50,foundation,0.7529905570767987,Novelty,True
+hao-pbmc,geneformer_pca50_harmony,geneformer,pca50+harmony,foundation,0.7877263494545967,Novelty,True
+hao-pbmc,hvg_pca,hvg_pca,as-is,baseline,0.5735958714778571,Novelty,True
+hao-pbmc,hvg_pca_harmony,hvg_pca_harmony,as-is,baseline,0.5880779307862436,Novelty,True
+hao-pbmc,scdreamer,scdreamer,as-is,baseline,0.8998584509546241,Novelty,True
+hao-pbmc,scgpt,scgpt,as-is,foundation,0.6067284966525288,Novelty,True
+hao-pbmc,scgpt_pca50,scgpt,pca50,foundation,0.6138858960316514,Novelty,True
+hao-pbmc,scgpt_pca50_harmony,scgpt,pca50+harmony,foundation,0.6362468177320109,Novelty,True
+hao-pbmc,scimilarity,scimilarity,as-is,foundation,0.8174466349335726,Novelty,True
+hao-pbmc,scimilarity_pca50,scimilarity,pca50,foundation,0.8174612768429445,Novelty,True
+hao-pbmc,scimilarity_pca50_harmony,scimilarity,pca50+harmony,foundation,0.8274877671277345,Novelty,True
+hao-pbmc,scvi,scvi,as-is,baseline,0.7939547577612209,Novelty,True
+hao-pbmc,tahoe_x1,tahoe_x1,as-is,foundation,0.7901745977734568,Novelty,True
+hao-pbmc,tahoe_x1_pca50,tahoe_x1,pca50,foundation,0.8011803859434802,Novelty,True
+hao-pbmc,tahoe_x1_pca50_harmony,tahoe_x1,pca50+harmony,foundation,0.8705066799187509,Novelty,True
+hao-pbmc,transcriptformer,transcriptformer,as-is,foundation,0.6706695392739563,Novelty,True
+hao-pbmc,transcriptformer_pca50,transcriptformer,pca50,foundation,0.6790371749750335,Novelty,True
+hao-pbmc,transcriptformer_pca50_harmony,transcriptformer,pca50+harmony,foundation,0.7070390144534384,Novelty,True
+hao-pbmc,uce,uce,as-is,foundation,0.7462836164636423,Novelty,True
+hao-pbmc,uce_pca50,uce,pca50,foundation,0.8225172039685122,Novelty,True
+hao-pbmc,uce_pca50_harmony,uce,pca50+harmony,foundation,0.8196198666201286,Novelty,True
+heart-atlas,geneformer,geneformer,as-is,foundation,0.7345064275172668,Novelty,True
+heart-atlas,geneformer_pca50,geneformer,pca50,foundation,0.8038404451865452,Novelty,True
+heart-atlas,geneformer_pca50_harmony,geneformer,pca50+harmony,foundation,0.8242794692333243,Novelty,True
+heart-atlas,hvg_pca,hvg_pca,as-is,baseline,0.7747681909651593,Novelty,True
+heart-atlas,hvg_pca_harmony,hvg_pca_harmony,as-is,baseline,0.7657412988628762,Novelty,True
+heart-atlas,scdreamer,scdreamer,as-is,baseline,0.9400078315567709,Novelty,True
+heart-atlas,scgpt,scgpt,as-is,foundation,0.8549747672943775,Novelty,True
+heart-atlas,scgpt_pca50,scgpt,pca50,foundation,0.8720016431826729,Novelty,True
+heart-atlas,scgpt_pca50_harmony,scgpt,pca50+harmony,foundation,0.8642294599744151,Novelty,True
+heart-atlas,scimilarity,scimilarity,as-is,foundation,0.870177920706007,Novelty,True
+heart-atlas,scimilarity_pca50,scimilarity,pca50,foundation,0.870180478702888,Novelty,True
+heart-atlas,scimilarity_pca50_harmony,scimilarity,pca50+harmony,foundation,0.8596623493969039,Novelty,True
+heart-atlas,scvi,scvi,as-is,baseline,0.8678968148743418,Novelty,True
+heart-atlas,tahoe_x1,tahoe_x1,as-is,foundation,0.9324330026167243,Novelty,True
+heart-atlas,tahoe_x1_pca50,tahoe_x1,pca50,foundation,0.961729068154174,Novelty,True
+heart-atlas,tahoe_x1_pca50_harmony,tahoe_x1,pca50+harmony,foundation,0.9573296332513308,Novelty,True
+heart-atlas,transcriptformer,transcriptformer,as-is,foundation,0.7402484335760393,Novelty,True
+heart-atlas,transcriptformer_pca50,transcriptformer,pca50,foundation,0.7780342248611416,Novelty,True
+heart-atlas,transcriptformer_pca50_harmony,transcriptformer,pca50+harmony,foundation,0.7585895547019994,Novelty,True
+heart-atlas,uce,uce,as-is,foundation,0.8556903901520629,Novelty,True
+heart-atlas,uce_pca50,uce,pca50,foundation,0.9228856215811488,Novelty,True
+heart-atlas,uce_pca50_harmony,uce,pca50+harmony,foundation,0.9072892434415276,Novelty,True
+immune-all-human,geneformer,geneformer,as-is,foundation,0.7872683353541153,Novelty,True
+immune-all-human,geneformer_pca50,geneformer,pca50,foundation,0.8114551080983476,Novelty,True
+immune-all-human,geneformer_pca50_harmony,geneformer,pca50+harmony,foundation,0.7880951555207676,Novelty,True
+immune-all-human,hvg_pca,hvg_pca,as-is,baseline,0.6750603395033419,Novelty,True
+immune-all-human,hvg_pca_harmony,hvg_pca_harmony,as-is,baseline,0.6716157141509775,Novelty,True
+immune-all-human,scdreamer,scdreamer,as-is,baseline,0.7950353280202971,Novelty,True
+immune-all-human,scgpt,scgpt,as-is,foundation,0.7437296085373626,Novelty,True
+immune-all-human,scgpt_pca50,scgpt,pca50,foundation,0.7497094152997478,Novelty,True
+immune-all-human,scgpt_pca50_harmony,scgpt,pca50+harmony,foundation,0.7577697431810194,Novelty,True
+immune-all-human,scimilarity,scimilarity,as-is,foundation,0.893217156579189,Novelty,True
+immune-all-human,scimilarity_pca50,scimilarity,pca50,foundation,0.893226698782375,Novelty,True
+immune-all-human,scimilarity_pca50_harmony,scimilarity,pca50+harmony,foundation,0.8709620390607642,Novelty,True
+immune-all-human,scvi,scvi,as-is,baseline,0.8864815974874368,Novelty,True
+immune-all-human,tahoe_x1,tahoe_x1,as-is,foundation,0.8966328406703299,Novelty,True
+immune-all-human,tahoe_x1_pca50,tahoe_x1,pca50,foundation,0.9038483520603219,Novelty,True
+immune-all-human,tahoe_x1_pca50_harmony,tahoe_x1,pca50+harmony,foundation,0.7563108150524835,Novelty,True
+immune-all-human,transcriptformer,transcriptformer,as-is,foundation,0.6851369115345831,Novelty,True
+immune-all-human,transcriptformer_pca50,transcriptformer,pca50,foundation,0.6962619140060052,Novelty,True
+immune-all-human,transcriptformer_pca50_harmony,transcriptformer,pca50+harmony,foundation,0.7459976011732963,Novelty,True
+immune-all-human,uce,uce,as-is,foundation,0.7886715041496526,Novelty,True
+immune-all-human,uce_pca50,uce,pca50,foundation,0.8417908982101625,Novelty,True
+immune-all-human,uce_pca50_harmony,uce,pca50+harmony,foundation,0.7275261768470905,Novelty,True
+hao-pbmc,geneformer,geneformer,as-is,foundation,0.6824657167432882,Retrieval,True
+hao-pbmc,geneformer_pca50,geneformer,pca50,foundation,0.6620460004556968,Retrieval,True
+hao-pbmc,geneformer_pca50_harmony,geneformer,pca50+harmony,foundation,0.6746711896415587,Retrieval,True
+hao-pbmc,hvg_pca,hvg_pca,as-is,baseline,0.7464449610002353,Retrieval,True
+hao-pbmc,hvg_pca_harmony,hvg_pca_harmony,as-is,baseline,0.745990013953104,Retrieval,True
+hao-pbmc,scdreamer,scdreamer,as-is,baseline,0.7810325876975572,Retrieval,True
+hao-pbmc,scgpt,scgpt,as-is,foundation,0.596964745867162,Retrieval,True
+hao-pbmc,scgpt_pca50,scgpt,pca50,foundation,0.5985402859205591,Retrieval,True
+hao-pbmc,scgpt_pca50_harmony,scgpt,pca50+harmony,foundation,0.5998543406793918,Retrieval,True
+hao-pbmc,scimilarity,scimilarity,as-is,foundation,0.7585104262683352,Retrieval,True
+hao-pbmc,scimilarity_pca50,scimilarity,pca50,foundation,0.7603286207248631,Retrieval,True
+hao-pbmc,scimilarity_pca50_harmony,scimilarity,pca50+harmony,foundation,0.7537287471197948,Retrieval,True
+hao-pbmc,scvi,scvi,as-is,baseline,0.7601475124107391,Retrieval,True
+hao-pbmc,tahoe_x1,tahoe_x1,as-is,foundation,0.7916016936620716,Retrieval,True
+hao-pbmc,tahoe_x1_pca50,tahoe_x1,pca50,foundation,0.7764370722654745,Retrieval,True
+hao-pbmc,tahoe_x1_pca50_harmony,tahoe_x1,pca50+harmony,foundation,0.7861001926399032,Retrieval,True
+hao-pbmc,transcriptformer,transcriptformer,as-is,foundation,0.7342742392602938,Retrieval,True
+hao-pbmc,transcriptformer_pca50,transcriptformer,pca50,foundation,0.7107105343800373,Retrieval,True
+hao-pbmc,transcriptformer_pca50_harmony,transcriptformer,pca50+harmony,foundation,0.705486555552792,Retrieval,True
+hao-pbmc,uce,uce,as-is,foundation,0.7433304589270707,Retrieval,True
+hao-pbmc,uce_pca50,uce,pca50,foundation,0.7390669287287158,Retrieval,True
+hao-pbmc,uce_pca50_harmony,uce,pca50+harmony,foundation,0.739789571444395,Retrieval,True
+heart-atlas,geneformer,geneformer,as-is,foundation,0.6700430029990647,Retrieval,True
+heart-atlas,geneformer_pca50,geneformer,pca50,foundation,0.6597808006528246,Retrieval,True
+heart-atlas,geneformer_pca50_harmony,geneformer,pca50+harmony,foundation,0.6949978803011129,Retrieval,True
+heart-atlas,hvg_pca,hvg_pca,as-is,baseline,0.8887240710274167,Retrieval,True
+heart-atlas,hvg_pca_harmony,hvg_pca_harmony,as-is,baseline,0.907596061713359,Retrieval,True
+heart-atlas,scdreamer,scdreamer,as-is,baseline,0.8880832165625306,Retrieval,True
+heart-atlas,scgpt,scgpt,as-is,foundation,0.8062368394153968,Retrieval,True
+heart-atlas,scgpt_pca50,scgpt,pca50,foundation,0.8131790337206511,Retrieval,True
+heart-atlas,scgpt_pca50_harmony,scgpt,pca50+harmony,foundation,0.8464773604673949,Retrieval,True
+heart-atlas,scimilarity,scimilarity,as-is,foundation,0.8583555827353714,Retrieval,True
+heart-atlas,scimilarity_pca50,scimilarity,pca50,foundation,0.8684439654808992,Retrieval,True
+heart-atlas,scimilarity_pca50_harmony,scimilarity,pca50+harmony,foundation,0.8172562555159179,Retrieval,True
+heart-atlas,scvi,scvi,as-is,baseline,0.8678138121907888,Retrieval,True
+heart-atlas,tahoe_x1,tahoe_x1,as-is,foundation,0.8551112174808365,Retrieval,True
+heart-atlas,tahoe_x1_pca50,tahoe_x1,pca50,foundation,0.8535311405069225,Retrieval,True
+heart-atlas,tahoe_x1_pca50_harmony,tahoe_x1,pca50+harmony,foundation,0.8862908177946047,Retrieval,True
+heart-atlas,transcriptformer,transcriptformer,as-is,foundation,0.8597318402725854,Retrieval,True
+heart-atlas,transcriptformer_pca50,transcriptformer,pca50,foundation,0.8464313577565924,Retrieval,True
+heart-atlas,transcriptformer_pca50_harmony,transcriptformer,pca50+harmony,foundation,0.82730124765639,Retrieval,True
+heart-atlas,uce,uce,as-is,foundation,0.8576134800187951,Retrieval,True
+heart-atlas,uce_pca50,uce,pca50,foundation,0.8632579372399046,Retrieval,True
+heart-atlas,uce_pca50_harmony,uce,pca50+harmony,foundation,0.854323728928798,Retrieval,True
+immune-all-human,geneformer,geneformer,as-is,foundation,0.7223267096689953,Retrieval,True
+immune-all-human,geneformer_pca50,geneformer,pca50,foundation,0.7081987010228281,Retrieval,True
+immune-all-human,geneformer_pca50_harmony,geneformer,pca50+harmony,foundation,0.7135592338311667,Retrieval,True
+immune-all-human,hvg_pca,hvg_pca,as-is,baseline,0.7003246966599032,Retrieval,True
+immune-all-human,hvg_pca_harmony,hvg_pca_harmony,as-is,baseline,0.6592344730747743,Retrieval,True
+immune-all-human,scdreamer,scdreamer,as-is,baseline,0.7718200470905996,Retrieval,True
+immune-all-human,scgpt,scgpt,as-is,foundation,0.7538379241572695,Retrieval,True
+immune-all-human,scgpt_pca50,scgpt,pca50,foundation,0.7573850625133011,Retrieval,True
+immune-all-human,scgpt_pca50_harmony,scgpt,pca50+harmony,foundation,0.7521540182281898,Retrieval,True
+immune-all-human,scimilarity,scimilarity,as-is,foundation,0.7990864954552185,Retrieval,True
+immune-all-human,scimilarity_pca50,scimilarity,pca50,foundation,0.8017991945350829,Retrieval,True
+immune-all-human,scimilarity_pca50_harmony,scimilarity,pca50+harmony,foundation,0.7704781678737691,Retrieval,True
+immune-all-human,scvi,scvi,as-is,baseline,0.7862324198628844,Retrieval,True
+immune-all-human,tahoe_x1,tahoe_x1,as-is,foundation,0.7967896700741315,Retrieval,True
+immune-all-human,tahoe_x1_pca50,tahoe_x1,pca50,foundation,0.7868483606972497,Retrieval,True
+immune-all-human,tahoe_x1_pca50_harmony,tahoe_x1,pca50+harmony,foundation,0.7809058273450857,Retrieval,True
+immune-all-human,transcriptformer,transcriptformer,as-is,foundation,0.7235016549681419,Retrieval,True
+immune-all-human,transcriptformer_pca50,transcriptformer,pca50,foundation,0.7101506367957888,Retrieval,True
+immune-all-human,transcriptformer_pca50_harmony,transcriptformer,pca50+harmony,foundation,0.701013670855992,Retrieval,True
+immune-all-human,uce,uce,as-is,foundation,0.7841383416359777,Retrieval,True
+immune-all-human,uce_pca50,uce,pca50,foundation,0.7808825073419551,Retrieval,True
+immune-all-human,uce_pca50_harmony,uce,pca50+harmony,foundation,0.7703011920665348,Retrieval,True
+hao-pbmc,geneformer,geneformer,as-is,foundation,0.9042180502974374,Probe,True
+hao-pbmc,hvg_pca,hvg_pca,as-is,baseline,0.8805605967414849,Probe,True
+hao-pbmc,hvg_pca_harmony,hvg_pca_harmony,as-is,baseline,0.8636061960725865,Probe,True
+hao-pbmc,scdreamer,scdreamer,as-is,baseline,0.8681958629548588,Probe,True
+hao-pbmc,scgpt,scgpt,as-is,foundation,0.8387073363620187,Probe,True
+hao-pbmc,scimilarity,scimilarity,as-is,foundation,0.8910247492365558,Probe,True
+hao-pbmc,scvi,scvi,as-is,baseline,0.9060165855096186,Probe,True
+hao-pbmc,tahoe_x1,tahoe_x1,as-is,foundation,0.916761380600902,Probe,True
+hao-pbmc,transcriptformer,transcriptformer,as-is,foundation,0.8920231594467979,Probe,True
+hao-pbmc,uce,uce,as-is,foundation,0.8755634907409003,Probe,True
+heart-atlas,geneformer,geneformer,as-is,foundation,0.9596266031266268,Probe,True
+heart-atlas,hvg_pca,hvg_pca,as-is,baseline,0.9724853794828768,Probe,True
+heart-atlas,hvg_pca_harmony,hvg_pca_harmony,as-is,baseline,0.9648412450320588,Probe,True
+heart-atlas,scdreamer,scdreamer,as-is,baseline,0.958647391788212,Probe,True
+heart-atlas,scgpt,scgpt,as-is,foundation,0.9599658467450086,Probe,True
+heart-atlas,scimilarity,scimilarity,as-is,foundation,0.9622651864334048,Probe,True
+heart-atlas,scvi,scvi,as-is,baseline,0.965947885470934,Probe,True
+heart-atlas,tahoe_x1,tahoe_x1,as-is,foundation,0.9744454796068532,Probe,True
+heart-atlas,transcriptformer,transcriptformer,as-is,foundation,0.9722341040973632,Probe,True
+heart-atlas,uce,uce,as-is,foundation,0.958007033559762,Probe,True
+immune-all-human,geneformer,geneformer,as-is,foundation,0.9289465405787186,Probe,True
+immune-all-human,hvg_pca,hvg_pca,as-is,baseline,0.8244944592873822,Probe,True
+immune-all-human,hvg_pca_harmony,hvg_pca_harmony,as-is,baseline,0.7705379301305715,Probe,True
+immune-all-human,scdreamer,scdreamer,as-is,baseline,0.8591666464742385,Probe,True
+immune-all-human,scgpt,scgpt,as-is,foundation,0.912593672239184,Probe,True
+immune-all-human,scimilarity,scimilarity,as-is,foundation,0.9198282594219144,Probe,True
+immune-all-human,scvi,scvi,as-is,baseline,0.8902385245872261,Probe,True
+immune-all-human,tahoe_x1,tahoe_x1,as-is,foundation,0.9374100659950204,Probe,True
+immune-all-human,transcriptformer,transcriptformer,as-is,foundation,0.9291595500744396,Probe,True
+immune-all-human,uce,uce,as-is,foundation,0.9017008688342488,Probe,True

@@ -1,0 +1,43 @@
+{
+  "dataset": "heart-atlas",
+  "file": "data/subsets/heart-atlas_cap100000_min50_seed0.npy",
+  "n_source_cells": 451513,
+  "n_cells": 100000,
+  "cap": 100000,
+  "min_per_stratum": 50,
+  "seed": 0,
+  "strata": "cell type x batch x species",
+  "forced_probe_subset_cells": 0,
+  "cells_per_label_full": {
+    "Ventricular_Cardiomyocyte": 125289,
+    "Endothelial": 100579,
+    "Pericytes": 77856,
+    "Fibroblast": 59341,
+    "Atrial_Cardiomyocyte": 23483,
+    "Myeloid": 23028,
+    "Lymphoid": 17217,
+    "Smooth_muscle_cells": 16242,
+    "Neuronal": 3961,
+    "Adipocytes": 3799,
+    "Mesothelial": 718
+  },
+  "cells_per_label_subset": {
+    "Ventricular_Cardiomyocyte": 27506,
+    "Endothelial": 22167,
+    "Pericytes": 17186,
+    "Fibroblast": 13126,
+    "Atrial_Cardiomyocyte": 5187,
+    "Myeloid": 5165,
+    "Lymphoid": 3891,
+    "Smooth_muscle_cells": 3678,
+    "Neuronal": 986,
+    "Adipocytes": 872,
+    "Mesothelial": 236
+  },
+  "species_full": {
+    "human": 451513
+  },
+  "species_subset": {
+    "human": 100000
+  }
+}

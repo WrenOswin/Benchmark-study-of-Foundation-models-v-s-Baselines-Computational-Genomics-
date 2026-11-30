@@ -1,0 +1,6 @@
+anndata>=0.10
+h5py>=3.8
+numpy
+pandas
+pyarrow
+scipy

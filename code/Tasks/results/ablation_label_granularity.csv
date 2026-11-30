@@ -1,0 +1,529 @@
+dataset,model,version,kind,uses_batch,variant,group,eval_max_cells,level,score,value
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l1,NMI,0.6885539978199945
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l1,ARI,0.5529031456556658
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l1,Cell-type ASW,0.6034769765418853
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l1,cLISI,1.0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l2,NMI,0.7127479886212372
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l2,ARI,0.4249393194503207
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l2,Cell-type ASW,0.58055142811116
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l2,cLISI,0.9996583461761476
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l3,NMI,0.6671348380442186
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l3,ARI,0.2482689493466934
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l3,Cell-type ASW,0.5545394087520868
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l3,cLISI,0.9981790781021118
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l1,label transfer knn macro-F1,0.9455328547410368
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l1,label transfer knn accuracy,0.9653541533726212
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l1,label transfer logreg macro-F1,0.9481642228847026
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l1,label transfer logreg accuracy,0.96828197139747
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l2,label transfer knn macro-F1,0.8272697167356772
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l2,label transfer knn accuracy,0.9130287902105776
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l2,label transfer logreg macro-F1,0.8506351461171465
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l2,label transfer logreg accuracy,0.9215494913854584
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l3,label transfer knn macro-F1,0.6537218924766217
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l3,label transfer knn accuracy,0.8390075447618333
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l3,label transfer logreg macro-F1,0.7041619292824612
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,0,l3,label transfer logreg accuracy,0.8519950452310349
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l1,NMI,0.7243693143323412
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l1,ARI,0.6451916903553733
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l1,Cell-type ASW,0.6184383257339641
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l1,cLISI,0.9999999403953552
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l2,NMI,0.7259027187020921
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l2,ARI,0.4377269377543036
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l2,Cell-type ASW,0.5954957478053907
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l2,cLISI,0.9995031952857972
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l3,NMI,0.6934585222254155
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l3,ARI,0.3544687502479498
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l3,Cell-type ASW,0.5664359256928754
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l3,cLISI,0.9975153803825378
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l1,label transfer knn macro-F1,0.9428173458174738
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l1,label transfer knn accuracy,0.9615254682632032
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l1,label transfer logreg macro-F1,0.9378650959790232
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l1,label transfer logreg accuracy,0.9622386547051536
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l2,label transfer knn macro-F1,0.8076532586954567
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l2,label transfer knn accuracy,0.9080740212454488
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l2,label transfer logreg macro-F1,0.8401699667569158
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l2,label transfer logreg accuracy,0.9139296572951464
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l3,label transfer knn macro-F1,0.6409362314689084
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l3,label transfer knn accuracy,0.832326113884614
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l3,label transfer logreg macro-F1,0.6969457652240328
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,0,l3,label transfer logreg accuracy,0.8480912878645697
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l1,NMI,0.6760196981961881
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l1,ARI,0.5379490389367209
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l1,Cell-type ASW,0.5475271482735002
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l1,cLISI,0.9999998807907104
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l2,NMI,0.6959257784883114
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l2,ARI,0.3680983565800088
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l2,Cell-type ASW,0.542350515829898
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l2,cLISI,0.9987253546714784
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l3,NMI,0.6633655182585697
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l3,ARI,0.2248266579096024
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l3,Cell-type ASW,0.5303297893132615
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l3,cLISI,0.9961328506469728
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l1,label transfer knn macro-F1,0.9547113013155468
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l1,label transfer knn accuracy,0.9699710971810368
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l1,label transfer logreg macro-F1,0.9550365604879026
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l1,label transfer logreg accuracy,0.9721481926354116
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l2,label transfer knn macro-F1,0.8558298922971272
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l2,label transfer knn accuracy,0.9158439998498557
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l2,label transfer logreg macro-F1,0.8811831397710154
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l2,label transfer logreg accuracy,0.934799744754326
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l3,label transfer knn macro-F1,0.674323218415187
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l3,label transfer knn accuracy,0.8305619158439999
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l3,label transfer logreg macro-F1,0.7431850412981191
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,0,l3,label transfer logreg accuracy,0.8688863030667017
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l1,NMI,0.65390298216149
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l1,ARI,0.5393724186741784
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l1,Cell-type ASW,0.6492560541953044
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l1,cLISI,1.0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l2,NMI,0.7446892750942301
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l2,ARI,0.4421671714939119
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l2,Cell-type ASW,0.6175302462204516
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l2,cLISI,0.9997296929359436
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l3,NMI,0.6977406589623066
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l3,ARI,0.2505380251708469
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l3,Cell-type ASW,0.5855887159071244
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l3,cLISI,0.9984583258628844
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l1,label transfer knn macro-F1,0.9549144036800216
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l1,label transfer knn accuracy,0.9706467474944634
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l1,label transfer logreg macro-F1,0.9344743206229196
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l1,label transfer logreg accuracy,0.9575091025111668
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l2,label transfer knn macro-F1,0.8690118437348472
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l2,label transfer knn accuracy,0.9223002139559324
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l2,label transfer logreg macro-F1,0.8607383254429681
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l2,label transfer logreg accuracy,0.9190345707743705
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l3,label transfer knn macro-F1,0.7009563450572545
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l3,label transfer knn accuracy,0.8542096768139334
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l3,label transfer logreg macro-F1,0.7100276391583593
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,0,l3,label transfer logreg accuracy,0.8572876393528771
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l1,NMI,0.8657723492624875
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l1,ARI,0.8866717069939117
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l1,Cell-type ASW,0.7652404691002817
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l1,cLISI,1.0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l2,NMI,0.7508858402790158
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l2,ARI,0.4921388713162375
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l2,Cell-type ASW,0.6616200105352841
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l2,cLISI,0.999935269355774
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l3,NMI,0.7095039208864455
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l3,ARI,0.3176562155081628
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l3,Cell-type ASW,0.609116291805936
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l3,cLISI,0.9990805983543396
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l1,label transfer knn macro-F1,0.9483722112491288
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l1,label transfer knn accuracy,0.9704590668518448
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l1,label transfer logreg macro-F1,0.9469863565240386
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l1,label transfer logreg accuracy,0.969070230096468
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l2,label transfer knn macro-F1,0.851430084718438
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l2,label transfer knn accuracy,0.9192973236740364
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l2,label transfer logreg macro-F1,0.8583387845955445
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l2,label transfer logreg accuracy,0.9251904958522578
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l3,label transfer knn macro-F1,0.6520099774242465
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l3,label transfer knn accuracy,0.8326264029128035
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l3,label transfer logreg macro-F1,0.6997149911132603
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,0,l3,label transfer logreg accuracy,0.8496302691340415
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l1,NMI,0.8657804797601171
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l1,ARI,0.8866718526599032
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l1,Cell-type ASW,0.7652441515466621
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l1,cLISI,1.0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l2,NMI,0.7521513801888398
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l2,ARI,0.4941061915389043
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l2,Cell-type ASW,0.6616252465921661
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l2,cLISI,0.9999353289604188
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l3,NMI,0.7132035584303963
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l3,ARI,0.3249484850406065
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l3,Cell-type ASW,0.6091199585219249
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l3,cLISI,0.9990805983543396
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l1,label transfer knn macro-F1,0.9483722112491288
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l1,label transfer knn accuracy,0.9704590668518448
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l1,label transfer logreg macro-F1,0.9461830896644354
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l1,label transfer logreg accuracy,0.9686197965541834
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l2,label transfer knn macro-F1,0.851430084718438
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l2,label transfer knn accuracy,0.9192973236740364
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l2,label transfer logreg macro-F1,0.8537764172869962
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l2,label transfer logreg accuracy,0.9245523816673548
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l3,label transfer knn macro-F1,0.6521170049315681
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l3,label transfer knn accuracy,0.8326639390413273
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l3,label transfer logreg macro-F1,0.6941763944271538
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,0,l3,label transfer logreg accuracy,0.8492549078488044
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l1,NMI,0.8797885108202871
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l1,ARI,0.8843737705348885
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l1,Cell-type ASW,0.7725909958815181
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l1,cLISI,1.0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l2,NMI,0.7590810726250973
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l2,ARI,0.5687187747061145
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l2,Cell-type ASW,0.6643888583813705
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l2,cLISI,0.9998511672019958
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l3,NMI,0.6993940797887115
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l3,ARI,0.3109637168728551
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l3,Cell-type ASW,0.6081168472903429
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l3,cLISI,0.9985650777816772
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l1,label transfer knn macro-F1,0.9392783405781764
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l1,label transfer knn accuracy,0.9664051649712848
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l1,label transfer logreg macro-F1,0.9432805055894457
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l1,label transfer logreg accuracy,0.9688450133253256
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l2,label transfer knn macro-F1,0.8368683486885683
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l2,label transfer knn accuracy,0.9079614128598776
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l2,label transfer logreg macro-F1,0.8518316386590118
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l2,label transfer logreg accuracy,0.9181712398183252
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l3,label transfer knn macro-F1,0.6241904325848073
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l3,label transfer knn accuracy,0.8120566044818137
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l3,label transfer logreg macro-F1,0.6806003435702557
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,0,l3,label transfer logreg accuracy,0.8367178409218873
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l1,NMI,0.6451852471469145
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l1,ARI,0.4560157700060591
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l1,Cell-type ASW,0.6033777684153978
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l1,cLISI,0.9990988373756408
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l2,NMI,0.6399601788381739
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l2,ARI,0.2938990685179786
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l2,Cell-type ASW,0.5692509489322881
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l2,cLISI,0.9949857592582704
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l3,NMI,0.5837679784844642
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l3,ARI,0.15697112569448
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l3,Cell-type ASW,0.536860990323485
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l3,cLISI,0.9918412566184998
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l1,label transfer knn macro-F1,0.8759332054633511
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l1,label transfer knn accuracy,0.9032693967944146
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l1,label transfer logreg macro-F1,0.922762627118468
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l1,label transfer logreg accuracy,0.941030742089261
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l2,label transfer knn macro-F1,0.70456850519513
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l2,label transfer knn accuracy,0.8315753913141398
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l2,label transfer logreg macro-F1,0.8033723297560631
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l2,label transfer logreg accuracy,0.88457640478961
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l3,label transfer knn macro-F1,0.491028430018846
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l3,label transfer knn accuracy,0.7396494125595886
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l3,label transfer logreg macro-F1,0.6219539882088042
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,0,l3,label transfer logreg accuracy,0.8039488007206936
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l1,NMI,0.6358633038999422
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l1,ARI,0.4598679317327526
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l1,Cell-type ASW,0.606914853523804
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l1,cLISI,0.9990196824073792
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l2,NMI,0.6361534697439044
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l2,ARI,0.2851767921717396
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l2,Cell-type ASW,0.5713566536471277
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l2,cLISI,0.9947502613067628
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l3,NMI,0.585246833802609
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l3,ARI,0.1634990506570808
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l3,Cell-type ASW,0.5374602041455847
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l3,cLISI,0.9916263222694396
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l1,label transfer knn macro-F1,0.8719322496372289
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l1,label transfer knn accuracy,0.8997034645846628
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l1,label transfer logreg macro-F1,0.8909363894047898
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l1,label transfer logreg accuracy,0.911452272812582
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l2,label transfer knn macro-F1,0.7005388093615562
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l2,label transfer knn accuracy,0.8269584475057242
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l2,label transfer logreg macro-F1,0.765430344576104
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l2,label transfer logreg accuracy,0.8571750309673061
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l3,label transfer knn macro-F1,0.4848130893420613
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l3,label transfer knn accuracy,0.735032468751173
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l3,label transfer logreg macro-F1,0.5950393796104896
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,0,l3,label transfer logreg accuracy,0.7867572538568373
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l1,NMI,0.7204068247824869
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l1,ARI,0.614057786032758
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l1,Cell-type ASW,0.6173098258883337
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l1,cLISI,0.9989196062088012
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l2,NMI,0.6592507840711088
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l2,ARI,0.3409720200033706
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l2,Cell-type ASW,0.5837871804841647
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l2,cLISI,0.9944058656692504
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l3,NMI,0.5992392289573624
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l3,ARI,0.1871450029036567
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l3,Cell-type ASW,0.547795461478658
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l3,cLISI,0.9907850623130798
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l1,label transfer knn macro-F1,0.878247820008632
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l1,label transfer knn accuracy,0.9035696858226042
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l1,label transfer logreg macro-F1,0.8973702377998651
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l1,label transfer logreg accuracy,0.9177583424045644
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l2,label transfer knn macro-F1,0.695258334101578
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l2,label transfer knn accuracy,0.8298487294020495
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l2,label transfer logreg macro-F1,0.7473545745390188
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l2,label transfer logreg accuracy,0.8560864832401186
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l3,label transfer knn macro-F1,0.4778142919073355
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l3,label transfer knn accuracy,0.7316917533125633
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l3,label transfer logreg macro-F1,0.5805661939363995
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,0,l3,label transfer logreg accuracy,0.7766975714124845
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l1,NMI,0.632943850476061
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l1,ARI,0.4895494316997363
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l1,Cell-type ASW,0.5575583061814753
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l1,cLISI,0.9999999403953552
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l2,NMI,0.6303850762610511
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l2,ARI,0.3338255715074237
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l2,Cell-type ASW,0.5477285161073671
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l2,cLISI,0.9990399479866028
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l3,NMI,0.6149522496304128
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l3,ARI,0.2116913130997069
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l3,Cell-type ASW,0.5280578568965253
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l3,cLISI,0.9974546432495116
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l1,label transfer knn macro-F1,0.9133987333101564
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l1,label transfer knn accuracy,0.941668856274164
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l1,label transfer logreg macro-F1,0.9511788577970052
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l1,label transfer logreg accuracy,0.9708719642656056
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l2,label transfer knn macro-F1,0.768984875789985
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l2,label transfer knn accuracy,0.8867910363725086
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l2,label transfer logreg macro-F1,0.8668919037371056
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l2,label transfer logreg accuracy,0.930370481588529
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l3,label transfer knn macro-F1,0.5801986383015579
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l3,label transfer knn accuracy,0.8014338801096055
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l3,label transfer logreg macro-F1,0.7089379145672101
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,0,l3,label transfer logreg accuracy,0.8564243083968319
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l1,NMI,0.5851434416921314
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l1,ARI,0.4167698419962415
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l1,Cell-type ASW,0.5734846837828214
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l1,cLISI,0.9999999403953552
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l2,NMI,0.6206640684488903
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l2,ARI,0.2991270828338503
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l2,Cell-type ASW,0.5612453443607989
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l2,cLISI,0.9990859031677246
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l3,NMI,0.6024840370281449
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l3,ARI,0.195353851784838
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l3,Cell-type ASW,0.534380022448349
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l3,cLISI,0.9974260330200196
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l1,label transfer knn macro-F1,0.9090549210423144
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l1,label transfer knn accuracy,0.939754513719455
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l1,label transfer logreg macro-F1,0.9351475432482717
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l1,label transfer logreg accuracy,0.9588604031380203
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l2,label transfer knn macro-F1,0.7578663404393952
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l2,label transfer knn accuracy,0.8847640854322285
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l2,label transfer logreg macro-F1,0.835121188325377
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l2,label transfer logreg accuracy,0.9175331256334222
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l3,label transfer knn macro-F1,0.5729174148330101
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l3,label transfer knn accuracy,0.7978679478998536
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l3,label transfer logreg macro-F1,0.6907449436020963
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,0,l3,label transfer logreg accuracy,0.8495176607484703
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l1,NMI,0.6015720705321809
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l1,ARI,0.4826402776315264
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l1,Cell-type ASW,0.5835919210722884
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l1,cLISI,0.9999999403953552
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l2,NMI,0.6537923721927359
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l2,ARI,0.360792741436904
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l2,Cell-type ASW,0.5734717428225092
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l2,cLISI,0.99903404712677
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l3,NMI,0.6233532191416103
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l3,ARI,0.2226430270156749
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l3,Cell-type ASW,0.5443748894323536
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l3,cLISI,0.9969466328620912
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l1,label transfer knn macro-F1,0.9187804475423742
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l1,label transfer knn accuracy,0.9445591381704892
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l1,label transfer logreg macro-F1,0.936240777014558
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l1,label transfer logreg accuracy,0.960699673435682
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l2,label transfer knn macro-F1,0.7703489782262415
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l2,label transfer knn accuracy,0.8911452272812582
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l2,label transfer logreg macro-F1,0.8376953428751216
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l2,label transfer logreg accuracy,0.9172328366052326
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l3,label transfer knn macro-F1,0.5866177213262836
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l3,label transfer knn accuracy,0.8004579407679892
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l3,label transfer logreg macro-F1,0.6819377694496687
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,0,l3,label transfer logreg accuracy,0.8411846402162081
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l1,NMI,0.7015763598521663
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l1,ARI,0.6085048983943585
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l1,Cell-type ASW,0.6142843240305917
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l1,cLISI,0.9999999403953552
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l2,NMI,0.7135011928739438
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l2,ARI,0.3830128826293099
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l2,Cell-type ASW,0.6025940825473352
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l2,cLISI,0.9993592500686646
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l3,NMI,0.6837337170698861
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l3,ARI,0.251825056019327
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l3,Cell-type ASW,0.5732074568539822
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l3,cLISI,0.9983230233192444
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l1,label transfer knn macro-F1,0.9461687462788992
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l1,label transfer knn accuracy,0.9602117037648736
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l1,label transfer logreg macro-F1,0.9468191401489168
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l1,label transfer logreg accuracy,0.963477346946436
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l2,label transfer knn macro-F1,0.8453243158659913
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l2,label transfer knn accuracy,0.90920010510116
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l2,label transfer logreg macro-F1,0.8513392965792829
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l2,label transfer logreg accuracy,0.915018205022334
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l3,label transfer knn macro-F1,0.6418306564185978
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l3,label transfer knn accuracy,0.8200517998573628
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l3,label transfer logreg macro-F1,0.6797880602180821
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,0,l3,label transfer logreg accuracy,0.8403588453886867
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l1,NMI,0.6927073612243394
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l1,ARI,0.5564056398276855
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l1,Cell-type ASW,0.6294034787886884
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l1,cLISI,0.9999999403953552
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l2,NMI,0.727637487035818
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l2,ARI,0.4367301824999476
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l2,Cell-type ASW,0.6208179776997738
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l2,cLISI,0.9995198249816896
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l3,NMI,0.6802171756257911
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l3,ARI,0.2424085075949411
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l3,Cell-type ASW,0.5861924903251151
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l3,cLISI,0.9983801245689392
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l1,label transfer knn macro-F1,0.9452960179449524
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l1,label transfer knn accuracy,0.9607747456927292
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l1,label transfer logreg macro-F1,0.9414526747416692
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l1,label transfer logreg accuracy,0.9610750347209188
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l2,label transfer knn macro-F1,0.8295531858557953
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l2,label transfer knn accuracy,0.9112270560414398
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l2,label transfer logreg macro-F1,0.8516011967026158
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l2,label transfer logreg accuracy,0.9171953004767088
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l3,label transfer knn macro-F1,0.6388612504080143
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l3,label transfer knn accuracy,0.8221538230546901
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l3,label transfer logreg macro-F1,0.6721684044499495
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,0,l3,label transfer logreg accuracy,0.8328891558124695
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l1,NMI,0.6643183322856621
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l1,ARI,0.5818599937133708
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l1,Cell-type ASW,0.6432301557842109
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l1,cLISI,0.9999999403953552
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l2,NMI,0.7233098370984289
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l2,ARI,0.420352661335921
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l2,Cell-type ASW,0.6389291606349516
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l2,cLISI,0.9994940161705016
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l3,NMI,0.6944961239956379
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l3,ARI,0.2951259368382027
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l3,Cell-type ASW,0.5992401855004023
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l3,cLISI,0.9979938864707948
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l1,label transfer knn macro-F1,0.9405799696414464
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l1,label transfer knn accuracy,0.9572838857400248
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l1,label transfer logreg macro-F1,0.9394860120975967
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l1,label transfer logreg accuracy,0.9583724334672122
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l2,label transfer knn macro-F1,0.8202835935338382
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l2,label transfer knn accuracy,0.9072106902894036
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l2,label transfer logreg macro-F1,0.8470118982154863
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l2,label transfer logreg accuracy,0.912615892796817
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l3,label transfer knn macro-F1,0.6288768483847855
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l3,label transfer knn accuracy,0.8128448631808115
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l3,label transfer logreg macro-F1,0.6651327334912295
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,0,l3,label transfer logreg accuracy,0.826733230734582
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l1,NMI,0.5673885665865651
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l1,ARI,0.4919940510862737
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l1,Cell-type ASW,0.5750116771064955
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l1,cLISI,0.9999999403953552
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l2,NMI,0.6391380613661694
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l2,ARI,0.3284733118999426
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l2,Cell-type ASW,0.5560249218580398
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l2,cLISI,0.9993372559547424
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l3,NMI,0.6160034632950946
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l3,ARI,0.1891774939825873
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l3,Cell-type ASW,0.530797000167756
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l3,cLISI,0.9980827569961548
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l1,label transfer knn macro-F1,0.9246020047570264
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l1,label transfer knn accuracy,0.9517660748470402
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l1,label transfer logreg macro-F1,0.9661655457940612
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l1,label transfer logreg accuracy,0.9803310686535792
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l2,label transfer knn macro-F1,0.8133425431836394
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l2,label transfer knn accuracy,0.8982395555722382
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l2,label transfer logreg macro-F1,0.8869943153567502
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l2,label transfer logreg accuracy,0.9423820427161144
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l3,label transfer knn macro-F1,0.6457171453965767
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l3,label transfer knn accuracy,0.8337900228970384
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l3,label transfer logreg macro-F1,0.7646342671705204
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,0,l3,label transfer logreg accuracy,0.894223189820202
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l1,NMI,0.5639818551814207
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l1,ARI,0.3990661307460427
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l1,Cell-type ASW,0.5863191778964384
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l1,cLISI,0.9999999403953552
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l2,NMI,0.6139326431035105
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l2,ARI,0.2669036460595219
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l2,Cell-type ASW,0.5634291627819985
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l2,cLISI,0.9994104504585266
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l3,NMI,0.6132064865247078
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l3,ARI,0.1897360487816711
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l3,Cell-type ASW,0.533220273349062
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l3,cLISI,0.9978618621826172
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l1,label transfer knn macro-F1,0.9203442135089788
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l1,label transfer knn accuracy,0.949513907135618
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l1,label transfer logreg macro-F1,0.9440217302318864
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l1,label transfer logreg accuracy,0.9677189294696144
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l2,label transfer knn macro-F1,0.7935501262265415
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l2,label transfer knn accuracy,0.8960249239893397
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l2,label transfer logreg macro-F1,0.8641054402075066
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l2,label transfer logreg accuracy,0.921099057843174
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l3,label transfer knn macro-F1,0.611489420056836
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l3,label transfer knn accuracy,0.8165234037761345
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l3,label transfer logreg macro-F1,0.7343549428046592
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,0,l3,label transfer logreg accuracy,0.8756803423294921
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l1,NMI,0.6010032252152119
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l1,ARI,0.4253553611884607
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l1,Cell-type ASW,0.5968492696322181
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l1,cLISI,0.9999999403953552
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l2,NMI,0.6546563433964292
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l2,ARI,0.3289581037928092
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l2,Cell-type ASW,0.5783836593131695
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l2,cLISI,0.9992184638977052
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l3,NMI,0.6113252383339477
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l3,ARI,0.1903375078061569
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l3,Cell-type ASW,0.5482596009407192
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l3,cLISI,0.9973134994506836
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l1,label transfer knn macro-F1,0.9180203825722132
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l1,label transfer knn accuracy,0.9500769490634736
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l1,label transfer logreg macro-F1,0.9423158930095924
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l1,label transfer logreg accuracy,0.9654667617581922
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l2,label transfer knn macro-F1,0.7875889358812406
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l2,label transfer knn accuracy,0.8939979730490597
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l2,label transfer logreg macro-F1,0.8555222711995071
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l2,label transfer logreg accuracy,0.9210239855861266
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l3,label transfer knn macro-F1,0.5982784786647111
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l3,label transfer knn accuracy,0.8075522690589693
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l3,label transfer logreg macro-F1,0.7160084707985576
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,0,l3,label transfer logreg accuracy,0.8662587740700424
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l1,NMI,0.6192495711854344
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l1,ARI,0.4853484988211443
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l1,Cell-type ASW,0.591594994714761
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l1,cLISI,1.0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l2,NMI,0.6981167513730318
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l2,ARI,0.3509102320249173
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l2,Cell-type ASW,0.5893757817588386
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l2,cLISI,1.0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l3,NMI,0.672890354288497
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l3,ARI,0.2589333649399699
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l3,Cell-type ASW,0.5595478670408123
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l3,cLISI,0.9994662404060364
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l1,label transfer knn macro-F1,0.9511464648759776
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l1,label transfer knn accuracy,0.9643031417739576
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l1,label transfer logreg macro-F1,0.9683788163036176
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l1,label transfer logreg accuracy,0.9820577305656696
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l2,label transfer knn macro-F1,0.8567094103546088
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l2,label transfer knn accuracy,0.927067302278443
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l2,label transfer logreg macro-F1,0.9005291178010534
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l2,label transfer logreg accuracy,0.9499268045493788
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l3,label transfer knn macro-F1,0.6978521114183632
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l3,label transfer knn accuracy,0.8631808115310987
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l3,label transfer logreg macro-F1,0.788956939545782
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,0,l3,label transfer logreg accuracy,0.9044705529071732
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l1,NMI,0.6011026592187254
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l1,ARI,0.3803562229681335
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l1,Cell-type ASW,0.5988548338889246
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l1,cLISI,1.0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l2,NMI,0.7018858103258115
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l2,ARI,0.3672480106535784
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l2,Cell-type ASW,0.5912937463462018
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l2,cLISI,1.0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l3,NMI,0.662004503365064
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l3,ARI,0.2230488883061711
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l3,Cell-type ASW,0.5608984226255203
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l3,cLISI,0.9994354844093324
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l1,label transfer knn macro-F1,0.9486394820977876
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l1,label transfer knn accuracy,0.9630269134041516
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l1,label transfer logreg macro-F1,0.9548136104782596
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l1,label transfer logreg accuracy,0.9740249990615968
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l2,label transfer knn macro-F1,0.8451061151662785
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l2,label transfer knn accuracy,0.9252280319807816
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l2,label transfer logreg macro-F1,0.8678790203835997
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l2,label transfer logreg accuracy,0.9372395931083668
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l3,label transfer knn macro-F1,0.6739025070733096
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l3,label transfer knn accuracy,0.8456139033820051
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l3,label transfer logreg macro-F1,0.746166761885062
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,0,l3,label transfer logreg accuracy,0.8757929507150632
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l1,NMI,0.6956045957462139
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l1,ARI,0.5992012301822169
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l1,Cell-type ASW,0.6252456257229826
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l1,cLISI,1.0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l2,NMI,0.7482885187262772
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l2,ARI,0.4636980028719821
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l2,Cell-type ASW,0.6256940163376591
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l2,cLISI,1.0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l3,NMI,0.7007910466861469
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l3,ARI,0.27885676369198625
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l3,Cell-type ASW,0.5888407037477869
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l3,cLISI,0.9993371367454529
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l1,label transfer knn macro-F1,0.9496028119875314
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l1,label transfer knn accuracy,0.9652790811155737
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l1,label transfer logreg macro-F1,0.9506457953576407
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l1,label transfer logreg accuracy,0.9698209526669419
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l2,label transfer knn macro-F1,0.8527042654687126
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l2,label transfer knn accuracy,0.9262039713223978
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l2,label transfer logreg macro-F1,0.8815064138456827
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l2,label transfer logreg accuracy,0.9368266956946061
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l3,label transfer knn macro-F1,0.6881276718205125
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l3,label transfer knn accuracy,0.8486543297924252
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l3,label transfer logreg macro-F1,0.7499736602678845
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,0,l3,label transfer logreg accuracy,0.8750046920160655

@@ -1,0 +1,177 @@
+dataset,model,version,kind,uses_batch,variant,group,direction,query_technology,cross,classifier,accuracy,macro_f1,n_scored,n_unseen_type,eval_max_cells
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,Nuclei → Cells,Cells,True,knn,0.950742767787334,0.951286083669614,10232,0,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,Nuclei → Cells,Cells,True,logreg,0.9466379984362784,0.9433409506812508,10232,0,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,Cells → Nuclei,Nuclei,True,knn,0.8312020460358056,0.8087196890573058,39100,33565,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,Cells → Nuclei,Nuclei,True,logreg,0.7258823529411764,0.5893219148049742,39100,33565,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,Cells → Cells,Cells,False,knn,0.9858329262335124,0.984985029132306,2047,0,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,Cells → Cells,Cells,False,logreg,0.9897410845139228,0.9895603477721706,2047,0,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,Nuclei → Nuclei,Nuclei,False,knn,0.9850684648730476,0.9696006787396932,14533,0,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,Nuclei → Nuclei,Nuclei,False,logreg,0.9854125094612262,0.969570037084436,14533,0,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,Nuclei → Cells,Cells,True,knn,0.8800820953870211,0.9333409813414968,10232,0,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,Nuclei → Cells,Cells,True,logreg,0.8757818608287725,0.9330822914603404,10232,0,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,Cells → Nuclei,Nuclei,True,knn,0.9636317135549872,0.9390187190922558,39100,33565,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,Cells → Nuclei,Nuclei,True,logreg,0.967084398976982,0.9447628169384036,39100,33565,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,Cells → Cells,Cells,False,knn,0.9843673668783586,0.9723263504710272,2047,0,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,Cells → Cells,Cells,False,logreg,0.9848558866634098,0.9754217372310752,2047,0,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,Nuclei → Nuclei,Nuclei,False,knn,0.9832794330145188,0.9675798669236144,14533,0,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,Nuclei → Nuclei,Nuclei,False,logreg,0.9837610954379687,0.9684576784128331,14533,0,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,Nuclei → Cells,Cells,True,knn,0.9691164972634873,0.9656692827467492,10232,0,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,Nuclei → Cells,Cells,True,logreg,0.964034401876466,0.9560353177469478,10232,0,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,Cells → Nuclei,Nuclei,True,knn,0.8358823529411765,0.8565944953383975,39100,33565,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,Cells → Nuclei,Nuclei,True,logreg,0.9251150895140664,0.9017020129963432,39100,33565,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,Cells → Cells,Cells,False,knn,0.9824132877381534,0.9756049147096034,2047,0,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,Cells → Cells,Cells,False,logreg,0.9887640449438202,0.9846521749088384,2047,0,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,Nuclei → Nuclei,Nuclei,False,knn,0.9833482419321544,0.9674095966329564,14533,0,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,Nuclei → Nuclei,Nuclei,False,logreg,0.9856189362141332,0.9683971613511538,14533,0,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,Nuclei → Cells,Cells,True,knn,0.9612001563721656,0.953736783639664,10232,0,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,Nuclei → Cells,Cells,True,logreg,0.960027365129007,0.9266535043233256,10232,0,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,Cells → Nuclei,Nuclei,True,knn,0.9641943734015346,0.9405256652503268,39100,33565,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,Cells → Nuclei,Nuclei,True,logreg,0.9582352941176472,0.9268719869825426,39100,33565,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,Cells → Cells,Cells,False,knn,0.990229604298974,0.9854051340793988,2047,0,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,Cells → Cells,Cells,False,logreg,0.9897410845139228,0.984792807891988,2047,0,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,Nuclei → Nuclei,Nuclei,False,knn,0.9851372737906832,0.9689000223669406,14533,0,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,Nuclei → Nuclei,Nuclei,False,logreg,0.9836234776026972,0.9652103820309016,14533,0,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,Nuclei → Cells,Cells,True,knn,0.9450742767787332,0.9408876754028456,10232,0,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,Nuclei → Cells,Cells,True,logreg,0.9449765441751368,0.9435583743840996,10232,0,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,Cells → Nuclei,Nuclei,True,knn,0.9482352941176472,0.9096744893921368,39100,33565,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,Cells → Nuclei,Nuclei,True,logreg,0.941381074168798,0.8913780497378119,39100,33565,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,Cells → Cells,Cells,False,knn,0.9848558866634098,0.9775465416071514,2047,0,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,Cells → Cells,Cells,False,logreg,0.9853444064484612,0.9751124965630518,2047,0,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,Nuclei → Nuclei,Nuclei,False,knn,0.9591963118420148,0.93594169837263,14533,0,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,Nuclei → Nuclei,Nuclei,False,logreg,0.978462808780018,0.9621854104848084,14533,0,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,Nuclei → Cells,Cells,True,knn,0.9450742767787332,0.9408445827984168,10232,0,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,Nuclei → Cells,Cells,True,logreg,0.9359851446442532,0.9207419590712924,10232,0,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,Cells → Nuclei,Nuclei,True,knn,0.9482352941176472,0.9096744893921368,39100,33565,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,Cells → Nuclei,Nuclei,True,logreg,0.6456521739130435,0.6441502837360508,39100,33565,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,Cells → Cells,Cells,False,knn,0.9848558866634098,0.9775465416071514,2047,0,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,Cells → Cells,Cells,False,logreg,0.986809965803615,0.9747603605009668,2047,0,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,Nuclei → Nuclei,Nuclei,False,knn,0.9591963118420148,0.93594169837263,14533,0,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,Nuclei → Nuclei,Nuclei,False,logreg,0.9775682928507534,0.9563276313926564,14533,0,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,Nuclei → Cells,Cells,True,knn,0.902951524628616,0.6984341846846731,10232,0,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,Nuclei → Cells,Cells,True,logreg,0.9160476935105551,0.7338286727886897,10232,0,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,Cells → Nuclei,Nuclei,True,knn,0.9045780051150896,0.8825971162297203,39100,33565,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,Cells → Nuclei,Nuclei,True,logreg,0.9385933503836316,0.9197711380105806,39100,33565,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,Cells → Cells,Cells,False,knn,0.9838788470933072,0.9766098121402708,2047,0,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,Cells → Cells,Cells,False,logreg,0.9872984855886664,0.9749985722034192,2047,0,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,Nuclei → Nuclei,Nuclei,False,knn,0.9586458405009288,0.9373061564960864,14533,0,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,Nuclei → Nuclei,Nuclei,False,logreg,0.976949012592032,0.9588804807743064,14533,0,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,Nuclei → Cells,Cells,True,knn,0.9185887412040656,0.891101227461711,10232,0,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,Nuclei → Cells,Cells,True,logreg,0.9429241594996092,0.9371405476638208,10232,0,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,Cells → Nuclei,Nuclei,True,knn,0.9174680306905372,0.8149355665773732,39100,33565,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,Cells → Nuclei,Nuclei,True,logreg,0.949846547314578,0.9052881221460828,39100,33565,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,Cells → Cells,Cells,False,knn,0.9814362481680508,0.9624901759533144,2047,0,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,Cells → Cells,Cells,False,logreg,0.9838788470933072,0.9800600170163628,2047,0,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,Nuclei → Nuclei,Nuclei,False,knn,0.9711690635106308,0.9325050364027782,14533,0,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,Nuclei → Nuclei,Nuclei,False,logreg,0.9808711208972682,0.95888571051882,14533,0,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,Nuclei → Cells,Cells,True,knn,0.9190774042220484,0.8889107145199004,10232,0,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,Nuclei → Cells,Cells,True,logreg,0.936278342455043,0.9152130085541916,10232,0,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,Cells → Nuclei,Nuclei,True,knn,0.919002557544757,0.8131667777837839,39100,33565,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,Cells → Nuclei,Nuclei,True,logreg,0.821918158567775,0.7910747154713537,39100,33565,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,Cells → Cells,Cells,False,knn,0.978505129457743,0.9552656049489668,2047,0,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,Cells → Cells,Cells,False,logreg,0.9814362481680508,0.9718832762212236,2047,0,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,Nuclei → Nuclei,Nuclei,False,knn,0.969380031652102,0.9274335326076584,14533,0,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,Nuclei → Nuclei,Nuclei,False,logreg,0.9765361590862176,0.9538229301804004,14533,0,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,Nuclei → Cells,Cells,True,knn,0.9327599687255668,0.9026362483010472,10232,0,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,Nuclei → Cells,Cells,True,logreg,0.9395035183737296,0.9280640283654756,10232,0,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,Cells → Nuclei,Nuclei,True,knn,0.9328900255754476,0.8817767759736457,39100,33565,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,Cells → Nuclei,Nuclei,True,logreg,0.9212787723785166,0.8794215994496253,39100,33565,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,Cells → Cells,Cells,False,knn,0.9775280898876404,0.949667831583904,2047,0,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,Cells → Cells,Cells,False,logreg,0.983390327308256,0.9737627506322684,2047,0,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,Nuclei → Nuclei,Nuclei,False,knn,0.9691736048991948,0.9281039415495076,14533,0,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,Nuclei → Nuclei,Nuclei,False,logreg,0.9755040253216816,0.950719487706641,14533,0,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,Nuclei → Cells,Cells,True,knn,0.8323885848318999,0.5189711124413423,10232,0,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,Nuclei → Cells,Cells,True,logreg,0.889659890539484,0.7757835086353909,10232,0,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,Cells → Nuclei,Nuclei,True,knn,0.357314578005115,0.2493450790683539,39100,33565,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,Cells → Nuclei,Nuclei,True,logreg,0.9292583120204604,0.8732135190529735,39100,33565,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,Cells → Cells,Cells,False,knn,0.9780166096726918,0.963793726985822,2047,0,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,Cells → Cells,Cells,False,logreg,0.9863214460185638,0.9822903594254608,2047,0,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,Nuclei → Nuclei,Nuclei,False,knn,0.97295809536916,0.9381845469582876,14533,0,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,Nuclei → Nuclei,Nuclei,False,logreg,0.9841051400261474,0.966377639003566,14533,0,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,Nuclei → Cells,Cells,True,knn,0.822615324472244,0.4285370886170635,10232,0,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,Nuclei → Cells,Cells,True,logreg,0.8686473807662236,0.6920992061188318,10232,0,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,Cells → Nuclei,Nuclei,True,knn,0.4159079283887468,0.2959400972295766,39100,33565,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,Cells → Nuclei,Nuclei,True,logreg,0.8220716112531969,0.7741394497626599,39100,33565,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,Cells → Cells,Cells,False,knn,0.9780166096726918,0.950843076475421,2047,0,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,Cells → Cells,Cells,False,logreg,0.9858329262335124,0.9625604688809544,2047,0,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,Nuclei → Nuclei,Nuclei,False,knn,0.970893827840088,0.9264160752803964,14533,0,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,Nuclei → Nuclei,Nuclei,False,logreg,0.9770866304273034,0.9481326202435928,14533,0,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,Nuclei → Cells,Cells,True,knn,0.771989835809226,0.6549999178690713,10232,0,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,Nuclei → Cells,Cells,True,logreg,0.731333072713057,0.7161935383623294,10232,0,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,Cells → Nuclei,Nuclei,True,knn,0.6927109974424552,0.5822238211569428,39100,33565,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,Cells → Nuclei,Nuclei,True,logreg,0.7578005115089514,0.6817025663629372,39100,33565,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,Cells → Cells,Cells,False,knn,0.9789936492427944,0.9447367468795808,2047,0,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,Cells → Cells,Cells,False,logreg,0.9863214460185638,0.9793801545645802,2047,0,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,Nuclei → Nuclei,Nuclei,False,knn,0.9695176494873736,0.9203162778142896,14533,0,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,Nuclei → Nuclei,Nuclei,False,logreg,0.9763297323333104,0.9469532441020384,14533,0,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,Nuclei → Cells,Cells,True,knn,0.9310985144644254,0.918822593605251,10232,0,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,Nuclei → Cells,Cells,True,logreg,0.947615324472244,0.9429620910483838,10232,0,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,Cells → Nuclei,Nuclei,True,knn,0.94769820971867,0.9144277125328628,39100,33565,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,Cells → Nuclei,Nuclei,True,logreg,0.9446803069053707,0.9162273288348202,39100,33565,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,Cells → Cells,Cells,False,knn,0.9848558866634098,0.9798418224118236,2047,0,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,Cells → Cells,Cells,False,logreg,0.9858329262335124,0.9818637454788844,2047,0,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,Nuclei → Nuclei,Nuclei,False,knn,0.9697240762402808,0.9478215530421956,14533,0,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,Nuclei → Nuclei,Nuclei,False,logreg,0.980183031720911,0.9595929334319973,14533,0,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,Nuclei → Cells,Cells,True,knn,0.9346168881939017,0.91623929674867,10232,0,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,Nuclei → Cells,Cells,True,logreg,0.9459538702111024,0.9346489770239576,10232,0,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,Cells → Nuclei,Nuclei,True,knn,0.953375959079284,0.9109400503219942,39100,33565,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,Cells → Nuclei,Nuclei,True,logreg,0.9080306905370844,0.8658332666411106,39100,33565,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,Cells → Cells,Cells,False,knn,0.9838788470933072,0.9806361280357344,2047,0,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,Cells → Cells,Cells,False,logreg,0.9843673668783586,0.9789911653041944,2047,0,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,Nuclei → Nuclei,Nuclei,False,knn,0.9692424138168306,0.9463059022540792,14533,0,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,Nuclei → Nuclei,Nuclei,False,logreg,0.9728892864515242,0.9503373271129952,14533,0,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,Nuclei → Cells,Cells,True,knn,0.9537724784988272,0.8979532325412116,10232,0,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,Nuclei → Cells,Cells,True,logreg,0.9601250977326036,0.9050241580165812,10232,0,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,Cells → Nuclei,Nuclei,True,knn,0.9484143222506394,0.9162843868149332,39100,33565,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,Cells → Nuclei,Nuclei,True,logreg,0.9382352941176472,0.8938800979226401,39100,33565,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,Cells → Cells,Cells,False,knn,0.9843673668783586,0.9813591422834412,2047,0,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,Cells → Cells,Cells,False,logreg,0.9843673668783586,0.9789911653041944,2047,0,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,Nuclei → Nuclei,Nuclei,False,knn,0.9672469552053946,0.9415190461641868,14533,0,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,Nuclei → Nuclei,Nuclei,False,logreg,0.9699993119108236,0.9433726086857472,14533,0,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,Nuclei → Cells,Cells,True,knn,0.9130179827990618,0.8796494094366657,10232,0,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,Nuclei → Cells,Cells,True,logreg,0.9446833463643473,0.927380206014347,10232,0,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,Cells → Nuclei,Nuclei,True,knn,0.8125319693094629,0.7652627102692793,39100,33565,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,Cells → Nuclei,Nuclei,True,logreg,0.9226342710997444,0.8833660923275458,39100,33565,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,Cells → Cells,Cells,False,knn,0.9848558866634098,0.97423339845073,2047,0,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,Cells → Cells,Cells,False,logreg,0.9921836834391792,0.9912862700428896,2047,0,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,Nuclei → Nuclei,Nuclei,False,knn,0.977981146356568,0.9533496248040202,14533,0,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,Nuclei → Nuclei,Nuclei,False,logreg,0.9828665795087044,0.9678312809592448,14533,0,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,Nuclei → Cells,Cells,True,knn,0.916927286942924,0.8882505723454195,10232,0,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,Nuclei → Cells,Cells,True,logreg,0.8930805316653636,0.81925103849393,10232,0,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,Cells → Nuclei,Nuclei,True,knn,0.827851662404092,0.7797597190607409,39100,33565,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,Cells → Nuclei,Nuclei,True,logreg,0.8002813299232736,0.7701976070497989,39100,33565,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,Cells → Cells,Cells,False,knn,0.9843673668783586,0.9770720814227312,2047,0,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,Cells → Cells,Cells,False,logreg,0.9892525647288716,0.988874336575294,2047,0,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,Nuclei → Nuclei,Nuclei,False,knn,0.978462808780018,0.9543871351319884,14533,0,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,Nuclei → Nuclei,Nuclei,False,logreg,0.9803206495561824,0.962597628118501,14533,0,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,Nuclei → Cells,Cells,True,knn,0.769546520719312,0.8985103042705149,10232,0,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,Nuclei → Cells,Cells,True,logreg,0.6722048475371384,0.790422991081366,10232,0,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,Cells → Nuclei,Nuclei,True,knn,0.7930946291560103,0.8179410001833973,39100,33565,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,Cells → Nuclei,Nuclei,True,logreg,0.8145524296675192,0.8419839806725768,39100,33565,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,Cells → Cells,Cells,False,knn,0.9824132877381534,0.9695474113074184,2047,0,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,Cells → Cells,Cells,False,logreg,0.9887640449438202,0.9850716650516236,2047,0,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,Nuclei → Nuclei,Nuclei,False,knn,0.97440308263951,0.943197718932608,14533,0,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,Nuclei → Nuclei,Nuclei,False,logreg,0.9786692355329252,0.9596465606457408,14533,0,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,Nuclei → Cells,Cells,True,knn,0.9409695074276778,0.9364433956143724,10232,0,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,Nuclei → Cells,Cells,True,logreg,0.9183932759968726,0.8733383605492069,10232,0,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,Cells → Nuclei,Nuclei,True,knn,0.9468030690537084,0.909308177028861,39100,33565,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,Cells → Nuclei,Nuclei,True,logreg,0.9543478260869566,0.9341913812205138,39100,33565,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,Cells → Cells,Cells,False,knn,0.9843673668783586,0.9781832201274736,2047,0,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,Cells → Cells,Cells,False,logreg,0.9872984855886664,0.9794817082206564,2047,0,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,Nuclei → Nuclei,Nuclei,False,knn,0.984930847037776,0.9691616802723496,14533,0,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,Nuclei → Nuclei,Nuclei,False,logreg,0.9861694075552192,0.972297680853434,14533,0,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,Nuclei → Cells,Cells,True,knn,0.9421422986708364,0.9368137294541858,10232,0,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,Nuclei → Cells,Cells,True,logreg,0.9219116497263488,0.873328546515159,10232,0,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,Cells → Nuclei,Nuclei,True,knn,0.930613810741688,0.8365094995251985,39100,33565,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,Cells → Nuclei,Nuclei,True,logreg,0.7007928388746804,0.5793310775498418,39100,33565,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,Cells → Cells,Cells,False,knn,0.9858329262335124,0.9801612421078876,2047,0,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,Cells → Cells,Cells,False,logreg,0.983390327308256,0.9770631293815496,2047,0,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,Nuclei → Nuclei,Nuclei,False,knn,0.984449184614326,0.9671173344501528,14533,0,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,Nuclei → Nuclei,Nuclei,False,logreg,0.9852748916259548,0.9679065285413057,14533,0,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,Nuclei → Cells,Cells,True,knn,0.9365715402658327,0.9486768227317,10232,0,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,Nuclei → Cells,Cells,True,logreg,0.9318803752931978,0.9437808080929742,10232,0,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,Cells → Nuclei,Nuclei,True,knn,0.9531202046035806,0.9240854204240823,39100,33565,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,Cells → Nuclei,Nuclei,True,logreg,0.9341687979539642,0.9141347056279701,39100,33565,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,Cells → Cells,Cells,False,knn,0.9853444064484611,0.9794788074074628,2047,0,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,Cells → Cells,Cells,False,logreg,0.9848558866634098,0.9804339283342987,2047,0,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,Nuclei → Nuclei,Nuclei,False,knn,0.9834170508497901,0.9657163086208326,14533,0,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,Nuclei → Nuclei,Nuclei,False,logreg,0.984724420284869,0.9676798094262165,14533,0,0

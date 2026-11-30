@@ -1,0 +1,1057 @@
+dataset,model,version,kind,uses_batch,variant,group,split,held_out_type,score,auroc,n_novel,n_known,seconds,eval_max_cells
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donor,CD14 Mono,knn_distance,0.9882311017079392,6637,20004,2.2,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donor,CD14 Mono,classifier_uncertainty,0.8141252267852893,6637,20004,2.2,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donor,CD4 Naive,knn_distance,0.1264605959538745,3286,23355,2.0,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donor,CD4 Naive,classifier_uncertainty,0.8937410522938898,3286,23355,2.0,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donor,NK,knn_distance,0.7087214944337197,2200,24441,2.0,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donor,NK,classifier_uncertainty,0.7787842894391317,2200,24441,2.0,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donor,CD8 Naive,knn_distance,0.2266546295424719,2108,24533,2.0,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donor,CD8 Naive,classifier_uncertainty,0.769940824777624,2108,24533,2.1,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donor,CD4 TCM,knn_distance,0.2979912441011955,1977,24664,2.0,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donor,CD4 TCM,classifier_uncertainty,0.8279076760297754,1977,24664,2.0,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donor,CD8 TEM,knn_distance,0.575034244249484,1699,24942,2.1,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donor,CD8 TEM,classifier_uncertainty,0.8217943321265784,1699,24942,2.1,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donor,B naive,knn_distance,0.7520780138044532,1622,25019,2.0,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donor,B naive,classifier_uncertainty,0.5578929926942331,1622,25019,2.0,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donor,CD16 Mono,knn_distance,0.9135956480297192,1019,25622,2.2,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donor,CD16 Mono,classifier_uncertainty,0.7950823932358793,1019,25622,2.2,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donor,CD14 Mono,knn_distance,0.9886495768497348,6637,20004,1.9,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donor,CD14 Mono,classifier_uncertainty,0.785315669275366,6637,20004,1.9,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donor,CD4 Naive,knn_distance,0.1178710652081653,3286,23355,2.0,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donor,CD4 Naive,classifier_uncertainty,0.8391265866114497,3286,23355,2.0,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donor,NK,knn_distance,0.7277407560321515,2200,24441,2.2,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donor,NK,classifier_uncertainty,0.7597473879583858,2200,24441,2.2,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donor,CD8 Naive,knn_distance,0.2069323463242129,2108,24533,2.2,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donor,CD8 Naive,classifier_uncertainty,0.7235377148743848,2108,24533,2.2,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donor,CD4 TCM,knn_distance,0.3201938145796347,1977,24664,2.0,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donor,CD4 TCM,classifier_uncertainty,0.8109739973529517,1977,24664,2.0,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donor,CD8 TEM,knn_distance,0.5870906907793001,1699,24942,2.4,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donor,CD8 TEM,classifier_uncertainty,0.8449936047038193,1699,24942,2.4,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donor,B naive,knn_distance,0.7991368976347396,1622,25019,2.3,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donor,B naive,classifier_uncertainty,0.5764061853065653,1622,25019,2.3,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donor,CD16 Mono,knn_distance,0.95700829888201,1019,25622,2.3,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donor,CD16 Mono,classifier_uncertainty,0.7358815132879628,1019,25622,2.3,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,donor,CD14 Mono,knn_distance,0.9865205616402708,6637,20004,1.9,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,donor,CD14 Mono,classifier_uncertainty,0.8472565092224887,6637,20004,1.9,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,donor,CD4 Naive,knn_distance,0.6037080623205329,3286,23355,2.0,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,donor,CD4 Naive,classifier_uncertainty,0.9100276723305232,3286,23355,2.0,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,donor,NK,knn_distance,0.8586386232522848,2200,24441,2.2,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,donor,NK,classifier_uncertainty,0.8996006152106557,2200,24441,2.2,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,donor,CD8 Naive,knn_distance,0.6874633524252003,2108,24533,2.3,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,donor,CD8 Naive,classifier_uncertainty,0.8636225740475343,2108,24533,2.3,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,donor,CD4 TCM,knn_distance,0.6848413030256645,1977,24664,2.0,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,donor,CD4 TCM,classifier_uncertainty,0.8554762451454786,1977,24664,2.1,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,donor,CD8 TEM,knn_distance,0.8377568035535202,1699,24942,2.0,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,donor,CD8 TEM,classifier_uncertainty,0.900224848900774,1699,24942,2.0,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,donor,B naive,knn_distance,0.7411580638911714,1622,25019,2.1,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,donor,B naive,classifier_uncertainty,0.7652784130669816,1622,25019,2.1,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,donor,CD16 Mono,knn_distance,0.9515512919811228,1019,25622,2.2,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,donor,CD16 Mono,classifier_uncertainty,0.4768813739480662,1019,25622,2.2,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donor,CD14 Mono,knn_distance,0.9602880877794608,6637,20004,2.1,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donor,CD14 Mono,classifier_uncertainty,0.8058858546205478,6637,20004,2.1,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donor,CD4 Naive,knn_distance,0.8038100761057498,3286,23355,2.2,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donor,CD4 Naive,classifier_uncertainty,0.8360005462278549,3286,23355,2.2,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donor,NK,knn_distance,0.9351782957846538,2200,24441,2.0,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donor,NK,classifier_uncertainty,0.8258217934841232,2200,24441,2.0,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donor,CD8 Naive,knn_distance,0.8691605490370363,2108,24533,2.3,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donor,CD8 Naive,classifier_uncertainty,0.8110056094525046,2108,24533,2.3,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donor,CD4 TCM,knn_distance,0.8209921927334637,1977,24664,2.0,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donor,CD4 TCM,classifier_uncertainty,0.7984359462393588,1977,24664,2.0,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donor,CD8 TEM,knn_distance,0.9104198019570208,1699,24942,2.4,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donor,CD8 TEM,classifier_uncertainty,0.88301555311678,1699,24942,2.4,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donor,B naive,knn_distance,0.9635588296914074,1622,25019,2.2,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donor,B naive,classifier_uncertainty,0.4348261042939055,1622,25019,2.2,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donor,CD16 Mono,knn_distance,0.9354597745482006,1019,25622,2.2,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donor,CD16 Mono,classifier_uncertainty,0.4377008373186407,1019,25622,2.2,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donor,CD14 Mono,knn_distance,0.985748006342682,6637,20004,5.1,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donor,CD14 Mono,classifier_uncertainty,0.7565453535780715,6637,20004,5.1,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donor,CD4 Naive,knn_distance,0.5970046529700554,3286,23355,6.1,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donor,CD4 Naive,classifier_uncertainty,0.8769244531173752,3286,23355,6.1,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donor,NK,knn_distance,0.9655580507418609,2200,24441,5.9,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donor,NK,classifier_uncertainty,0.8631354263142038,2200,24441,5.9,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donor,CD8 Naive,knn_distance,0.6902616782831568,2108,24533,6.1,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donor,CD8 Naive,classifier_uncertainty,0.9303355078946832,2108,24533,6.1,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donor,CD4 TCM,knn_distance,0.62853737540588,1977,24664,4.4,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donor,CD4 TCM,classifier_uncertainty,0.8689680658582456,1977,24664,4.4,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donor,CD8 TEM,knn_distance,0.8478378726225774,1699,24942,5.4,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donor,CD8 TEM,classifier_uncertainty,0.8218928656094853,1699,24942,5.4,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donor,B naive,knn_distance,0.8685672255300522,1622,25019,5.0,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donor,B naive,classifier_uncertainty,0.6949961432517205,1622,25019,5.0,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donor,CD16 Mono,knn_distance,0.956058217572316,1019,25622,5.3,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donor,CD16 Mono,classifier_uncertainty,0.7437444889309045,1019,25622,5.3,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donor,CD14 Mono,knn_distance,0.985749373403909,6637,20004,2.2,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donor,CD14 Mono,classifier_uncertainty,0.9371178687269928,6637,20004,2.2,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donor,CD4 Naive,knn_distance,0.5970148100457453,3286,23355,2.4,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donor,CD4 Naive,classifier_uncertainty,0.8675599811478422,3286,23355,2.4,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donor,NK,knn_distance,0.965561398321003,2200,24441,2.2,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donor,NK,classifier_uncertainty,0.8607140293322323,2200,24441,2.2,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donor,CD8 Naive,knn_distance,0.6902958072738025,2108,24533,2.3,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donor,CD8 Naive,classifier_uncertainty,0.937717830941571,2108,24533,2.3,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donor,CD4 TCM,knn_distance,0.6285697580233011,1977,24664,2.1,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donor,CD4 TCM,classifier_uncertainty,0.8665046694955005,1977,24664,2.1,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donor,CD8 TEM,knn_distance,0.8478521848145024,1699,24942,2.4,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donor,CD8 TEM,classifier_uncertainty,0.8133295024326951,1699,24942,2.4,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donor,B naive,knn_distance,0.8685882822766164,1622,25019,2.6,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donor,B naive,classifier_uncertainty,0.710036463533091,1622,25019,2.6,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donor,CD16 Mono,knn_distance,0.9560586005846762,1019,25622,2.4,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donor,CD16 Mono,classifier_uncertainty,0.8121545946660627,1019,25622,2.4,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donor,CD14 Mono,knn_distance,0.9756574299122396,6637,20004,2.2,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donor,CD14 Mono,classifier_uncertainty,0.8994810688306816,6637,20004,2.2,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donor,CD4 Naive,knn_distance,0.5147436436186396,3286,23355,2.5,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donor,CD4 Naive,classifier_uncertainty,0.8126999214145947,3286,23355,2.5,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donor,NK,knn_distance,0.9590278909135542,2200,24441,2.6,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donor,NK,classifier_uncertainty,0.8337864002737576,2200,24441,2.6,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donor,CD8 Naive,knn_distance,0.7366188735754675,2108,24533,2.4,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donor,CD8 Naive,classifier_uncertainty,0.9397448706157396,2108,24533,2.4,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donor,CD4 TCM,knn_distance,0.7357397022456269,1977,24664,2.4,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donor,CD4 TCM,classifier_uncertainty,0.8403503635138507,1977,24664,2.4,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donor,CD8 TEM,knn_distance,0.8795049718407328,1699,24942,2.2,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donor,CD8 TEM,classifier_uncertainty,0.8235274524359728,1699,24942,2.3,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donor,B naive,knn_distance,0.8631900421524279,1622,25019,2.5,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donor,B naive,classifier_uncertainty,0.6407074026945441,1622,25019,2.5,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donor,CD16 Mono,knn_distance,0.9554195827631876,1019,25622,2.7,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donor,CD16 Mono,classifier_uncertainty,0.7059031741689723,1019,25622,2.7,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,donor,CD14 Mono,knn_distance,0.9887819068700948,6637,20004,16.1,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,donor,CD14 Mono,classifier_uncertainty,0.507396362372847,6637,20004,16.1,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,donor,CD4 Naive,knn_distance,0.2006309895962618,3286,23355,17.1,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,donor,CD4 Naive,classifier_uncertainty,0.8197789927177871,3286,23355,17.1,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,donor,NK,knn_distance,0.7915247758051859,2200,24441,16.5,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,donor,NK,classifier_uncertainty,0.7778918713339359,2200,24441,16.5,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,donor,CD8 Naive,knn_distance,0.2825403586432897,2108,24533,12.7,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,donor,CD8 Naive,classifier_uncertainty,0.7900058578110063,2108,24533,12.7,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,donor,CD4 TCM,knn_distance,0.4583478737232963,1977,24664,19.1,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,donor,CD4 TCM,classifier_uncertainty,0.8383878312891473,1977,24664,19.1,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,donor,CD8 TEM,knn_distance,0.5916309357426711,1699,24942,12.7,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,donor,CD8 TEM,classifier_uncertainty,0.8160505179550401,1699,24942,12.7,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,donor,B naive,knn_distance,0.5836598217413951,1622,25019,18.7,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,donor,B naive,classifier_uncertainty,0.3642143068678408,1622,25019,18.8,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,donor,CD16 Mono,knn_distance,0.956711311098036,1019,25622,12.7,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,donor,CD16 Mono,classifier_uncertainty,0.6228079915375717,1019,25622,12.7,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donor,CD14 Mono,knn_distance,0.9911320658875604,6637,20004,2.6,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donor,CD14 Mono,classifier_uncertainty,0.8025203005202786,6637,20004,2.6,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donor,CD4 Naive,knn_distance,0.2041800047508272,3286,23355,2.8,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donor,CD4 Naive,classifier_uncertainty,0.7609096895896034,3286,23355,2.8,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donor,NK,knn_distance,0.807702379756817,2200,24441,2.8,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donor,NK,classifier_uncertainty,0.6485320586495865,2200,24441,2.8,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donor,CD8 Naive,knn_distance,0.2845188636055482,2108,24533,2.5,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donor,CD8 Naive,classifier_uncertainty,0.7162257768280358,2108,24533,2.5,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donor,CD4 TCM,knn_distance,0.4674696509863428,1977,24664,2.7,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donor,CD4 TCM,classifier_uncertainty,0.8277444093943799,1977,24664,2.7,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donor,CD8 TEM,knn_distance,0.6045675407793639,1699,24942,2.7,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donor,CD8 TEM,classifier_uncertainty,0.8227067609095597,1699,24942,2.7,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donor,B naive,knn_distance,0.590723454613458,1622,25019,3.0,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donor,B naive,classifier_uncertainty,0.4642534066218182,1622,25019,3.1,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donor,CD16 Mono,knn_distance,0.960793207873294,1019,25622,3.0,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donor,CD16 Mono,classifier_uncertainty,0.5889182727460125,1019,25622,3.0,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donor,CD14 Mono,knn_distance,0.987002738822433,6637,20004,2.6,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donor,CD14 Mono,classifier_uncertainty,0.8259944628521937,6637,20004,2.6,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donor,CD4 Naive,knn_distance,0.2151079106224248,3286,23355,2.5,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donor,CD4 Naive,classifier_uncertainty,0.8109874540895619,3286,23355,2.5,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donor,NK,knn_distance,0.855862215502267,2200,24441,2.6,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donor,NK,classifier_uncertainty,0.779882230306006,2200,24441,2.6,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donor,CD8 Naive,knn_distance,0.2904319674440754,2108,24533,2.5,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donor,CD8 Naive,classifier_uncertainty,0.7324368153463434,2108,24533,2.5,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donor,CD4 TCM,knn_distance,0.5112561383414947,1977,24664,2.7,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donor,CD4 TCM,classifier_uncertainty,0.7954566634033848,1977,24664,2.7,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donor,CD8 TEM,knn_distance,0.6189563318387771,1699,24942,2.4,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donor,CD8 TEM,classifier_uncertainty,0.8548810049202319,1699,24942,2.4,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donor,B naive,knn_distance,0.6383633641884695,1622,25019,2.8,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donor,B naive,classifier_uncertainty,0.5984939362237597,1622,25019,2.8,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donor,CD16 Mono,knn_distance,0.9729938750961457,1019,25622,2.7,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donor,CD16 Mono,classifier_uncertainty,0.5607982329954577,1019,25622,2.7,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,donor,CD14 Mono,knn_distance,0.9741521448610684,6637,20004,15.8,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,donor,CD14 Mono,classifier_uncertainty,0.8010901887725513,6637,20004,15.8,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,donor,CD4 Naive,knn_distance,0.4256141642928818,3286,23355,16.6,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,donor,CD4 Naive,classifier_uncertainty,0.929413633779502,3286,23355,16.6,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,donor,NK,knn_distance,0.7597750054863103,2200,24441,14.1,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,donor,NK,classifier_uncertainty,0.8623271161349596,2200,24441,14.1,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,donor,CD8 Naive,knn_distance,0.5077690151460013,2108,24533,17.5,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,donor,CD8 Naive,classifier_uncertainty,0.931082807102326,2108,24533,17.6,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,donor,CD4 TCM,knn_distance,0.6670387488882447,1977,24664,13.0,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,donor,CD4 TCM,classifier_uncertainty,0.8152809264865775,1977,24664,13.0,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,donor,CD8 TEM,knn_distance,0.7024958055720466,1699,24942,18.3,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,donor,CD8 TEM,classifier_uncertainty,0.8210472073904809,1699,24942,18.3,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,donor,B naive,knn_distance,0.8349404021377785,1622,25019,14.5,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,donor,B naive,classifier_uncertainty,0.5642916192571574,1622,25019,14.5,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,donor,CD16 Mono,knn_distance,0.9505811791249992,1019,25622,15.5,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,donor,CD16 Mono,classifier_uncertainty,0.695805646965711,1019,25622,15.5,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donor,CD14 Mono,knn_distance,0.9892114992701324,6637,20004,2.3,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donor,CD14 Mono,classifier_uncertainty,0.9353771177360128,6637,20004,2.3,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donor,CD4 Naive,knn_distance,0.4338347632072279,3286,23355,2.4,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donor,CD4 Naive,classifier_uncertainty,0.9157500410778462,3286,23355,2.4,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donor,NK,knn_distance,0.7974720570129923,2200,24441,2.3,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donor,NK,classifier_uncertainty,0.7465253244362119,2200,24441,2.3,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donor,CD8 Naive,knn_distance,0.5835688846011619,2108,24533,2.4,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donor,CD8 Naive,classifier_uncertainty,0.9600875956800936,2108,24533,2.4,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donor,CD4 TCM,knn_distance,0.6894932126526084,1977,24664,2.2,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donor,CD4 TCM,classifier_uncertainty,0.8026236093111654,1977,24664,2.2,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donor,CD8 TEM,knn_distance,0.7189234409350589,1699,24942,2.3,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donor,CD8 TEM,classifier_uncertainty,0.8477018183067588,1699,24942,2.3,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donor,B naive,knn_distance,0.8381551106239407,1622,25019,2.5,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donor,B naive,classifier_uncertainty,0.7254180903894052,1622,25019,2.5,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donor,CD16 Mono,knn_distance,0.973265488311267,1019,25622,2.7,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donor,CD16 Mono,classifier_uncertainty,0.8396798736733313,1019,25622,2.7,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donor,CD14 Mono,knn_distance,0.9787803400597566,6637,20004,2.1,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donor,CD14 Mono,classifier_uncertainty,0.9139447385496532,6637,20004,2.1,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donor,CD4 Naive,knn_distance,0.5470553210763034,3286,23355,2.3,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donor,CD4 Naive,classifier_uncertainty,0.8944960767887952,3286,23355,2.3,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donor,NK,knn_distance,0.7841097485224158,2200,24441,2.6,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donor,NK,classifier_uncertainty,0.8180646715094978,2200,24441,2.6,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donor,CD8 Naive,knn_distance,0.6217544683453515,2108,24533,2.4,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donor,CD8 Naive,classifier_uncertainty,0.93190310174322,2108,24533,2.4,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donor,CD4 TCM,knn_distance,0.7817675015024387,1977,24664,2.2,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donor,CD4 TCM,classifier_uncertainty,0.7657210224588935,1977,24664,2.2,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donor,CD8 TEM,knn_distance,0.7482783719205605,1699,24942,2.3,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donor,CD8 TEM,classifier_uncertainty,0.8598857884724578,1699,24942,2.3,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donor,B naive,knn_distance,0.8669099400608435,1622,25019,2.4,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donor,B naive,classifier_uncertainty,0.7525231009389708,1622,25019,2.4,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donor,CD16 Mono,knn_distance,0.973155104149104,1019,25622,2.5,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donor,CD16 Mono,classifier_uncertainty,0.7510628592991072,1019,25622,2.5,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,donor,CD14 Mono,knn_distance,0.8188158661773748,6637,20004,23.5,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,donor,CD14 Mono,classifier_uncertainty,0.7037811474920626,6637,20004,23.5,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,donor,CD4 Naive,knn_distance,0.7779776552152968,3286,23355,21.8,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,donor,CD4 Naive,classifier_uncertainty,0.8917916169399955,3286,23355,21.8,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,donor,NK,knn_distance,0.7975338105493377,2200,24441,21.5,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,donor,NK,classifier_uncertainty,0.8812465268866398,2200,24441,21.5,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,donor,CD8 Naive,knn_distance,0.6975611539303719,2108,24533,20.0,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,donor,CD8 Naive,classifier_uncertainty,0.912563179239426,2108,24533,20.0,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,donor,CD4 TCM,knn_distance,0.6832013459684195,1977,24664,24.2,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,donor,CD4 TCM,classifier_uncertainty,0.8351600595462807,1977,24664,24.2,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,donor,CD8 TEM,knn_distance,0.7811940535473729,1699,24942,21.9,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,donor,CD8 TEM,classifier_uncertainty,0.8080905204488775,1699,24942,21.9,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,donor,B naive,knn_distance,0.7425131129687923,1622,25019,19.1,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,donor,B naive,classifier_uncertainty,0.6753724382785976,1622,25019,19.1,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,donor,CD16 Mono,knn_distance,0.6714719333521724,1019,25622,22.5,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,donor,CD16 Mono,classifier_uncertainty,0.448827442130854,1019,25622,22.6,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,donor,CD14 Mono,knn_distance,0.9598897344231622,6637,20004,2.5,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,donor,CD14 Mono,classifier_uncertainty,0.8736229626155528,6637,20004,2.5,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,donor,CD4 Naive,knn_distance,0.7283522486879521,3286,23355,2.6,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,donor,CD4 Naive,classifier_uncertainty,0.9321296058494332,3286,23355,2.6,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,donor,NK,knn_distance,0.8995153635284973,2200,24441,2.5,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,donor,NK,classifier_uncertainty,0.9125023712018924,2200,24441,2.5,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,donor,CD8 Naive,knn_distance,0.6914565990230715,2108,24533,2.8,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,donor,CD8 Naive,classifier_uncertainty,0.935719390008006,2108,24533,2.8,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,donor,CD4 TCM,knn_distance,0.7493677801529132,1977,24664,2.5,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,donor,CD4 TCM,classifier_uncertainty,0.8649972883915926,1977,24664,2.5,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,donor,CD8 TEM,knn_distance,0.8716004414526575,1699,24942,2.6,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,donor,CD8 TEM,classifier_uncertainty,0.8427759346946835,1699,24942,2.6,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,donor,B naive,knn_distance,0.8118108782331594,1622,25019,2.6,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,donor,B naive,classifier_uncertainty,0.7313108005856364,1622,25019,2.6,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,donor,CD16 Mono,knn_distance,0.8681445862466849,1019,25622,2.5,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,donor,CD16 Mono,classifier_uncertainty,0.7033662343504022,1019,25622,2.5,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donor,CD14 Mono,knn_distance,0.8894667352502078,6637,20004,2.5,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donor,CD14 Mono,classifier_uncertainty,0.8899428943501643,6637,20004,2.5,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donor,CD4 Naive,knn_distance,0.7605928331309084,3286,23355,2.4,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donor,CD4 Naive,classifier_uncertainty,0.922498671892316,3286,23355,2.4,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donor,NK,knn_distance,0.8561957738673094,2200,24441,2.6,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donor,NK,classifier_uncertainty,0.8793371049391671,2200,24441,2.6,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donor,CD8 Naive,knn_distance,0.7175355952803686,2108,24533,2.7,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donor,CD8 Naive,classifier_uncertainty,0.9299127531510628,2108,24533,2.7,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donor,CD4 TCM,knn_distance,0.8000212896739359,1977,24664,2.3,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donor,CD4 TCM,classifier_uncertainty,0.8449175225603687,1977,24664,2.3,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donor,CD8 TEM,knn_distance,0.8462459273967637,1699,24942,2.5,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donor,CD8 TEM,classifier_uncertainty,0.8758290747187978,1699,24942,2.5,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donor,B naive,knn_distance,0.8310114769002439,1622,25019,2.6,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donor,B naive,classifier_uncertainty,0.7303510983933345,1622,25019,2.6,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donor,CD16 Mono,knn_distance,0.8558893014612917,1019,25622,2.7,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donor,CD16 Mono,classifier_uncertainty,0.5970324853465216,1019,25622,2.7,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donor,CD14 Mono,knn_distance,0.980662007571365,6637,20004,33.2,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donor,CD14 Mono,classifier_uncertainty,0.6669408961359754,6637,20004,33.3,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donor,CD4 Naive,knn_distance,0.3057513936172389,3286,23355,25.6,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donor,CD4 Naive,classifier_uncertainty,0.9063668772223896,3286,23355,25.6,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donor,NK,knn_distance,0.8472061104477945,2200,24441,29.6,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donor,NK,classifier_uncertainty,0.8405920007736627,2200,24441,29.6,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donor,CD8 Naive,knn_distance,0.3668379020288747,2108,24533,27.7,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donor,CD8 Naive,classifier_uncertainty,0.92927225931443,2108,24533,27.7,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donor,CD4 TCM,knn_distance,0.6037711229413966,1977,24664,23.1,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donor,CD4 TCM,classifier_uncertainty,0.7643090767635791,1977,24664,23.1,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donor,CD8 TEM,knn_distance,0.6765046054580588,1699,24942,26.4,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donor,CD8 TEM,classifier_uncertainty,0.8339923785041213,1699,24942,26.4,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donor,B naive,knn_distance,0.6250413557459584,1622,25019,28.8,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donor,B naive,classifier_uncertainty,0.4772244241109187,1622,25019,28.8,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donor,CD16 Mono,knn_distance,0.9595818163809636,1019,25622,27.1,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donor,CD16 Mono,classifier_uncertainty,0.6377854026176137,1019,25622,27.1,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donor,CD14 Mono,knn_distance,0.987713177569398,6637,20004,2.2,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donor,CD14 Mono,classifier_uncertainty,0.8785585921839287,6637,20004,2.2,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donor,CD4 Naive,knn_distance,0.3501606107953231,3286,23355,2.3,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donor,CD4 Naive,classifier_uncertainty,0.8754901815152168,3286,23355,2.3,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donor,NK,knn_distance,0.8248163480887183,2200,24441,2.2,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donor,NK,classifier_uncertainty,0.7123207929299128,2200,24441,2.2,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donor,CD8 Naive,knn_distance,0.4062996296434087,2108,24533,2.2,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donor,CD8 Naive,classifier_uncertainty,0.9252240002642144,2108,24533,2.2,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donor,CD4 TCM,knn_distance,0.6182801762106588,1977,24664,2.2,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donor,CD4 TCM,classifier_uncertainty,0.7145010734868438,1977,24664,2.2,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donor,CD8 TEM,knn_distance,0.6423194807834104,1699,24942,2.1,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donor,CD8 TEM,classifier_uncertainty,0.8416651056584294,1699,24942,2.1,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donor,B naive,knn_distance,0.6290830312981863,1622,25019,2.3,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donor,B naive,classifier_uncertainty,0.7037356294789328,1622,25019,2.3,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donor,CD16 Mono,knn_distance,0.9736249454111636,1019,25622,2.1,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donor,CD16 Mono,classifier_uncertainty,0.7298857037495915,1019,25622,2.1,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donor,CD14 Mono,knn_distance,0.9861092494473834,6637,20004,2.1,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donor,CD14 Mono,classifier_uncertainty,0.8467852572321154,6637,20004,2.1,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donor,CD4 Naive,knn_distance,0.326463951241867,3286,23355,2.4,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donor,CD4 Naive,classifier_uncertainty,0.8265319560885969,3286,23355,2.4,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donor,NK,knn_distance,0.880894473146836,2200,24441,2.2,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donor,NK,classifier_uncertainty,0.8195738531751787,2200,24441,2.2,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donor,CD8 Naive,knn_distance,0.4250343861666094,2108,24533,2.2,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donor,CD8 Naive,classifier_uncertainty,0.907823058837761,2108,24533,2.2,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donor,CD4 TCM,knn_distance,0.6991778506670367,1977,24664,2.0,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donor,CD4 TCM,classifier_uncertainty,0.7174076953896176,1977,24664,2.0,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donor,CD8 TEM,knn_distance,0.699670239074724,1699,24942,2.3,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donor,CD8 TEM,classifier_uncertainty,0.8281590098917659,1699,24942,2.3,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donor,B naive,knn_distance,0.6573338048533176,1622,25019,2.3,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donor,B naive,classifier_uncertainty,0.8072128314416925,1622,25019,2.3,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donor,CD16 Mono,knn_distance,0.9816281610297332,1019,25622,2.3,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donor,CD16 Mono,classifier_uncertainty,0.7345403189068153,1019,25622,2.3,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donor,CD14 Mono,knn_distance,0.9887988727401424,6637,20004,27.3,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donor,CD14 Mono,classifier_uncertainty,0.8885931040400327,6637,20004,27.3,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donor,CD4 Naive,knn_distance,0.616574425564923,3286,23355,30.9,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donor,CD4 Naive,classifier_uncertainty,0.9454278826126108,3286,23355,30.9,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donor,NK,knn_distance,0.90429655273739,2200,24441,30.4,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donor,NK,classifier_uncertainty,0.8932820967747935,2200,24441,30.4,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donor,CD8 Naive,knn_distance,0.6050718793282425,2108,24533,34.7,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donor,CD8 Naive,classifier_uncertainty,0.9652334643396716,2108,24533,34.7,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donor,CD4 TCM,knn_distance,0.6722059092308874,1977,24664,25.6,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donor,CD4 TCM,classifier_uncertainty,0.8351426172308174,1977,24664,25.6,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donor,CD8 TEM,knn_distance,0.7624139563528411,1699,24942,29.5,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donor,CD8 TEM,classifier_uncertainty,0.8629956401736076,1699,24942,29.5,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donor,B naive,knn_distance,0.836533950597053,1622,25019,29.1,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donor,B naive,classifier_uncertainty,0.549397229991766,1622,25019,29.1,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donor,CD16 Mono,knn_distance,0.9355012356361748,1019,25622,29.7,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donor,CD16 Mono,classifier_uncertainty,0.6223831542278169,1019,25622,29.7,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donor,CD14 Mono,knn_distance,0.9927316555673344,6637,20004,2.3,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donor,CD14 Mono,classifier_uncertainty,0.9242761060564744,6637,20004,2.3,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donor,CD4 Naive,knn_distance,0.6463143887909667,3286,23355,2.4,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donor,CD4 Naive,classifier_uncertainty,0.96820646370497,3286,23355,2.4,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donor,NK,knn_distance,0.9062590989060856,2200,24441,2.7,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donor,NK,classifier_uncertainty,0.9338369766153,2200,24441,2.7,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donor,CD8 Naive,knn_distance,0.6486868730659112,2108,24533,2.5,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donor,CD8 Naive,classifier_uncertainty,0.9822582424122842,2108,24533,2.5,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donor,CD4 TCM,knn_distance,0.6866522583502035,1977,24664,2.3,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donor,CD4 TCM,classifier_uncertainty,0.8255293378720678,1977,24664,2.3,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donor,CD8 TEM,knn_distance,0.7702309617287978,1699,24942,2.2,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donor,CD8 TEM,classifier_uncertainty,0.7975840500874329,1699,24942,2.2,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donor,B naive,knn_distance,0.8167855192076218,1622,25019,2.4,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donor,B naive,classifier_uncertainty,0.7086911974026744,1622,25019,2.4,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donor,CD16 Mono,knn_distance,0.9417823319309208,1019,25622,2.6,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donor,CD16 Mono,classifier_uncertainty,0.8131948753865457,1019,25622,2.6,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donor,CD14 Mono,knn_distance,0.984679243147905,6637,20004,2.3,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donor,CD14 Mono,classifier_uncertainty,0.9314210609738832,6637,20004,2.3,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donor,CD4 Naive,knn_distance,0.7429596024628727,3286,23355,2.2,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donor,CD4 Naive,classifier_uncertainty,0.9580251256995124,3286,23355,2.2,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donor,NK,knn_distance,0.9204021744386296,2200,24441,2.3,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donor,NK,classifier_uncertainty,0.9156961197838208,2200,24441,2.3,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donor,CD8 Naive,knn_distance,0.7676432765965774,2108,24533,2.7,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donor,CD8 Naive,classifier_uncertainty,0.9840254570171564,2108,24533,2.7,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donor,CD4 TCM,knn_distance,0.8237240325862238,1977,24664,2.2,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donor,CD4 TCM,classifier_uncertainty,0.8196511647652185,1977,24664,2.2,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donor,CD8 TEM,knn_distance,0.8246195446537793,1699,24942,2.3,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donor,CD8 TEM,classifier_uncertainty,0.848959780923644,1699,24942,2.3,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donor,B naive,knn_distance,0.9292211039215622,1622,25019,2.4,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donor,B naive,classifier_uncertainty,0.7365067406970456,1622,25019,2.4,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donor,CD16 Mono,knn_distance,0.9708044615424568,1019,25622,2.4,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donor,CD16 Mono,classifier_uncertainty,0.8341351377913777,1019,25622,2.4,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donors_seed0,Endothelial,knn_distance,0.9672670260496729,10518,23059,1.7,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donors_seed0,Endothelial,classifier_uncertainty,0.9428673159580448,10518,23059,1.7,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.2882806335319379,8163,25414,1.4,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.9747839938208712,8163,25414,1.4,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donors_seed0,Pericytes,knn_distance,0.6265195398744676,4915,28662,1.5,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donors_seed0,Pericytes,classifier_uncertainty,0.9169206387876576,4915,28662,1.5,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donors_seed0,Fibroblast,knn_distance,0.9194655956470004,4038,29539,1.7,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donors_seed0,Fibroblast,classifier_uncertainty,0.964392223737388,4038,29539,1.7,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donors_seed0,Myeloid,knn_distance,0.9666272703455144,1506,32071,1.8,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donors_seed0,Myeloid,classifier_uncertainty,0.7319306851667882,1506,32071,1.8,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donors_seed0,Lymphoid,knn_distance,0.9867283936534488,1389,32188,1.8,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donors_seed0,Lymphoid,classifier_uncertainty,0.9386218233894588,1389,32188,1.8,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.7046649650043844,1222,32355,1.8,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.9049691295496638,1222,32355,1.8,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donors_seed0,Smooth_muscle_cells,knn_distance,0.7385921036148478,1118,32459,1.7,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.3715275651722131,1118,32459,1.8,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donors_seed0,Endothelial,knn_distance,0.9092887037683316,10518,23059,1.7,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donors_seed0,Endothelial,classifier_uncertainty,0.939093622870954,10518,23059,1.7,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.3116776045359193,8163,25414,1.4,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.97679681126388,8163,25414,1.4,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donors_seed0,Pericytes,knn_distance,0.6218701776406431,4915,28662,1.6,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donors_seed0,Pericytes,classifier_uncertainty,0.8646328346669034,4915,28662,1.6,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donors_seed0,Fibroblast,knn_distance,0.942734444759282,4038,29539,1.7,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donors_seed0,Fibroblast,classifier_uncertainty,0.9714037692062514,4038,29539,1.7,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donors_seed0,Myeloid,knn_distance,0.9748307136270482,1506,32071,1.8,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donors_seed0,Myeloid,classifier_uncertainty,0.6786178019776257,1506,32071,1.8,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donors_seed0,Lymphoid,knn_distance,0.988092947096356,1389,32188,1.8,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donors_seed0,Lymphoid,classifier_uncertainty,0.9220211991590442,1389,32188,1.8,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.643603932539511,1222,32355,1.8,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.9445220157616216,1222,32355,1.8,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donors_seed0,Smooth_muscle_cells,knn_distance,0.7338318669359187,1118,32459,1.8,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.4415239045751456,1118,32459,1.8,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,donors_seed0,Endothelial,knn_distance,0.96928195124619,10518,23059,1.5,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,donors_seed0,Endothelial,classifier_uncertainty,0.944936233459378,10518,23059,1.5,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.8954028623975452,8163,25414,1.3,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.8513064277878556,8163,25414,1.3,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,donors_seed0,Pericytes,knn_distance,0.7627978616027276,4915,28662,1.5,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,donors_seed0,Pericytes,classifier_uncertainty,0.9321753566119106,4915,28662,1.5,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,donors_seed0,Fibroblast,knn_distance,0.8795324918705789,4038,29539,1.6,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,donors_seed0,Fibroblast,classifier_uncertainty,0.971761956192568,4038,29539,1.6,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,donors_seed0,Myeloid,knn_distance,0.8729006417244143,1506,32071,1.7,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,donors_seed0,Myeloid,classifier_uncertainty,0.8668965227094283,1506,32071,1.7,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,donors_seed0,Lymphoid,knn_distance,0.9326953719432532,1389,32188,1.6,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,donors_seed0,Lymphoid,classifier_uncertainty,0.9493025272778726,1389,32188,1.7,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.8850469082632548,1222,32355,1.7,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.5804412788669884,1222,32355,1.7,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,donors_seed0,Smooth_muscle_cells,knn_distance,0.7455164299467704,1118,32459,1.6,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.4175572998902537,1118,32459,1.6,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donors_seed0,Endothelial,knn_distance,0.9966219783553985,10518,23059,1.5,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donors_seed0,Endothelial,classifier_uncertainty,0.9338073927789312,10518,23059,1.5,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.918973213603551,8163,25414,1.2,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.8287639309716142,8163,25414,1.2,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donors_seed0,Pericytes,knn_distance,0.8850645929514325,4915,28662,1.4,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donors_seed0,Pericytes,classifier_uncertainty,0.8769448817746219,4915,28662,1.4,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donors_seed0,Fibroblast,knn_distance,0.9928237014283936,4038,29539,1.6,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donors_seed0,Fibroblast,classifier_uncertainty,0.9698238069461682,4038,29539,1.6,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donors_seed0,Myeloid,knn_distance,0.9681860420664424,1506,32071,1.6,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donors_seed0,Myeloid,classifier_uncertainty,0.7772298497900347,1506,32071,1.6,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donors_seed0,Lymphoid,knn_distance,0.9825545483638556,1389,32188,1.6,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donors_seed0,Lymphoid,classifier_uncertainty,0.8855896039314741,1389,32188,1.6,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.930388038690054,1222,32355,1.5,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.8749657226841852,1222,32355,1.5,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donors_seed0,Smooth_muscle_cells,knn_distance,0.84545053699504,1118,32459,1.6,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.5355896755069738,1118,32459,1.6,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donors_seed0,Endothelial,knn_distance,0.9916129726698498,10518,23059,3.2,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donors_seed0,Endothelial,classifier_uncertainty,0.9094584465862642,10518,23059,3.2,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.8884547623319125,8163,25414,2.3,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.7927048739298869,8163,25414,2.3,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donors_seed0,Pericytes,knn_distance,0.7684173053414572,4915,28662,2.5,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donors_seed0,Pericytes,classifier_uncertainty,0.8740765009913487,4915,28662,2.5,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donors_seed0,Fibroblast,knn_distance,0.7896839138177496,4038,29539,3.1,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donors_seed0,Fibroblast,classifier_uncertainty,0.9760961411296298,4038,29539,3.1,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donors_seed0,Myeloid,knn_distance,0.9538146873079536,1506,32071,3.0,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donors_seed0,Myeloid,classifier_uncertainty,0.8641978809218243,1506,32071,3.0,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donors_seed0,Lymphoid,knn_distance,0.979719713637026,1389,32188,3.2,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donors_seed0,Lymphoid,classifier_uncertainty,0.8863578697971591,1389,32188,3.2,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.8470048164023246,1222,32355,3.0,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.6291495659471276,1222,32355,3.0,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donors_seed0,Smooth_muscle_cells,knn_distance,0.742715194139782,1118,32459,2.9,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.5484163563765954,1118,32459,2.9,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donors_seed0,Endothelial,knn_distance,0.9916135725843478,10518,23059,1.6,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donors_seed0,Endothelial,classifier_uncertainty,0.93985303628602,10518,23059,1.6,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.8884788519536541,8163,25414,1.5,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.9168081820473756,8163,25414,1.5,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donors_seed0,Pericytes,knn_distance,0.7684201731579053,4915,28662,1.6,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donors_seed0,Pericytes,classifier_uncertainty,0.9337321017907314,4915,28662,1.6,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donors_seed0,Fibroblast,knn_distance,0.7896938946624086,4038,29539,1.7,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donors_seed0,Fibroblast,classifier_uncertainty,0.9747484672046716,4038,29539,1.7,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donors_seed0,Myeloid,knn_distance,0.9537863429923888,1506,32071,1.8,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donors_seed0,Myeloid,classifier_uncertainty,0.8972667528880456,1506,32071,1.8,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donors_seed0,Lymphoid,knn_distance,0.9797089999421148,1389,32188,1.8,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donors_seed0,Lymphoid,classifier_uncertainty,0.9115083357019768,1389,32188,1.8,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.8470305892005652,1222,32355,1.8,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.7414387898571013,1222,32355,1.8,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donors_seed0,Smooth_muscle_cells,knn_distance,0.7427114051297189,1118,32459,1.8,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.581714094141937,1118,32459,1.8,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donors_seed0,Endothelial,knn_distance,0.9881245110954536,10518,23059,1.7,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donors_seed0,Endothelial,classifier_uncertainty,0.9358207140803296,10518,23059,1.7,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.8972838967152322,8163,25414,1.4,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.8120644966349775,8163,25414,1.4,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donors_seed0,Pericytes,knn_distance,0.7501854036235145,4915,28662,1.6,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donors_seed0,Pericytes,classifier_uncertainty,0.8642938537937486,4915,28662,1.7,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donors_seed0,Fibroblast,knn_distance,0.7918894541263529,4038,29539,1.8,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donors_seed0,Fibroblast,classifier_uncertainty,0.9399093459287988,4038,29539,1.8,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donors_seed0,Myeloid,knn_distance,0.9550584623765754,1506,32071,1.9,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donors_seed0,Myeloid,classifier_uncertainty,0.7994166992450309,1506,32071,1.9,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donors_seed0,Lymphoid,knn_distance,0.9626735763959812,1389,32188,2.0,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donors_seed0,Lymphoid,classifier_uncertainty,0.6218837127054939,1389,32188,2.0,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.8562425055914832,1222,32355,2.0,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.9273838384068313,1222,32355,2.0,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donors_seed0,Smooth_muscle_cells,knn_distance,0.6758409852506377,1118,32459,1.9,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.6848612266108542,1118,32459,1.9,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,donors_seed0,Endothelial,knn_distance,0.963160417524328,10518,23059,8.7,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,donors_seed0,Endothelial,classifier_uncertainty,0.9279401073567404,10518,23059,8.7,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.7979825834758296,8163,25414,5.6,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.6123060551663568,8163,25414,5.7,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,donors_seed0,Pericytes,knn_distance,0.6766309375069433,4915,28662,4.6,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,donors_seed0,Pericytes,classifier_uncertainty,0.8682669827795431,4915,28662,4.7,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,donors_seed0,Fibroblast,knn_distance,0.9522962867686394,4038,29539,10.9,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,donors_seed0,Fibroblast,classifier_uncertainty,0.9782809987471168,4038,29539,10.9,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,donors_seed0,Myeloid,knn_distance,0.9850169235647186,1506,32071,8.7,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,donors_seed0,Myeloid,classifier_uncertainty,0.7770983251263186,1506,32071,8.7,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,donors_seed0,Lymphoid,knn_distance,0.9880821774844568,1389,32188,6.8,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,donors_seed0,Lymphoid,classifier_uncertainty,0.8344091426333214,1389,32188,6.8,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.8045843459716157,1222,32355,6.4,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.7849592326939706,1222,32355,6.4,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,donors_seed0,Smooth_muscle_cells,knn_distance,0.6720444660584887,1118,32459,7.9,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.5300710856866852,1118,32459,7.9,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donors_seed0,Endothelial,knn_distance,0.978538565979722,10518,23059,1.6,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donors_seed0,Endothelial,classifier_uncertainty,0.907146202939934,10518,23059,1.6,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.827083046583684,8163,25414,1.4,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.835555172531775,8163,25414,1.4,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donors_seed0,Pericytes,knn_distance,0.7042372626890762,4915,28662,1.6,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donors_seed0,Pericytes,classifier_uncertainty,0.9222575919584156,4915,28662,1.6,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donors_seed0,Fibroblast,knn_distance,0.9623999280943232,4038,29539,1.8,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donors_seed0,Fibroblast,classifier_uncertainty,0.9796272516278334,4038,29539,1.8,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donors_seed0,Myeloid,knn_distance,0.9795642867918014,1506,32071,1.8,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donors_seed0,Myeloid,classifier_uncertainty,0.8182640541530882,1506,32071,1.8,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donors_seed0,Lymphoid,knn_distance,0.9816403838929372,1389,32188,1.8,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donors_seed0,Lymphoid,classifier_uncertainty,0.8957548426572003,1389,32188,1.8,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.817044684569024,1222,32355,1.8,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.7749180088629087,1222,32355,1.8,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donors_seed0,Smooth_muscle_cells,knn_distance,0.7255049868608152,1118,32459,1.8,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.3321173825948364,1118,32459,1.8,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donors_seed0,Endothelial,knn_distance,0.9817988270884048,10518,23059,1.7,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donors_seed0,Endothelial,classifier_uncertainty,0.9543196631084688,10518,23059,1.7,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.8673123075740539,8163,25414,1.4,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.8065615690096297,8163,25414,1.4,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donors_seed0,Pericytes,knn_distance,0.6669999722446478,4915,28662,1.6,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donors_seed0,Pericytes,classifier_uncertainty,0.898039471234275,4915,28662,1.6,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donors_seed0,Fibroblast,knn_distance,0.968290994850186,4038,29539,1.7,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donors_seed0,Fibroblast,classifier_uncertainty,0.974437258515748,4038,29539,1.7,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donors_seed0,Myeloid,knn_distance,0.9735760273427198,1506,32071,1.8,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donors_seed0,Myeloid,classifier_uncertainty,0.8464775800604758,1506,32071,1.8,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donors_seed0,Lymphoid,knn_distance,0.980312679745158,1389,32188,2.0,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donors_seed0,Lymphoid,classifier_uncertainty,0.8663778688434389,1389,32188,2.0,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.8537017983545372,1222,32355,1.9,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.7318006864821294,1222,32355,1.9,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donors_seed0,Smooth_muscle_cells,knn_distance,0.6218430725956141,1118,32459,1.7,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.3004381032551813,1118,32459,1.7,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,donors_seed0,Endothelial,knn_distance,0.941200561757462,10518,23059,13.6,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,donors_seed0,Endothelial,classifier_uncertainty,0.9556916407649974,10518,23059,13.6,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.4144109188250751,8163,25414,10.4,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.867654344050277,8163,25414,10.4,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,donors_seed0,Pericytes,knn_distance,0.7088462341417381,4915,28662,8.2,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,donors_seed0,Pericytes,classifier_uncertainty,0.8230265820320085,4915,28662,8.2,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,donors_seed0,Fibroblast,knn_distance,0.7508022989427381,4038,29539,12.1,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,donors_seed0,Fibroblast,classifier_uncertainty,0.98274162727859,4038,29539,12.1,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,donors_seed0,Myeloid,knn_distance,0.920046897109058,1506,32071,10.8,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,donors_seed0,Myeloid,classifier_uncertainty,0.8754343833649636,1506,32071,10.9,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,donors_seed0,Lymphoid,knn_distance,0.9582801898278857,1389,32188,11.9,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,donors_seed0,Lymphoid,classifier_uncertainty,0.8755652648322494,1389,32188,11.9,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.3711460118807794,1222,32355,11.8,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.8922705632911889,1222,32355,11.8,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,donors_seed0,Smooth_muscle_cells,knn_distance,0.8113183076533981,1118,32459,12.2,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.5521677381252287,1118,32459,12.2,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donors_seed0,Endothelial,knn_distance,0.9737034983904688,10518,23059,1.7,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donors_seed0,Endothelial,classifier_uncertainty,0.9637892516119,10518,23059,1.7,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.6222826701811147,8163,25414,1.4,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.936252917399008,8163,25414,1.4,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donors_seed0,Pericytes,knn_distance,0.7594803765045477,4915,28662,1.6,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donors_seed0,Pericytes,classifier_uncertainty,0.8607442565764392,4915,28662,1.6,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donors_seed0,Fibroblast,knn_distance,0.8374581091667481,4038,29539,1.8,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donors_seed0,Fibroblast,classifier_uncertainty,0.9822899154601916,4038,29539,1.8,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donors_seed0,Myeloid,knn_distance,0.9092982316004292,1506,32071,1.9,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donors_seed0,Myeloid,classifier_uncertainty,0.8674446818962392,1506,32071,1.9,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donors_seed0,Lymphoid,knn_distance,0.9369498830798146,1389,32188,1.9,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donors_seed0,Lymphoid,classifier_uncertainty,0.8858132607002972,1389,32188,1.9,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.5665721116065862,1222,32355,1.8,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.8867430821282211,1222,32355,1.8,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donors_seed0,Smooth_muscle_cells,knn_distance,0.8249786809626521,1118,32459,1.8,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.4803238774155214,1118,32459,1.8,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donors_seed0,Endothelial,knn_distance,0.9711723642917336,10518,23059,1.6,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donors_seed0,Endothelial,classifier_uncertainty,0.97305990352006,10518,23059,1.6,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.6738146467233231,8163,25414,1.4,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.9437133443084638,8163,25414,1.4,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donors_seed0,Pericytes,knn_distance,0.7794750554272964,4915,28662,1.6,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donors_seed0,Pericytes,classifier_uncertainty,0.8471965177609765,4915,28662,1.6,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donors_seed0,Fibroblast,knn_distance,0.877342373455088,4038,29539,1.7,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donors_seed0,Fibroblast,classifier_uncertainty,0.9647139875572864,4038,29539,1.7,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donors_seed0,Myeloid,knn_distance,0.9313558856360492,1506,32071,1.8,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donors_seed0,Myeloid,classifier_uncertainty,0.8721983279711023,1506,32071,1.8,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donors_seed0,Lymphoid,knn_distance,0.9352043224636972,1389,32188,1.9,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donors_seed0,Lymphoid,classifier_uncertainty,0.8381172665128009,1389,32188,1.9,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.6012467180149835,1222,32355,1.9,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.8364043051448727,1222,32355,1.9,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donors_seed0,Smooth_muscle_cells,knn_distance,0.8246243878544234,1118,32459,2.0,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.5891515902185892,1118,32459,2.0,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,donors_seed0,Endothelial,knn_distance,0.7673517207827889,10518,23059,12.5,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,donors_seed0,Endothelial,classifier_uncertainty,0.8479350914118375,10518,23059,12.5,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.9688493136532956,8163,25414,10.9,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.7308162785318852,8163,25414,10.9,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,donors_seed0,Pericytes,knn_distance,0.6690952138486005,4915,28662,10.2,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,donors_seed0,Pericytes,classifier_uncertainty,0.83053434802926,4915,28662,10.2,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,donors_seed0,Fibroblast,knn_distance,0.962849577512229,4038,29539,12.3,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,donors_seed0,Fibroblast,classifier_uncertainty,0.9630102393489548,4038,29539,12.3,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,donors_seed0,Myeloid,knn_distance,0.9626713956331036,1506,32071,13.1,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,donors_seed0,Myeloid,classifier_uncertainty,0.7215265511286938,1506,32071,13.2,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,donors_seed0,Lymphoid,knn_distance,0.984002507586146,1389,32188,12.8,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,donors_seed0,Lymphoid,classifier_uncertainty,0.8616241867545091,1389,32188,12.8,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.8569771568025643,1222,32355,11.7,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.6719365968929488,1222,32355,11.7,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,donors_seed0,Smooth_muscle_cells,knn_distance,0.6737262353977752,1118,32459,12.8,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.4282654143405131,1118,32459,12.8,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,donors_seed0,Endothelial,knn_distance,0.974988954357771,10518,23059,1.7,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,donors_seed0,Endothelial,classifier_uncertainty,0.9096766113688984,10518,23059,1.7,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.9788347643412206,8163,25414,1.3,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.8021472319889429,8163,25414,1.3,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,donors_seed0,Pericytes,knn_distance,0.8154567995040666,4915,28662,1.6,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,donors_seed0,Pericytes,classifier_uncertainty,0.8672055890051324,4915,28662,1.6,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,donors_seed0,Fibroblast,knn_distance,0.9928107695066072,4038,29539,1.8,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,donors_seed0,Fibroblast,classifier_uncertainty,0.9682953376284584,4038,29539,1.8,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,donors_seed0,Myeloid,knn_distance,0.963198570916463,1506,32071,1.8,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,donors_seed0,Myeloid,classifier_uncertainty,0.8256979047525819,1506,32071,1.8,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,donors_seed0,Lymphoid,knn_distance,0.971425692182975,1389,32188,1.9,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,donors_seed0,Lymphoid,classifier_uncertainty,0.9257769754957444,1389,32188,1.9,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.8913229007878787,1222,32355,1.8,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.7878909454013766,1222,32355,1.8,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,donors_seed0,Smooth_muscle_cells,knn_distance,0.7950465210522083,1118,32459,1.8,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.4241961139802567,1118,32459,1.8,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donors_seed0,Endothelial,knn_distance,0.964203685328774,10518,23059,1.7,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donors_seed0,Endothelial,classifier_uncertainty,0.939873390086152,10518,23059,1.7,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.9901677588243188,8163,25414,1.4,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.7555969458399071,8163,25414,1.4,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donors_seed0,Pericytes,knn_distance,0.7435656243360631,4915,28662,1.5,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donors_seed0,Pericytes,classifier_uncertainty,0.8578601240983681,4915,28662,1.5,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donors_seed0,Fibroblast,knn_distance,0.988900730644778,4038,29539,1.7,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donors_seed0,Fibroblast,classifier_uncertainty,0.9618018193759376,4038,29539,1.7,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donors_seed0,Myeloid,knn_distance,0.9314864993064236,1506,32071,1.9,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donors_seed0,Myeloid,classifier_uncertainty,0.8088520539773494,1506,32071,1.9,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donors_seed0,Lymphoid,knn_distance,0.949607532080918,1389,32188,2.1,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donors_seed0,Lymphoid,classifier_uncertainty,0.8907878931758281,1389,32188,2.1,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.9284436214347734,1222,32355,2.0,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.9110302138636408,1222,32355,2.1,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donors_seed0,Smooth_muscle_cells,knn_distance,0.7619384955761723,1118,32459,2.0,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.5209939540626483,1118,32459,2.0,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donors_seed0,Endothelial,knn_distance,0.9017347123499864,10518,23059,17.1,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donors_seed0,Endothelial,classifier_uncertainty,0.9332836529912796,10518,23059,17.1,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.5177542825996885,8163,25414,17.8,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.9690305413599116,8163,25414,17.8,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donors_seed0,Pericytes,knn_distance,0.4978269014386145,4915,28662,13.2,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donors_seed0,Pericytes,classifier_uncertainty,0.8639355861451242,4915,28662,13.2,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donors_seed0,Fibroblast,knn_distance,0.8230745299055701,4038,29539,22.9,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donors_seed0,Fibroblast,classifier_uncertainty,0.9609626613122054,4038,29539,22.9,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donors_seed0,Myeloid,knn_distance,0.8769356486311933,1506,32071,20.0,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donors_seed0,Myeloid,classifier_uncertainty,0.6483990865552579,1506,32071,20.1,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donors_seed0,Lymphoid,knn_distance,0.8846090324455416,1389,32188,17.2,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donors_seed0,Lymphoid,classifier_uncertainty,0.7771352505792329,1389,32188,17.2,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.7856760149335534,1222,32355,20.4,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.8172404591958939,1222,32355,20.4,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donors_seed0,Smooth_muscle_cells,knn_distance,0.6343763463041664,1118,32459,15.6,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.4297910489087623,1118,32459,15.6,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donors_seed0,Endothelial,knn_distance,0.934584898460781,10518,23059,1.8,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donors_seed0,Endothelial,classifier_uncertainty,0.96438422660767,10518,23059,1.8,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.5963793252729049,8163,25414,1.4,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.9829084266301849,8163,25414,1.4,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donors_seed0,Pericytes,knn_distance,0.5498231962765521,4915,28662,1.6,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donors_seed0,Pericytes,classifier_uncertainty,0.8995821470759665,4915,28662,1.6,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donors_seed0,Fibroblast,knn_distance,0.8688141587851529,4038,29539,1.7,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donors_seed0,Fibroblast,classifier_uncertainty,0.9578651453662868,4038,29539,1.7,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donors_seed0,Myeloid,knn_distance,0.8806336708190985,1506,32071,1.8,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donors_seed0,Myeloid,classifier_uncertainty,0.7497402116146434,1506,32071,1.8,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donors_seed0,Lymphoid,knn_distance,0.8918297049470787,1389,32188,1.9,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donors_seed0,Lymphoid,classifier_uncertainty,0.9332409204455144,1389,32188,1.9,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.8279091457012918,1222,32355,1.8,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.9508160163650944,1222,32355,1.8,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donors_seed0,Smooth_muscle_cells,knn_distance,0.674299698626273,1118,32459,1.8,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.7236754874637226,1118,32459,1.8,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donors_seed0,Endothelial,knn_distance,0.8315933565790099,10518,23059,1.6,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donors_seed0,Endothelial,classifier_uncertainty,0.7475887374765169,10518,23059,1.6,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.5522019958093748,8163,25414,1.4,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.6173230135370129,8163,25414,1.5,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donors_seed0,Pericytes,knn_distance,0.5535491713039755,4915,28662,1.6,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donors_seed0,Pericytes,classifier_uncertainty,0.6885552615097222,4915,28662,1.6,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donors_seed0,Fibroblast,knn_distance,0.8558782421459723,4038,29539,1.7,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donors_seed0,Fibroblast,classifier_uncertainty,0.7705132976122215,4038,29539,1.8,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donors_seed0,Myeloid,knn_distance,0.8906074847295777,1506,32071,1.8,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donors_seed0,Myeloid,classifier_uncertainty,0.5281760302496168,1506,32071,1.8,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donors_seed0,Lymphoid,knn_distance,0.8776759074633791,1389,32188,1.9,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donors_seed0,Lymphoid,classifier_uncertainty,0.7272994027260471,1389,32188,1.9,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.8626619430868832,1222,32355,1.8,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.6499841291159019,1222,32355,1.8,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donors_seed0,Smooth_muscle_cells,knn_distance,0.6445483364978226,1118,32459,1.9,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.3971517859795164,1118,32459,1.9,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donors_seed0,Endothelial,knn_distance,0.9700421398085112,10518,23059,15.6,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donors_seed0,Endothelial,classifier_uncertainty,0.956666081265564,10518,23059,15.6,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.94349701974624,8163,25414,14.3,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.949376415497256,8163,25414,14.3,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donors_seed0,Pericytes,knn_distance,0.8092020208451924,4915,28662,10.9,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donors_seed0,Pericytes,classifier_uncertainty,0.884334463920278,4915,28662,10.9,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donors_seed0,Fibroblast,knn_distance,0.984317209033562,4038,29539,14.8,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donors_seed0,Fibroblast,classifier_uncertainty,0.9642986276435006,4038,29539,14.8,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donors_seed0,Myeloid,knn_distance,0.9762609628214092,1506,32071,16.0,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donors_seed0,Myeloid,classifier_uncertainty,0.7519789570476163,1506,32071,16.0,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donors_seed0,Lymphoid,knn_distance,0.9879350598888836,1389,32188,14.9,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donors_seed0,Lymphoid,classifier_uncertainty,0.9161194742049568,1389,32188,14.9,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.9064519506770862,1222,32355,15.9,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.8692040985578108,1222,32355,15.9,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donors_seed0,Smooth_muscle_cells,knn_distance,0.88175765811291,1118,32459,12.3,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.5022145454888157,1118,32459,12.3,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donors_seed0,Endothelial,knn_distance,0.9975976990858731,10518,23059,1.7,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donors_seed0,Endothelial,classifier_uncertainty,0.9320345712212348,10518,23059,1.7,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.993062367290768,8163,25414,1.4,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.971303678558268,8163,25414,1.4,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donors_seed0,Pericytes,knn_distance,0.9059317020994618,4915,28662,1.6,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donors_seed0,Pericytes,classifier_uncertainty,0.9497963672857956,4915,28662,1.6,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donors_seed0,Fibroblast,knn_distance,0.9979085749934342,4038,29539,1.9,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donors_seed0,Fibroblast,classifier_uncertainty,0.9891016428260716,4038,29539,1.9,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donors_seed0,Myeloid,knn_distance,0.9416731543885676,1506,32071,2.0,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donors_seed0,Myeloid,classifier_uncertainty,0.8641788639358151,1506,32071,2.0,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donors_seed0,Lymphoid,knn_distance,0.96954942001558,1389,32188,2.0,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donors_seed0,Lymphoid,classifier_uncertainty,0.9439325952469844,1389,32188,2.0,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.987655436656709,1222,32355,1.9,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.9529798944352256,1222,32355,1.9,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donors_seed0,Smooth_muscle_cells,knn_distance,0.9004541907029984,1118,32459,1.8,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.610527862285715,1118,32459,1.8,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donors_seed0,Endothelial,knn_distance,0.9917312712734112,10518,23059,1.8,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donors_seed0,Endothelial,classifier_uncertainty,0.9522875733479998,10518,23059,1.8,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donors_seed0,Ventricular_Cardiomyocyte,knn_distance,0.9938311961850022,8163,25414,1.4,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donors_seed0,Ventricular_Cardiomyocyte,classifier_uncertainty,0.9814624973973808,8163,25414,1.4,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donors_seed0,Pericytes,knn_distance,0.9063793086191444,4915,28662,1.6,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donors_seed0,Pericytes,classifier_uncertainty,0.9353368403037244,4915,28662,1.6,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donors_seed0,Fibroblast,knn_distance,0.9972030370071276,4038,29539,1.7,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donors_seed0,Fibroblast,classifier_uncertainty,0.99138075466118,4038,29539,1.7,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donors_seed0,Myeloid,knn_distance,0.9461138846027342,1506,32071,1.8,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donors_seed0,Myeloid,classifier_uncertainty,0.8825743143853758,1506,32071,1.8,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donors_seed0,Lymphoid,knn_distance,0.9502252582313608,1389,32188,1.9,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donors_seed0,Lymphoid,classifier_uncertainty,0.9463194118821184,1389,32188,1.9,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donors_seed0,Atrial_Cardiomyocyte,knn_distance,0.9907405594796476,1222,32355,1.8,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donors_seed0,Atrial_Cardiomyocyte,classifier_uncertainty,0.9578191862422324,1222,32355,1.8,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donors_seed0,Smooth_muscle_cells,knn_distance,0.8824125506122186,1118,32459,1.8,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,donors_seed0,Smooth_muscle_cells,classifier_uncertainty,0.5205394106372585,1118,32459,1.8,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,study=10X,CD14+ Monocytes,knn_distance,0.9352155512116618,3388,7339,0.4,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,study=10X,CD14+ Monocytes,classifier_uncertainty,0.6697536474846982,3388,7339,0.4,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,study=10X,CD4+ T cells,knn_distance,0.159094383858198,2937,7790,0.3,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,study=10X,CD4+ T cells,classifier_uncertainty,0.785567608700118,2937,7790,0.3,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,study=10X,CD20+ B cells,knn_distance,0.8816866572832441,1546,9181,0.4,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,study=10X,CD20+ B cells,classifier_uncertainty,0.9002794243074419,1546,9181,0.5,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,study=10X,NKT cells,knn_distance,0.5840041239350385,1056,9671,0.4,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,study=10X,NKT cells,classifier_uncertainty,0.7437785040718423,1056,9671,0.4,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,study=10X,NK cells,knn_distance,0.8448235995498057,756,9971,0.4,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,study=10X,NK cells,classifier_uncertainty,0.2282381472407548,756,9971,0.4,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,study=10X,CD16+ Monocytes,knn_distance,0.9440594867836016,364,10363,0.5,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,study=10X,CD16+ Monocytes,classifier_uncertainty,0.7914671331756153,364,10363,0.5,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,study=10X,CD8+ T cells,knn_distance,0.165989619901155,350,10377,0.4,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,study=10X,CD8+ T cells,classifier_uncertainty,0.7155801979652803,350,10377,0.4,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,study=10X,Monocyte-derived dendritic cells,knn_distance,0.8856092935040304,182,10545,0.5,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.6995683074630443,182,10545,0.5,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,study=10X,CD14+ Monocytes,knn_distance,0.8989598316187893,3388,7339,0.5,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,study=10X,CD14+ Monocytes,classifier_uncertainty,0.6056541502570811,3388,7339,0.5,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,study=10X,CD4+ T cells,knn_distance,0.16932532257423,2937,7790,0.3,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,study=10X,CD4+ T cells,classifier_uncertainty,0.7442094205093441,2937,7790,0.3,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,study=10X,CD20+ B cells,knn_distance,0.8802366958704441,1546,9181,0.5,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,study=10X,CD20+ B cells,classifier_uncertainty,0.9179013466841144,1546,9181,0.5,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,study=10X,NKT cells,knn_distance,0.5722024492155554,1056,9671,0.4,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,study=10X,NKT cells,classifier_uncertainty,0.7048387204168665,1056,9671,0.4,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,study=10X,NK cells,knn_distance,0.836478830937762,756,9971,0.5,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,study=10X,NK cells,classifier_uncertainty,0.2766650269909722,756,9971,0.5,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,study=10X,CD16+ Monocytes,knn_distance,0.9506011454530224,364,10363,0.5,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,study=10X,CD16+ Monocytes,classifier_uncertainty,0.4188192512881309,364,10363,0.5,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,study=10X,CD8+ T cells,knn_distance,0.1830805765497873,350,10377,0.5,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,study=10X,CD8+ T cells,classifier_uncertainty,0.6363896804746761,350,10377,0.5,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,study=10X,Monocyte-derived dendritic cells,knn_distance,0.8820408609882294,182,10545,0.5,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.634398887030466,182,10545,0.5,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,study=10X,CD14+ Monocytes,knn_distance,0.9744577135013036,3388,7339,0.4,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,study=10X,CD14+ Monocytes,classifier_uncertainty,0.6651384590709368,3388,7339,0.4,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,study=10X,CD4+ T cells,knn_distance,0.7975016423192562,2937,7790,0.3,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,study=10X,CD4+ T cells,classifier_uncertainty,0.5633966046934272,2937,7790,0.3,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,study=10X,CD20+ B cells,knn_distance,0.9830168412660548,1546,9181,0.4,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,study=10X,CD20+ B cells,classifier_uncertainty,0.8558430263975337,1546,9181,0.4,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,study=10X,NKT cells,knn_distance,0.7410176433448329,1056,9671,0.5,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,study=10X,NKT cells,classifier_uncertainty,0.8401147271755921,1056,9671,0.5,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,study=10X,NK cells,knn_distance,0.8944309529381236,756,9971,0.4,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,study=10X,NK cells,classifier_uncertainty,0.4538511551223415,756,9971,0.4,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,study=10X,CD16+ Monocytes,knn_distance,0.9756167069445076,364,10363,0.5,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,study=10X,CD16+ Monocytes,classifier_uncertainty,0.8347628078762884,364,10363,0.5,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,study=10X,CD8+ T cells,knn_distance,0.7746209336582278,350,10377,0.4,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,study=10X,CD8+ T cells,classifier_uncertainty,0.5281092801387685,350,10377,0.4,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,study=10X,Monocyte-derived dendritic cells,knn_distance,0.951190345927188,182,10545,0.5,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.8292795398058557,182,10545,0.5,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,study=10X,CD14+ Monocytes,knn_distance,0.7879716979993832,3388,7339,0.3,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,study=10X,CD14+ Monocytes,classifier_uncertainty,0.7672355948625939,3388,7339,0.3,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,study=10X,CD4+ T cells,knn_distance,0.692045449081984,2937,7790,0.2,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,study=10X,CD4+ T cells,classifier_uncertainty,0.5507056181523592,2937,7790,0.2,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,study=10X,CD20+ B cells,knn_distance,0.9970206060015108,1546,9181,0.3,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,study=10X,CD20+ B cells,classifier_uncertainty,0.9009084654130606,1546,9181,0.3,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,study=10X,NKT cells,knn_distance,0.7477367120695112,1056,9671,0.3,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,study=10X,NKT cells,classifier_uncertainty,0.7485770974923466,1056,9671,0.3,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,study=10X,NK cells,knn_distance,0.9252306556739412,756,9971,0.3,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,study=10X,NK cells,classifier_uncertainty,0.3057684082781866,756,9971,0.3,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,study=10X,CD16+ Monocytes,knn_distance,0.7067333539759478,364,10363,0.3,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,study=10X,CD16+ Monocytes,classifier_uncertainty,0.7883531117150726,364,10363,0.3,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,study=10X,CD8+ T cells,knn_distance,0.6054512038987321,350,10377,0.3,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,study=10X,CD8+ T cells,classifier_uncertainty,0.6452360302316937,350,10377,0.3,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,study=10X,Monocyte-derived dendritic cells,knn_distance,0.8980929454613665,182,10545,0.3,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.823762629025787,182,10545,0.3,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,study=10X,CD14+ Monocytes,knn_distance,0.9546332703949548,3388,7339,1.1,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,study=10X,CD14+ Monocytes,classifier_uncertainty,0.5296441131488017,3388,7339,1.1,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,study=10X,CD4+ T cells,knn_distance,0.8570467843541938,2937,7790,0.8,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,study=10X,CD4+ T cells,classifier_uncertainty,0.6840821566110398,2937,7790,0.8,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,study=10X,CD20+ B cells,knn_distance,0.9991962702656776,1546,9181,1.3,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,study=10X,CD20+ B cells,classifier_uncertainty,0.8657562450039897,1546,9181,1.3,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,study=10X,NKT cells,knn_distance,0.8393791634941076,1056,9671,1.2,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,study=10X,NKT cells,classifier_uncertainty,0.7839435417665435,1056,9671,1.2,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,study=10X,NK cells,knn_distance,0.9420228052887766,756,9971,1.3,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,study=10X,NK cells,classifier_uncertainty,0.6940659659042971,756,9971,1.3,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,study=10X,CD16+ Monocytes,knn_distance,0.941493828954024,364,10363,1.3,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,study=10X,CD16+ Monocytes,classifier_uncertainty,0.7649668675433416,364,10363,1.3,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,study=10X,CD8+ T cells,knn_distance,0.6702694145018516,350,10377,1.1,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,study=10X,CD8+ T cells,classifier_uncertainty,0.6563263536116962,350,10377,1.1,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,study=10X,Monocyte-derived dendritic cells,knn_distance,0.941695715379926,182,10545,1.2,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.8059116085431876,182,10545,1.2,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,study=10X,CD14+ Monocytes,knn_distance,0.9546338133370056,3388,7339,0.4,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,study=10X,CD14+ Monocytes,classifier_uncertainty,0.8518679941371912,3388,7339,0.4,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,study=10X,CD4+ T cells,knn_distance,0.8570745824925055,2937,7790,0.3,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,study=10X,CD4+ T cells,classifier_uncertainty,0.6967290201637031,2937,7790,0.3,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,study=10X,CD20+ B cells,knn_distance,0.9991964111720124,1546,9181,0.4,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,study=10X,CD20+ B cells,classifier_uncertainty,0.9416009115512618,1546,9181,0.4,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,study=10X,NKT cells,knn_distance,0.8393897386908062,1056,9671,0.4,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,study=10X,NKT cells,classifier_uncertainty,0.7995207575444236,1056,9671,0.4,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,study=10X,NK cells,knn_distance,0.9420252594959244,756,9971,0.4,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,study=10X,NK cells,classifier_uncertainty,0.507115675140447,756,9971,0.4,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,study=10X,CD16+ Monocytes,knn_distance,0.9414834899733096,364,10363,0.5,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,study=10X,CD16+ Monocytes,classifier_uncertainty,0.9183904486905548,364,10363,0.5,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,study=10X,CD8+ T cells,knn_distance,0.6703171849832735,350,10377,0.4,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,study=10X,CD8+ T cells,classifier_uncertainty,0.6379261829045003,350,10377,0.4,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,study=10X,Monocyte-derived dendritic cells,knn_distance,0.9416931101141628,182,10545,0.4,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.8789671684408527,182,10545,0.4,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,study=10X,CD14+ Monocytes,knn_distance,0.8381387592575641,3388,7339,0.5,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,study=10X,CD14+ Monocytes,classifier_uncertainty,0.7937039394105627,3388,7339,0.5,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,study=10X,CD4+ T cells,knn_distance,0.7365323920429141,2937,7790,0.3,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,study=10X,CD4+ T cells,classifier_uncertainty,0.5893190461392276,2937,7790,0.3,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,study=10X,CD20+ B cells,knn_distance,0.9763574669719074,1546,9181,0.4,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,study=10X,CD20+ B cells,classifier_uncertainty,0.4187614741789845,1546,9181,0.5,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,study=10X,NKT cells,knn_distance,0.8054866372597864,1056,9671,0.5,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,study=10X,NKT cells,classifier_uncertainty,0.7821397363407626,1056,9671,0.5,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,study=10X,NK cells,knn_distance,0.932380490724689,756,9971,0.5,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,study=10X,NK cells,classifier_uncertainty,0.3964428721599517,756,9971,0.5,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,study=10X,CD16+ Monocytes,knn_distance,0.9372378803286842,364,10363,0.5,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,study=10X,CD16+ Monocytes,classifier_uncertainty,0.34024670928801,364,10363,0.5,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,study=10X,CD8+ T cells,knn_distance,0.793619543220584,350,10377,0.5,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,study=10X,CD8+ T cells,classifier_uncertainty,0.7847554344085133,350,10377,0.5,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,study=10X,Monocyte-derived dendritic cells,knn_distance,0.9479431426799848,182,10545,0.5,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.7164100479889953,182,10545,0.5,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,study=10X,CD14+ Monocytes,knn_distance,0.9741708390087536,3388,7339,3.8,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,study=10X,CD14+ Monocytes,classifier_uncertainty,0.5898366999226047,3388,7339,3.8,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,study=10X,CD4+ T cells,knn_distance,0.412983172947691,2937,7790,2.4,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,study=10X,CD4+ T cells,classifier_uncertainty,0.7282924949834414,2937,7790,2.4,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,study=10X,CD20+ B cells,knn_distance,0.9225582658262824,1546,9181,6.9,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,study=10X,CD20+ B cells,classifier_uncertainty,0.947609967883219,1546,9181,6.9,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,study=10X,NKT cells,knn_distance,0.5360277367825708,1056,9671,3.8,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,study=10X,NKT cells,classifier_uncertainty,0.7684273781659006,1056,9671,3.8,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,study=10X,NK cells,knn_distance,0.7972063428386766,756,9971,5.2,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,study=10X,NK cells,classifier_uncertainty,0.7962466815139566,756,9971,5.2,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,study=10X,CD16+ Monocytes,knn_distance,0.9549424569447728,364,10363,4.0,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,study=10X,CD16+ Monocytes,classifier_uncertainty,0.6250003976531044,364,10363,4.0,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,study=10X,CD8+ T cells,knn_distance,0.3978121945511365,350,10377,3.7,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,study=10X,CD8+ T cells,classifier_uncertainty,0.7568549952504853,350,10377,3.7,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,study=10X,Monocyte-derived dendritic cells,knn_distance,0.9541358593990172,182,10545,3.6,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.8315547183968236,182,10545,3.6,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,study=10X,CD14+ Monocytes,knn_distance,0.9777703437169056,3388,7339,0.5,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,study=10X,CD14+ Monocytes,classifier_uncertainty,0.8374622936800097,3388,7339,0.5,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,study=10X,CD4+ T cells,knn_distance,0.426441777105261,2937,7790,0.3,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,study=10X,CD4+ T cells,classifier_uncertainty,0.699503829455799,2937,7790,0.3,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,study=10X,CD20+ B cells,knn_distance,0.9234224443782812,1546,9181,0.4,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,study=10X,CD20+ B cells,classifier_uncertainty,0.9381290146856808,1546,9181,0.4,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,study=10X,NKT cells,knn_distance,0.545902767333139,1056,9671,0.4,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,study=10X,NKT cells,classifier_uncertainty,0.7117601866561385,1056,9671,0.4,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,study=10X,NK cells,knn_distance,0.8049266152264849,756,9971,0.5,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,study=10X,NK cells,classifier_uncertainty,0.4966210873968371,756,9971,0.5,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,study=10X,CD16+ Monocytes,knn_distance,0.9555984520159952,364,10363,0.4,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,study=10X,CD16+ Monocytes,classifier_uncertainty,0.4516623490376264,364,10363,0.4,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,study=10X,CD8+ T cells,knn_distance,0.4097954266991561,350,10377,0.4,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,study=10X,CD8+ T cells,classifier_uncertainty,0.6498522832087446,350,10377,0.4,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,study=10X,Monocyte-derived dendritic cells,knn_distance,0.9538174959227592,182,10545,0.5,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.854083754083754,182,10545,0.5,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,study=10X,CD14+ Monocytes,knn_distance,0.9418987254616336,3388,7339,0.5,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,study=10X,CD14+ Monocytes,classifier_uncertainty,0.8914089354265747,3388,7339,0.5,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,study=10X,CD4+ T cells,knn_distance,0.4959241416778449,2937,7790,0.3,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,study=10X,CD4+ T cells,classifier_uncertainty,0.6295013643378733,2937,7790,0.3,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,study=10X,CD20+ B cells,knn_distance,0.9812523416871533,1546,9181,0.6,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,study=10X,CD20+ B cells,classifier_uncertainty,0.9662147823990516,1546,9181,0.6,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,study=10X,NKT cells,knn_distance,0.6307113895651792,1056,9671,0.6,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,study=10X,NKT cells,classifier_uncertainty,0.7574760765550238,1056,9671,0.6,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,study=10X,NK cells,knn_distance,0.861808636580475,756,9971,0.6,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,study=10X,NK cells,classifier_uncertainty,0.6618908458869346,756,9971,0.6,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,study=10X,CD16+ Monocytes,knn_distance,0.862422364858918,364,10363,0.6,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,study=10X,CD16+ Monocytes,classifier_uncertainty,0.4849034975446247,364,10363,0.6,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,study=10X,CD8+ T cells,knn_distance,0.3256655515632098,350,10377,0.5,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,study=10X,CD8+ T cells,classifier_uncertainty,0.6083690579440797,350,10377,0.5,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,study=10X,Monocyte-derived dendritic cells,knn_distance,0.9624747940537414,182,10545,0.5,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.6583595162542532,182,10545,0.5,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,study=10X,CD14+ Monocytes,knn_distance,0.9788180610035212,3388,7339,5.3,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,study=10X,CD14+ Monocytes,classifier_uncertainty,0.7384865317392661,3388,7339,5.3,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,study=10X,CD4+ T cells,knn_distance,0.5766078884647778,2937,7790,3.3,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,study=10X,CD4+ T cells,classifier_uncertainty,0.764221523189373,2937,7790,3.3,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,study=10X,CD20+ B cells,knn_distance,0.9616303595661944,1546,9181,5.6,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,study=10X,CD20+ B cells,classifier_uncertainty,0.9150152679059192,1546,9181,5.6,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,study=10X,NKT cells,knn_distance,0.6460726461178845,1056,9671,4.3,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,study=10X,NKT cells,classifier_uncertainty,0.6055019810868483,1056,9671,4.3,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,study=10X,NK cells,knn_distance,0.7586281963726553,756,9971,4.8,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,study=10X,NK cells,classifier_uncertainty,0.5625089213746319,756,9971,4.8,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,study=10X,CD16+ Monocytes,knn_distance,0.9793485487782504,364,10363,8.3,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,study=10X,CD16+ Monocytes,classifier_uncertainty,0.9128551174773312,364,10363,8.3,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,study=10X,CD8+ T cells,knn_distance,0.4382026184281171,350,10377,2.8,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,study=10X,CD8+ T cells,classifier_uncertainty,0.8479267335728741,350,10377,2.8,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,study=10X,Monocyte-derived dendritic cells,knn_distance,0.958838364101522,182,10545,6.7,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.789212897107634,182,10545,6.7,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,study=10X,CD14+ Monocytes,knn_distance,0.9891893400607742,3388,7339,0.4,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,study=10X,CD14+ Monocytes,classifier_uncertainty,0.924607066805038,3388,7339,0.4,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,study=10X,CD4+ T cells,knn_distance,0.6311798299156048,2937,7790,0.3,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,study=10X,CD4+ T cells,classifier_uncertainty,0.6363968761186457,2937,7790,0.3,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,study=10X,CD20+ B cells,knn_distance,0.9742094908025504,1546,9181,0.4,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,study=10X,CD20+ B cells,classifier_uncertainty,0.9289485090207532,1546,9181,0.4,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,study=10X,NKT cells,knn_distance,0.6667163113400576,1056,9671,0.4,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,study=10X,NKT cells,classifier_uncertainty,0.5524345179903679,1056,9671,0.4,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,study=10X,NK cells,knn_distance,0.747937006737528,756,9971,0.5,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,study=10X,NK cells,classifier_uncertainty,0.6759740151200386,756,9971,0.5,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,study=10X,CD16+ Monocytes,knn_distance,0.9838409684496724,364,10363,0.5,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,study=10X,CD16+ Monocytes,classifier_uncertainty,0.8197796365556665,364,10363,0.5,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,study=10X,CD8+ T cells,knn_distance,0.5383961783614862,350,10377,0.4,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,study=10X,CD8+ T cells,classifier_uncertainty,0.8957078153608944,350,10377,0.4,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,study=10X,Monocyte-derived dendritic cells,knn_distance,0.9601717391191076,182,10545,0.5,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.8075036864510547,182,10545,0.5,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,study=10X,CD14+ Monocytes,knn_distance,0.8945379104662012,3388,7339,0.5,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,study=10X,CD14+ Monocytes,classifier_uncertainty,0.8188791367559219,3388,7339,0.5,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,study=10X,CD4+ T cells,knn_distance,0.6344836998447936,2937,7790,0.3,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,study=10X,CD4+ T cells,classifier_uncertainty,0.6415841573339661,2937,7790,0.3,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,study=10X,CD20+ B cells,knn_distance,0.982940047313529,1546,9181,0.5,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,study=10X,CD20+ B cells,classifier_uncertainty,0.5575132455477474,1546,9181,0.5,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,study=10X,NKT cells,knn_distance,0.6217937570305474,1056,9671,0.5,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,study=10X,NKT cells,classifier_uncertainty,0.7448314705320184,1056,9671,0.5,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,study=10X,NK cells,knn_distance,0.8195922938426198,756,9971,0.5,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,study=10X,NK cells,classifier_uncertainty,0.7269447137439314,756,9971,0.5,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,study=10X,CD16+ Monocytes,knn_distance,0.972128759014796,364,10363,0.5,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,study=10X,CD16+ Monocytes,classifier_uncertainty,0.4142490241592818,364,10363,0.5,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,study=10X,CD8+ T cells,knn_distance,0.4113118297333388,350,10377,0.5,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,study=10X,CD8+ T cells,classifier_uncertainty,0.7089372100386845,350,10377,0.5,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,study=10X,Monocyte-derived dendritic cells,knn_distance,0.9679729469203152,182,10545,0.6,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.8800939458834196,182,10545,0.6,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,study=10X,CD14+ Monocytes,knn_distance,0.7715749083875779,3388,7339,5.5,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,study=10X,CD14+ Monocytes,classifier_uncertainty,0.569994621254082,3388,7339,5.5,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,study=10X,CD4+ T cells,knn_distance,0.8972716302078348,2937,7790,7.6,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,study=10X,CD4+ T cells,classifier_uncertainty,0.7246014616750652,2937,7790,7.6,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,study=10X,CD20+ B cells,knn_distance,0.9903876868717428,1546,9181,7.5,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,study=10X,CD20+ B cells,classifier_uncertainty,0.8917514558794788,1546,9181,7.5,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,study=10X,NKT cells,knn_distance,0.7768038152176298,1056,9671,5.8,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,study=10X,NKT cells,classifier_uncertainty,0.7667294226255942,1056,9671,5.8,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,study=10X,NK cells,knn_distance,0.8429856637157811,756,9971,6.1,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,study=10X,NK cells,classifier_uncertainty,0.3071463460968024,756,9971,6.1,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,study=10X,CD16+ Monocytes,knn_distance,0.8298480806079958,364,10363,8.9,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,study=10X,CD16+ Monocytes,classifier_uncertainty,0.8387600168816998,364,10363,8.9,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,study=10X,CD8+ T cells,knn_distance,0.7613386748165586,350,10377,6.3,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,study=10X,CD8+ T cells,classifier_uncertainty,0.7534689354203665,350,10377,6.3,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,study=10X,Monocyte-derived dendritic cells,knn_distance,0.4391615733720996,182,10545,6.8,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.797965547965548,182,10545,6.8,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,study=10X,CD14+ Monocytes,knn_distance,0.9355445539855728,3388,7339,0.5,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,study=10X,CD14+ Monocytes,classifier_uncertainty,0.6719341429792445,3388,7339,0.5,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,study=10X,CD4+ T cells,knn_distance,0.887520231231558,2937,7790,0.3,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,study=10X,CD4+ T cells,classifier_uncertainty,0.7073157837916748,2937,7790,0.3,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,study=10X,CD20+ B cells,knn_distance,0.9975288551515286,1546,9181,0.4,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,study=10X,CD20+ B cells,classifier_uncertainty,0.8543510748969306,1546,9181,0.4,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,study=10X,NKT cells,knn_distance,0.712487672062367,1056,9671,0.5,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,study=10X,NKT cells,classifier_uncertainty,0.8669719079691549,1056,9671,0.5,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,study=10X,NK cells,knn_distance,0.8795570646939616,756,9971,0.5,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,study=10X,NK cells,classifier_uncertainty,0.507341727517738,756,9971,0.5,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,study=10X,CD16+ Monocytes,knn_distance,0.9473965916357115,364,10363,0.5,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,study=10X,CD16+ Monocytes,classifier_uncertainty,0.8562381963303511,364,10363,0.5,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,study=10X,CD8+ T cells,knn_distance,0.6824044934539297,350,10377,0.4,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,study=10X,CD8+ T cells,classifier_uncertainty,0.6990686821129145,350,10377,0.4,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,study=10X,Monocyte-derived dendritic cells,knn_distance,0.6918877234666708,182,10545,0.5,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.8230352388247125,182,10545,0.5,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,study=10X,CD14+ Monocytes,knn_distance,0.727047929154669,3388,7339,0.5,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,study=10X,CD14+ Monocytes,classifier_uncertainty,0.7038072745547754,3388,7339,0.5,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,study=10X,CD4+ T cells,knn_distance,0.8380684358695639,2937,7790,0.3,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,study=10X,CD4+ T cells,classifier_uncertainty,0.5857548309099563,2937,7790,0.3,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,study=10X,CD20+ B cells,knn_distance,0.989774920447806,1546,9181,0.5,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,study=10X,CD20+ B cells,classifier_uncertainty,0.9248248851296332,1546,9181,0.5,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,study=10X,NKT cells,knn_distance,0.7658916810019332,1056,9671,0.5,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,study=10X,NKT cells,classifier_uncertainty,0.7812367320448828,1056,9671,0.5,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,study=10X,NK cells,knn_distance,0.9160574263247012,756,9971,0.5,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,study=10X,NK cells,classifier_uncertainty,0.4026138102083343,756,9971,0.5,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,study=10X,CD16+ Monocytes,knn_distance,0.2932368220412223,364,10363,0.5,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,study=10X,CD16+ Monocytes,classifier_uncertainty,0.5140820893860554,364,10363,0.5,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,study=10X,CD8+ T cells,knn_distance,0.6501241757182781,350,10377,0.5,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,study=10X,CD8+ T cells,classifier_uncertainty,0.5005093682457082,350,10377,0.5,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,study=10X,Monocyte-derived dendritic cells,knn_distance,0.6400080242185505,182,10545,0.5,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.7174808122176543,182,10545,0.5,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,study=10X,CD14+ Monocytes,knn_distance,0.9636947922446318,3388,7339,7.1,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,study=10X,CD14+ Monocytes,classifier_uncertainty,0.7416591432326175,3388,7339,7.1,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,study=10X,CD4+ T cells,knn_distance,0.3826825247178336,2937,7790,5.0,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,study=10X,CD4+ T cells,classifier_uncertainty,0.8079657401057639,2937,7790,5.0,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,study=10X,CD20+ B cells,knn_distance,0.7049442130684144,1546,9181,8.0,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,study=10X,CD20+ B cells,classifier_uncertainty,0.9356724184162888,1546,9181,8.0,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,study=10X,NKT cells,knn_distance,0.5101203653221285,1056,9671,5.5,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,study=10X,NKT cells,classifier_uncertainty,0.6445291080330761,1056,9671,5.5,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,study=10X,NK cells,knn_distance,0.6966622517469975,756,9971,6.0,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,study=10X,NK cells,classifier_uncertainty,0.2667154058940238,756,9971,6.0,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,study=10X,CD16+ Monocytes,knn_distance,0.9712634658596252,364,10363,9.4,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,study=10X,CD16+ Monocytes,classifier_uncertainty,0.8618856657190151,364,10363,9.4,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,study=10X,CD8+ T cells,knn_distance,0.3187351147455224,350,10377,6.5,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,study=10X,CD8+ T cells,classifier_uncertainty,0.8346782031690965,350,10377,6.5,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,study=10X,Monocyte-derived dendritic cells,knn_distance,0.932992564571512,182,10545,5.9,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.6657962473751947,182,10545,5.9,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,study=10X,CD14+ Monocytes,knn_distance,0.9726893311323936,3388,7339,0.4,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,study=10X,CD14+ Monocytes,classifier_uncertainty,0.9372282172855696,3388,7339,0.4,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,study=10X,CD4+ T cells,knn_distance,0.4011636536719111,2937,7790,0.3,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,study=10X,CD4+ T cells,classifier_uncertainty,0.8323633706204272,2937,7790,0.3,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,study=10X,CD20+ B cells,knn_distance,0.7506819162077935,1546,9181,0.5,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,study=10X,CD20+ B cells,classifier_uncertainty,0.9262216896275888,1546,9181,0.5,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,study=10X,NKT cells,knn_distance,0.5277786427244213,1056,9671,0.4,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,study=10X,NKT cells,classifier_uncertainty,0.7465659986275744,1056,9671,0.4,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,study=10X,NK cells,knn_distance,0.6778813320534312,756,9971,0.5,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,study=10X,NK cells,classifier_uncertainty,0.7277741694299712,756,9971,0.5,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,study=10X,CD16+ Monocytes,knn_distance,0.9716237395722102,364,10363,0.5,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,study=10X,CD16+ Monocytes,classifier_uncertainty,0.4315816625717233,364,10363,0.5,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,study=10X,CD8+ T cells,knn_distance,0.3395432205839838,350,10377,0.5,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,study=10X,CD8+ T cells,classifier_uncertainty,0.8073603711504839,350,10377,0.5,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,study=10X,Monocyte-derived dendritic cells,knn_distance,0.9287334761018972,182,10545,0.5,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.857135301872144,182,10545,0.5,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,study=10X,CD14+ Monocytes,knn_distance,0.914235586658136,3388,7339,0.5,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,study=10X,CD14+ Monocytes,classifier_uncertainty,0.7241701754129134,3388,7339,0.5,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,study=10X,CD4+ T cells,knn_distance,0.5310278798718313,2937,7790,0.3,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,study=10X,CD4+ T cells,classifier_uncertainty,0.697757638696757,2937,7790,0.3,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,study=10X,CD20+ B cells,knn_distance,0.9177439190814372,1546,9181,0.6,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,study=10X,CD20+ B cells,classifier_uncertainty,0.5495866301305934,1546,9181,0.6,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,study=10X,NKT cells,knn_distance,0.5254050985765002,1056,9671,0.6,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,study=10X,NKT cells,classifier_uncertainty,0.713143236339196,1056,9671,0.6,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,study=10X,NK cells,knn_distance,0.7508727691257027,756,9971,0.6,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,study=10X,NK cells,classifier_uncertainty,0.7154555751361487,756,9971,0.6,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,study=10X,CD16+ Monocytes,knn_distance,0.9862780517754944,364,10363,0.6,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,study=10X,CD16+ Monocytes,classifier_uncertainty,0.8396090062595901,364,10363,0.6,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,study=10X,CD8+ T cells,knn_distance,0.391956111730613,350,10377,0.6,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,study=10X,CD8+ T cells,classifier_uncertainty,0.7174634838034665,350,10377,0.6,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,study=10X,Monocyte-derived dendritic cells,knn_distance,0.9504613925666556,182,10545,0.5,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.6386261912577702,182,10545,0.5,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,study=10X,CD14+ Monocytes,knn_distance,0.983543647634309,3388,7339,8.0,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,study=10X,CD14+ Monocytes,classifier_uncertainty,0.7374904944923154,3388,7339,8.0,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,study=10X,CD4+ T cells,knn_distance,0.9381102204925602,2937,7790,3.5,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,study=10X,CD4+ T cells,classifier_uncertainty,0.903021299230787,2937,7790,3.5,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,study=10X,CD20+ B cells,knn_distance,0.9986384220857716,1546,9181,7.7,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,study=10X,CD20+ B cells,classifier_uncertainty,0.876187998922912,1546,9181,7.7,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,study=10X,NKT cells,knn_distance,0.8070901014592204,1056,9671,5.6,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,study=10X,NKT cells,classifier_uncertainty,0.9003292117483386,1056,9671,5.6,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,study=10X,NK cells,knn_distance,0.9645835356395982,756,9971,6.0,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,study=10X,NK cells,classifier_uncertainty,0.7451269395532759,756,9971,6.0,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,study=10X,CD16+ Monocytes,knn_distance,0.9735536826388896,364,10363,9.4,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,study=10X,CD16+ Monocytes,classifier_uncertainty,0.908737552132322,364,10363,9.4,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,study=10X,CD8+ T cells,knn_distance,0.6832042015996916,350,10377,6.7,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,study=10X,CD8+ T cells,classifier_uncertainty,0.7889248200002754,350,10377,6.7,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,study=10X,Monocyte-derived dendritic cells,knn_distance,0.824338913812598,182,10545,6.1,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.7708871972029867,182,10545,6.1,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,study=10X,CD14+ Monocytes,knn_distance,0.9860199862197284,3388,7339,0.5,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,study=10X,CD14+ Monocytes,classifier_uncertainty,0.8897869865397025,3388,7339,0.5,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,study=10X,CD4+ T cells,knn_distance,0.9612562791667376,2937,7790,0.3,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,study=10X,CD4+ T cells,classifier_uncertainty,0.5987301583138942,2937,7790,0.3,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,study=10X,CD20+ B cells,knn_distance,0.9949421671084314,1546,9181,0.5,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,study=10X,CD20+ B cells,classifier_uncertainty,0.6725833119273126,1546,9181,0.5,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,study=10X,NKT cells,knn_distance,0.861901345948368,1056,9671,0.5,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,study=10X,NKT cells,classifier_uncertainty,0.452952614501963,1056,9671,0.5,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,study=10X,NK cells,knn_distance,0.9560196792921696,756,9971,0.5,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,study=10X,NK cells,classifier_uncertainty,0.4026216371392381,756,9971,0.5,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,study=10X,CD16+ Monocytes,knn_distance,0.957996167684482,364,10363,0.5,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,study=10X,CD16+ Monocytes,classifier_uncertainty,0.7115161929646153,364,10363,0.5,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,study=10X,CD8+ T cells,knn_distance,0.7929277660760747,350,10377,0.5,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,study=10X,CD8+ T cells,classifier_uncertainty,0.6978705653987527,350,10377,0.5,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,study=10X,Monocyte-derived dendritic cells,knn_distance,0.7197234249865829,182,10545,0.5,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.8501201027516817,182,10545,0.5,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,study=10X,CD14+ Monocytes,knn_distance,0.8888649502833995,3388,7339,0.6,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,study=10X,CD14+ Monocytes,classifier_uncertainty,0.752626854187322,3388,7339,0.6,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,study=10X,CD4+ T cells,knn_distance,0.7506265289522418,2937,7790,0.4,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,study=10X,CD4+ T cells,classifier_uncertainty,0.6960385904595565,2937,7790,0.4,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,study=10X,CD20+ B cells,knn_distance,0.9966956055400426,1546,9181,0.6,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,study=10X,CD20+ B cells,classifier_uncertainty,0.9190738987500622,1546,9181,0.6,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,study=10X,NKT cells,knn_distance,0.7036726091438633,1056,9671,0.5,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,study=10X,NKT cells,classifier_uncertainty,0.8225052621395426,1056,9671,0.5,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,study=10X,NK cells,knn_distance,0.9260721170760284,756,9971,0.6,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,study=10X,NK cells,classifier_uncertainty,0.5815754577162661,756,9971,0.6,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,study=10X,CD16+ Monocytes,knn_distance,0.38781914312648663,364,10363,0.6,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,study=10X,CD16+ Monocytes,classifier_uncertainty,0.5768737679381316,364,10363,0.6,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,study=10X,CD8+ T cells,knn_distance,0.5351298889026556,350,10377,0.5,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,study=10X,CD8+ T cells,classifier_uncertainty,0.6681085918033013,350,10377,0.5,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,study=10X,Monocyte-derived dendritic cells,knn_distance,0.861605677395151,182,10545,0.6,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,study=10X,Monocyte-derived dendritic cells,classifier_uncertainty,0.7106698659330237,182,10545,0.6,0

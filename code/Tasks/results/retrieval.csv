@@ -1,0 +1,463 @@
+dataset,model,version,kind,uses_batch,variant,group,query_batch,n_query,n_types,P@1,P@10,mAP@10,eval_max_cells
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,P1,11279,30,0.8147226323855202,0.7870400853812964,0.73542116126927,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,P2,10710,30,0.7908350105256126,0.7795318951989542,0.7320102128628457,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,P3,9155,30,0.8250635568439313,0.8069176682090785,0.7617137267230214,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,P4,10629,30,0.8185384238416239,0.7778258625980594,0.7293696461954446,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,P5,13411,30,0.8331065331653463,0.8106798063768222,0.7675512213278173,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,P6,12774,30,0.83942312419473,0.8251085278939567,0.7797173066116022,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,P7,15931,30,0.78760904036084,0.7762298508918613,0.7209062916704575,0
+hao-pbmc,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,P8,16111,30,0.8116234470077032,0.7919670993339631,0.744870121341423,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,P1,11279,30,0.7927622393766393,0.7775840976417017,0.7269091667886297,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,P2,10710,30,0.7998901054760421,0.7836708634150152,0.7316619599224337,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,P3,9155,30,0.8292558159952605,0.8091843770053047,0.7654236002148559,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,P4,10629,30,0.8070427070034277,0.7737488499220092,0.7276776489632365,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,P5,13411,30,0.8265523402612055,0.8119149768841926,0.7666472096135074,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,P6,12774,30,0.8348415907307143,0.817021716362619,0.769719192569375,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,P7,15931,30,0.8056778995056344,0.7820052883056897,0.729526835546656,0
+hao-pbmc,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,P8,16111,30,0.8228442887241417,0.7979891301458076,0.7503544980061385,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,P1,11279,30,0.8427537334517884,0.8186676609743716,0.762539438162604,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,P2,10710,30,0.8227439492819499,0.8072778243280089,0.7557708554290034,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,P3,9155,30,0.8455147113357565,0.8321093879302012,0.7816411135675229,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,P4,10629,30,0.7914658897895797,0.7732567982858254,0.7176634113749323,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,P5,13411,30,0.8337411972895448,0.8216091870615533,0.7778398557635985,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,P6,12774,30,0.8369240169132763,0.8303191787200388,0.7816890379414727,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,P7,15931,30,0.8150380555804804,0.8009813635205689,0.7459022084112699,0
+hao-pbmc,scvi,as-is,baseline,True,scvi,batch-corrected,P8,16111,30,0.8435372602659766,0.8114767238770398,0.7581341786355087,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,P1,11279,30,0.830300845367434,0.8300215942868732,0.7815977105030056,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,P2,10710,30,0.8209697046806227,0.8212597913887939,0.7738096759509062,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,P3,9155,30,0.845270655662656,0.8377271183868904,0.792778678155204,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,P4,10629,30,0.8162055561407866,0.8018830758828513,0.7562750390178326,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,P5,13411,30,0.846360810576998,0.8339079895058178,0.7934912475383581,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,P6,12774,30,0.8549088161884733,0.8437289498372725,0.8022549433290291,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,P7,15931,30,0.8259445227293601,0.8073892618959646,0.7625233412307365,0
+hao-pbmc,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,P8,16111,30,0.8479323782538402,0.8338755709918438,0.7855300658553861,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,P1,11279,30,0.8162684436540116,0.7839741063502159,0.7408107239551278,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,P2,10710,30,0.7974491888354497,0.8038632568475734,0.7595427754819915,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,P3,9155,30,0.8382420614948783,0.8307783159637716,0.7829369000395522,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,P4,10629,30,0.8228693090487889,0.7952561549242705,0.7509608288205734,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,P5,13411,30,0.8200173983028128,0.8026213193549128,0.762235360870228,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,P6,12774,30,0.8413125742097372,0.8195042383921707,0.7773578837492224,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,P7,15931,30,0.8020005826190043,0.7950153993853101,0.7482121119132934,0
+hao-pbmc,scimilarity,as-is,foundation,False,scimilarity,no batch correction,P8,16111,30,0.8160169816224745,0.7993724352283242,0.7460268253166926,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,P1,11279,30,0.8162938717108944,0.7850621264970746,0.7426503268424277,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,P2,10710,30,0.7971285506323565,0.8027003888358709,0.7589520170808984,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,P3,9155,30,0.8295907979739369,0.8288737743643292,0.7826404998383868,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,P4,10629,30,0.8228139710180783,0.7965589134546136,0.7531374500045823,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,P5,13411,30,0.8211416688329402,0.8023531258057618,0.762901781905405,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,P6,12774,30,0.8473292794549945,0.819417198373755,0.778508858138783,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,P7,15931,30,0.8022044887992984,0.7952518516001326,0.7500647316641054,0
+hao-pbmc,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,P8,16111,30,0.8220251259336211,0.8040719055401778,0.7537733003243159,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,P1,11279,30,0.7923297531150747,0.7673912178372412,0.7198549382851274,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,P2,10710,30,0.7895093623374339,0.7883135010461351,0.7419924366804275,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,P3,9155,30,0.8280544426405558,0.821632133323203,0.7748174713647131,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,P4,10629,30,0.7994136678337109,0.7848691217022988,0.7362681781993462,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,P5,13411,30,0.8096414324962449,0.8061072135702914,0.7645598116445504,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,P6,12774,30,0.8466498654067924,0.830073918206125,0.7875813824369149,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,P7,15931,30,0.8083558154816851,0.790256102498308,0.7468924285343876,0
+hao-pbmc,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,P8,16111,30,0.8229922667543147,0.8039621079312208,0.7578633298128906,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,P1,11279,30,0.7049967313297547,0.6630708976682531,0.597348837306964,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,P2,10710,30,0.6926363911149231,0.6691981830245076,0.606728331481298,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,P3,9155,30,0.7231449707470028,0.687660680336897,0.6167791928468138,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,P4,10629,30,0.6837665177190106,0.66268945794946,0.5992123736978731,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,P5,13411,30,0.6859268427116703,0.6582819080998764,0.5921589164266977,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,P6,12774,30,0.7179166109262547,0.6715582545066897,0.6051295325335088,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,P7,15931,30,0.6695857443954739,0.6507277500701797,0.5823183581963625,0
+hao-pbmc,scgpt,as-is,foundation,False,scgpt,no batch correction,P8,16111,30,0.6546591155739118,0.645766520145445,0.5760424244477783,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,P1,11279,30,0.6985916747926706,0.6628272830459879,0.600014797841658,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,P2,10710,30,0.6835903423715327,0.6666769390192104,0.6078851457706798,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,P3,9155,30,0.7206849235894929,0.6840418136081514,0.6180872807373035,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,P4,10629,30,0.6921673907210172,0.6611073640414081,0.5998303215312464,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,P5,13411,30,0.6805116539534948,0.6568898586759088,0.5909078367917047,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,P6,12774,30,0.7231990373348681,0.6783012490946027,0.612619031993625,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,P7,15931,30,0.6617915338967539,0.6484842405154461,0.5809624764991549,0
+hao-pbmc,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,P8,16111,30,0.6603315143990822,0.6475689647945972,0.5780153961991004,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,P1,11279,30,0.700018229160839,0.66273206468304,0.5977634016797099,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,P2,10710,30,0.6910759840003902,0.66004602822489,0.594686308817127,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,P3,9155,30,0.7107312991314583,0.6884256189661188,0.6197426538799503,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,P4,10629,30,0.6771659559991446,0.6470985306428993,0.5801943842209955,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,P5,13411,30,0.6789766617483302,0.6693752872215349,0.6035732227614496,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,P6,12774,30,0.698526148374704,0.6858125975042977,0.6135877909264978,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,P7,15931,30,0.6682977325928474,0.6545858381579035,0.5897816446975569,0
+hao-pbmc,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,P8,16111,30,0.6898836302646718,0.6670705576272159,0.5995053184518475,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,P1,11279,30,0.7719602020997625,0.7242766889852772,0.6684123679042685,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,P2,10710,30,0.7748591846260526,0.737052664903963,0.6851289092769026,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,P3,9155,30,0.8039521681312112,0.7782242993838268,0.7215251916924179,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,P4,10629,30,0.7651855727697706,0.7274627953193034,0.6728726307294625,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,P5,13411,30,0.7682012553778712,0.7365935206702265,0.681561889828767,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,P6,12774,30,0.8058266956374336,0.7628865764309065,0.7046033475499474,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,P7,15931,30,0.7584316489038792,0.7194292255011069,0.6610698080473266,0
+hao-pbmc,geneformer,as-is,foundation,False,geneformer,no batch correction,P8,16111,30,0.7696432542805122,0.7253656019293001,0.6645515889172132,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,P1,11279,30,0.7364550510578596,0.7004825668584186,0.6412069766337414,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,P2,10710,30,0.7550997118057218,0.7209370412620608,0.6647565419221908,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,P3,9155,30,0.7861295164189701,0.7530066447441899,0.69190045507163,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,P4,10629,30,0.7596821000040616,0.7107564944544038,0.6553870063775972,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,P5,13411,30,0.7570049549672322,0.7123452518208085,0.6573805750179633,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,P6,12774,30,0.7776347152820635,0.7449707326586271,0.6871367171069868,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,P7,15931,30,0.7520390045874203,0.706598856083049,0.6517758073205232,0
+hao-pbmc,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,P8,16111,30,0.7431604243095999,0.7088516115711488,0.6468239241949421,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,P1,11279,30,0.7171319108821184,0.6855322314500909,0.6280448770641931,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,P2,10710,30,0.7476600672747692,0.7334706507183893,0.6752841867084212,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,P3,9155,30,0.7998947100144674,0.7587297356891085,0.7046464126773182,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,P4,10629,30,0.7506824617864802,0.7221517174540881,0.6657583469013384,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,P5,13411,30,0.7830286295922003,0.738318764196841,0.6832204030245408,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,P6,12774,30,0.779729529862014,0.7443534211193069,0.6878558595706665,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,P7,15931,30,0.7595435572028618,0.7223123184395648,0.6673225861083283,0
+hao-pbmc,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,P8,16111,30,0.7884577561949331,0.7412701468845373,0.6852368450776629,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,P1,11279,30,0.8135440733077967,0.8016218479134684,0.7542082581851618,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,P2,10710,30,0.8028261601574642,0.7994307334187561,0.7476575010987112,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,P3,9155,30,0.8260180398417305,0.822575822032966,0.771411564994605,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,P4,10629,30,0.8063054814668031,0.78626804308525,0.738553073162341,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,P5,13411,30,0.8075103462812084,0.7897192704526075,0.744107959928763,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,P6,12774,30,0.8113727457409508,0.7958215445942965,0.7444597431476268,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,P7,15931,30,0.7880126270377552,0.766957743747368,0.7197873532817962,0
+hao-pbmc,uce,as-is,foundation,False,uce,no batch correction,P8,16111,30,0.8006568778055402,0.7794523154693398,0.726458217617561,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,P1,11279,30,0.8111258941817286,0.7932021624441694,0.7475278688205432,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,P2,10710,30,0.8006443886218514,0.7879416187898717,0.7375520039791399,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,P3,9155,30,0.8060006257221037,0.8094932417640359,0.7579610570815488,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,P4,10629,30,0.8019158327223455,0.7832091730141185,0.738646782566755,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,P5,13411,30,0.7995071228294007,0.7809295213126579,0.7341351469793874,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,P6,12774,30,0.7983633507294348,0.790562211651803,0.7432686883310659,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,P7,15931,30,0.784477470392477,0.7712805952109616,0.7252973351003188,0
+hao-pbmc,uce,pca50,foundation,False,uce_pca50,no batch correction,P8,16111,30,0.7967728858879827,0.7786206735032858,0.7281465469709673,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,P1,11279,30,0.8083434011484159,0.7863990866602785,0.738302060800024,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,P2,10710,30,0.7967708928310083,0.7844955599419857,0.7334417719135469,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,P3,9155,30,0.8043924976154836,0.8094273791969561,0.7577734966872874,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,P4,10629,30,0.8117643899260438,0.7841147228054108,0.7380653171702767,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,P5,13411,30,0.7959248178035233,0.785106577947221,0.7358243527601994,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,P6,12774,30,0.8128518564312981,0.7919507789767138,0.7424569417333912,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,P7,15931,30,0.8007773374291729,0.7735164501431947,0.727024643420383,0
+hao-pbmc,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,P8,16111,30,0.7953403125411648,0.7906831938739223,0.7454279870700522,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,P1,11279,30,0.811626087897659,0.7870567839189043,0.7342175590113615,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,P2,10710,30,0.802974438877143,0.7790799245674952,0.7322046334258461,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,P3,9155,30,0.8374474664709708,0.8110284763224175,0.7626003737478518,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,P4,10629,30,0.7655642321758069,0.7620496548836092,0.7110206931811263,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,P5,13411,30,0.8082374963641897,0.7894806659926025,0.738772978834326,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,P6,12774,30,0.8322480613670125,0.7970092593289684,0.749314435405932,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,P7,15931,30,0.8091743641033736,0.7685652765399539,0.7169890246215878,0
+hao-pbmc,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,P8,16111,30,0.82519917092603,0.7827453239340769,0.7290742158543186,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,P1,11279,30,0.7957963290024396,0.7573106477694921,0.7035966177522447,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,P2,10710,30,0.7822387030077612,0.751039638063099,0.6991650398111003,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,P3,9155,30,0.8054453946522107,0.78968169101905,0.7380208790942571,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,P4,10629,30,0.7603808419699375,0.7351204960356069,0.6833234248632305,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,P5,13411,30,0.7937991909125326,0.768176413109282,0.7181087315077207,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,P6,12774,30,0.80462244648491,0.7883772926063879,0.7355958765170966,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,P7,15931,30,0.7996177405688488,0.754398549395683,0.7026830444988252,0
+hao-pbmc,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,P8,16111,30,0.801573072639198,0.7588693675553951,0.7051906609958228,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,P1,11279,30,0.7738056583531546,0.7383306688146656,0.681700760383609,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,P2,10710,30,0.7688090158889387,0.7522746546153343,0.6970152701520272,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,P3,9155,30,0.7899028729918028,0.7733187774280061,0.717221482540055,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,P4,10629,30,0.7491659355544508,0.7292071327581698,0.6771132506589661,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,P5,13411,30,0.8030017435325578,0.7649365267444072,0.7127261470604057,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,P6,12774,30,0.7947137391054339,0.7671739837766718,0.717567715203677,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,P7,15931,30,0.7895397575347448,0.7574310883803789,0.7044641106161794,0
+hao-pbmc,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,P8,16111,30,0.8216590857380625,0.787928412778528,0.7360837078074165,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,P1,11279,30,0.8753620878749969,0.8398935879326491,0.8022201098780565,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,P2,10710,30,0.8588923044175678,0.8368528520517411,0.8007660521718454,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,P3,9155,30,0.8731347598728242,0.8696003254455487,0.8344116820422306,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,P4,10629,30,0.8315557054376815,0.811087549084909,0.7696171095663676,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,P5,13411,30,0.854870279434605,0.8344717414842762,0.7992975630693203,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,P6,12774,30,0.8575321404955186,0.8381469363662751,0.8015202536728698,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,P7,15931,30,0.81965425689426,0.7937913177327204,0.7527761985364793,0
+hao-pbmc,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,P8,16111,30,0.8479452435008775,0.814897383950045,0.7722045803594031,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,P1,11279,30,0.8675662239701261,0.8256917749617683,0.7898706274759438,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,P2,10710,30,0.843050351673787,0.8213008102501944,0.7828838090968416,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,P3,9155,30,0.8493920389276253,0.8488604512266499,0.8116291253076268,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,P4,10629,30,0.8117737469657571,0.7936641731626727,0.752422628793889,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,P5,13411,30,0.8266569277155287,0.8141415639423911,0.7780575689338535,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,P6,12774,30,0.8259468289884545,0.8236637901030721,0.7867375453782733,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,P7,15931,30,0.8066495366601888,0.7867229294655458,0.7439188304691718,0
+hao-pbmc,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,P8,16111,30,0.8334758640104775,0.8070643685333483,0.7659764426681969,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,P1,11279,30,0.8443185941713545,0.8258572694454682,0.7848188540586922,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,P2,10710,30,0.8453412929367713,0.8310997584069375,0.7893725972567791,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,P3,9155,30,0.8673698601543374,0.8452711249033367,0.8066957635345536,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,P4,10629,30,0.8207232405774132,0.8068860783323258,0.7676858186943419,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,P5,13411,30,0.8560700091680284,0.8306713329104841,0.7966727934752625,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,P6,12774,30,0.8454271183139789,0.8260701286098099,0.787077941427195,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,P7,15931,30,0.8290547769991015,0.8073709084118499,0.7661278919801674,0
+hao-pbmc,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,P8,16111,30,0.8460768098680158,0.8282729849711818,0.790349880692233,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,CD45+,17103,7,0.9077206281195784,0.8980014359596575,0.8831513158036104,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,Cells,10232,8,0.8709610998314553,0.9034079163682296,0.8691117845848555,0
+heart-atlas,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,Nuclei,39100,8,0.9396189174526628,0.927450684348878,0.9139091126937844,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,CD45+,17103,7,0.9058276195150452,0.89710314544847,0.8822891572638895,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,Cells,10232,8,0.9529109142730404,0.9507228450523372,0.9317137630467032,0
+heart-atlas,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,Nuclei,39100,8,0.9374348610322336,0.9269931924594336,0.9087852648294844,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,CD45+,17103,7,0.9002045624705314,0.8907243039708624,0.8663181935814961,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,Cells,10232,8,0.928308336386704,0.9357115956191182,0.9085283128107916,0
+heart-atlas,scvi,as-is,baseline,True,scvi,batch-corrected,Nuclei,39100,8,0.8783774194642451,0.8708692891879803,0.8285949301800787,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,CD45+,17103,7,0.8955259646283953,0.8942523381294363,0.8696676377885731,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,Cells,10232,8,0.907732375435732,0.9218266099766456,0.8935146937909303,0
+heart-atlas,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,Nuclei,39100,8,0.936225915987292,0.9233523869557632,0.9010673181080886,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,CD45+,17103,7,0.8801107241524972,0.8639876401084449,0.8429195670572707,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,Cells,10232,8,0.9155242845495152,0.9276175901890896,0.8991334363158134,0
+heart-atlas,scimilarity,as-is,foundation,False,scimilarity,no batch correction,Nuclei,39100,8,0.8666206965727009,0.8650107449111668,0.83301374483303,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,CD45+,17103,7,0.89246090004461,0.8785832622874847,0.8587232206361248,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,Cells,10232,8,0.90784187051988,0.928449951085556,0.8987911664530677,0
+heart-atlas,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,Nuclei,39100,8,0.8784885917304306,0.8798781670203605,0.8478175093535048,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,CD45+,17103,7,0.822698371170883,0.7766440385501082,0.7455270146460189,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,Cells,10232,8,0.8742983235066605,0.8737983506777229,0.8415875470159044,0
+heart-atlas,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,Nuclei,39100,8,0.8997070202602797,0.8913996317935943,0.8646542048858301,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,CD45+,17103,7,0.8640655703173763,0.8494163473712023,0.8238120509066275,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,Cells,10232,8,0.8651996102438941,0.8952284596492945,0.8539588070604698,0
+heart-atlas,scgpt,as-is,foundation,False,scgpt,no batch correction,Nuclei,39100,8,0.8100283548822818,0.7751295398516347,0.740939660279093,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,CD45+,17103,7,0.8579128722267905,0.8446970151078622,0.820769299390756,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,Cells,10232,8,0.8664578570875954,0.8874574292901336,0.8457067037726049,0
+heart-atlas,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,Nuclei,39100,8,0.8356330405192813,0.8061506674663882,0.7730610979985925,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,CD45+,17103,7,0.8612042564451984,0.8498875440377527,0.8271308596569132,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,Cells,10232,8,0.8987285104870191,0.907464271908724,0.8768675885327857,0
+heart-atlas,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,Nuclei,39100,8,0.8751730843668825,0.8660720000918627,0.8354336332124856,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,CD45+,17103,7,0.8475443748342731,0.8210331361949302,0.7911800949154173,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,Cells,10232,8,0.8588947179383584,0.8449695494929477,0.8113504040957626,0
+heart-atlas,geneformer,as-is,foundation,False,geneformer,no batch correction,Nuclei,39100,8,0.6033092379095638,0.4783353994754386,0.4075985099860143,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,CD45+,17103,7,0.8328802185159404,0.79104476073315,0.7573543054096438,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,Cells,10232,8,0.8114422776814968,0.7771388793346481,0.74995709990051,0
+heart-atlas,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,Nuclei,39100,8,0.6342108933758646,0.5270318728957999,0.4720309966483204,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,CD45+,17103,7,0.8203395767938657,0.7879888316838191,0.7558794452508302,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,Cells,10232,8,0.8212533401527654,0.795488137139005,0.7571219513759652,0
+heart-atlas,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,Nuclei,39100,8,0.6898757543411869,0.6231010048352845,0.5719922442765435,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,CD45+,17103,7,0.8829410697318422,0.871943776514308,0.8470060541637366,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,Cells,10232,8,0.8683883148318695,0.8961468317764862,0.8600480821224071,0
+heart-atlas,uce,as-is,foundation,False,uce,no batch correction,Nuclei,39100,8,0.8975412022590927,0.8882655694851361,0.8657863037702418,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,CD45+,17103,7,0.8894652000531179,0.8815728626521618,0.8578497952869417,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,Cells,10232,8,0.8565202435458186,0.8696891476945291,0.8452532340025998,0
+heart-atlas,uce,pca50,foundation,False,uce_pca50,no batch correction,Nuclei,39100,8,0.9170028397517668,0.9056811081681652,0.8866707824301725,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,CD45+,17103,7,0.8964042209446687,0.8879960886761121,0.8666383942476309,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,Cells,10232,8,0.8776579773985396,0.8837652169029826,0.8570251935048181,0
+heart-atlas,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,Nuclei,39100,8,0.8916771147297489,0.8711593924585084,0.8393075990339451,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,CD45+,17103,7,0.8778484329484285,0.8742961359305126,0.8506167065872834,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,Cells,10232,8,0.9002795559153709,0.9313967519373426,0.8997539631398097,0
+heart-atlas,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,Nuclei,39100,8,0.8816070140131796,0.8591431762668533,0.8288248510906634,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,CD45+,17103,7,0.8848223874945822,0.8760664356020672,0.8537793466578248,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,Cells,10232,8,0.8986875963258539,0.9225844965182668,0.886725419961451,0
+heart-atlas,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,Nuclei,39100,8,0.8825054845638518,0.8296635844263053,0.7987893066505014,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,CD45+,17103,7,0.8763842804877531,0.8451201301415255,0.8187889284796717,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,Cells,10232,8,0.9121816716739158,0.9181004746559815,0.8902689389885794,0
+heart-atlas,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,Nuclei,39100,8,0.8153372444376451,0.8050142161264531,0.772845875500919,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,CD45+,17103,7,0.8962449582043688,0.8750609593484443,0.8535337397335151,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,Cells,10232,8,0.8629829977847046,0.885884232142498,0.8531793051321919,0
+heart-atlas,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,Nuclei,39100,8,0.9067627804374792,0.881091892830042,0.8586206075768028,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,CD45+,17103,7,0.8948506306768371,0.874220249843224,0.8535921156151284,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,Cells,10232,8,0.8558365833540376,0.8778283541228766,0.8495590419455293,0
+heart-atlas,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,Nuclei,39100,8,0.8841293023684618,0.8842979667273683,0.8574422639601097,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,CD45+,17103,7,0.8866095163990476,0.8766158391956598,0.8583873673729555,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,Cells,10232,8,0.9042126826691872,0.9306535043182258,0.8981911245066518,0
+heart-atlas,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,Nuclei,39100,8,0.9288065912902248,0.9210711695021344,0.9022939615042068,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,10X,10727,12,0.7774259957174184,0.7760629300229879,0.7100718464397205,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,Freytag,3347,9,0.7742601676377485,0.747867517247711,0.6951926558068617,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,Oetjen_A,2586,16,0.7639485335132761,0.7691499410593288,0.7039048545110491,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,Oetjen_P,3265,15,0.7391427839656143,0.7201531895130245,0.6640550086468694,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,Oetjen_U,3730,16,0.7211552981268501,0.7191357134034851,0.664829374272165,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,Sun_sample1_CS,1725,8,0.8281188819135664,0.820611164030541,0.7722720953277207,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,Sun_sample2_KC,2281,9,0.7514534093116662,0.7708264228117083,0.7160618841191986,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,Sun_sample3_TB,2403,9,0.7661097845843456,0.7762101283332618,0.7183229201386843,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,Sun_sample4_TC,2420,9,0.7771928958148697,0.7730711623641695,0.7133525578926356,0
+immune-all-human,hvg_pca,as-is,baseline,False,hvg_pca,no batch correction,Villani,1022,4,0.6093794282966154,0.7221442233421451,0.6451837694441265,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,10X,10727,12,0.7586831174506785,0.7543162012356636,0.6843490009846943,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,Freytag,3347,9,0.7150808379265596,0.7093313686658078,0.6461597976808755,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,Oetjen_A,2586,16,0.7246526847256707,0.7237049406245021,0.6499401530474611,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,Oetjen_P,3265,15,0.6976480813012615,0.699826135698249,0.6338419767212419,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,Oetjen_U,3730,16,0.7006717313736236,0.6863187857877499,0.6240313487823158,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,Sun_sample1_CS,1725,8,0.7813747623781233,0.763878090002469,0.695719264161835,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,Sun_sample2_KC,2281,9,0.7206971912119425,0.719361896206543,0.6491466856125718,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,Sun_sample3_TB,2403,9,0.7408962596490767,0.7309311512205005,0.6660292092654438,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,Sun_sample4_TC,2420,9,0.767011004771873,0.7477925921286225,0.6857421810820044,0
+immune-all-human,hvg_pca_harmony,as-is,baseline,True,hvg_pca_harmony,batch-corrected,Villani,1022,4,0.6887834390157114,0.6953298844357017,0.657385113409299,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,10X,10727,12,0.84584313272737,0.8476555738292757,0.7956439271377652,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,Freytag,3347,9,0.8560153615746106,0.8516517327071809,0.8216482716808241,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,Oetjen_A,2586,16,0.8556461334539249,0.8390178494004439,0.7877826355775268,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,Oetjen_P,3265,15,0.7694927273028302,0.7689648601640812,0.7303506224930342,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,Oetjen_U,3730,16,0.8180258372412147,0.8011011602712413,0.7631884598978331,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,Sun_sample1_CS,1725,8,0.8885192474751821,0.8849987927197729,0.8508626290439076,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,Sun_sample2_KC,2281,9,0.8858308919040723,0.8768332605319393,0.846134283960432,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,Sun_sample3_TB,2403,9,0.8663910465653362,0.8706261167116283,0.8306861260625877,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,Sun_sample4_TC,2420,9,0.9008161856103808,0.8890929949489634,0.8556677654153061,0
+immune-all-human,scvi,as-is,baseline,True,scvi,batch-corrected,Villani,1022,4,0.6281254016143771,0.6200328057197316,0.5803594773596272,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,10X,10727,12,0.8204285330148267,0.8248319965043889,0.7550750420903922,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,Freytag,3347,9,0.8195963539616955,0.827487901898482,0.7793146721784724,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,Oetjen_A,2586,16,0.83798513031847,0.8380044433408866,0.7832755713521661,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,Oetjen_P,3265,15,0.763803374178471,0.7764456998833282,0.732154417400823,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,Oetjen_U,3730,16,0.7795539532604121,0.7802096553188074,0.734461407208619,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,Sun_sample1_CS,1725,8,0.8402284854429429,0.862024829297674,0.8147383802851842,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,Sun_sample2_KC,2281,9,0.8764264289140122,0.8704876071115056,0.8284153435010225,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,Sun_sample3_TB,2403,9,0.8631888153312091,0.8595054677651455,0.8086795501059261,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,Sun_sample4_TC,2420,9,0.8666974494648996,0.8674173878891981,0.8189988868301127,0
+immune-all-human,scdreamer,as-is,baseline,True,scdreamer,batch-corrected,Villani,1022,4,0.6832492811580173,0.6845484252553721,0.6630871999532786,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,10X,10727,12,0.8616039638392136,0.8491880523592616,0.8013314157657185,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,Freytag,3347,9,0.8447602644928538,0.8483686736861691,0.8163237451842305,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,Oetjen_A,2586,16,0.8393223714546203,0.8442778666752054,0.7944512327961033,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,Oetjen_P,3265,15,0.735462763291028,0.751914658566798,0.7094709406922891,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,Oetjen_U,3730,16,0.821337728222796,0.8107783019923316,0.7763788820116244,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,Sun_sample1_CS,1725,8,0.8661606866596937,0.8784422672594749,0.8482191428526075,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,Sun_sample2_KC,2281,9,0.8256274500409181,0.8618185241043526,0.8201756389791961,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,Sun_sample3_TB,2403,9,0.8709220545547244,0.8693588952819291,0.8313950467810738,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,Sun_sample4_TC,2420,9,0.8687669075559977,0.8749207440784209,0.8443622182133146,0
+immune-all-human,scimilarity,as-is,foundation,False,scimilarity,no batch correction,Villani,1022,4,0.8040815560341072,0.7717289294424893,0.7487566912760271,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,10X,10727,12,0.848035122879935,0.8509062643153058,0.8045170787973325,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,Freytag,3347,9,0.8456737018376097,0.8491987747534843,0.817244865392062,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,Oetjen_A,2586,16,0.8517050483659678,0.8510408314292116,0.8027703366655699,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,Oetjen_P,3265,15,0.7468725893005523,0.7577933349276249,0.7176968753299278,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,Oetjen_U,3730,16,0.8215449396850003,0.8118692440796431,0.7786968914071444,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,Sun_sample1_CS,1725,8,0.8618936519053708,0.8789652249735871,0.8492522019138404,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,Sun_sample2_KC,2281,9,0.8129323220599698,0.8621121290610292,0.818288359987362,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,Sun_sample3_TB,2403,9,0.8734972361071661,0.8695241396143557,0.8325272109421306,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,Sun_sample4_TC,2420,9,0.8742474605787712,0.8757240987602831,0.8453955340090962,0
+immune-all-human,scimilarity,pca50,foundation,False,scimilarity_pca50,no batch correction,Villani,1022,4,0.8060522031902784,0.7725816967621563,0.7516025909063626,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,10X,10727,12,0.8099460921194033,0.8361161647502294,0.7851834544603472,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,Freytag,3347,9,0.8542536491085918,0.838914027498683,0.8099293140731226,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,Oetjen_A,2586,16,0.8434906285249708,0.8066753330526203,0.7731842975350749,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,Oetjen_P,3265,15,0.6702722141213401,0.683160598342904,0.6376562350075936,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,Oetjen_U,3730,16,0.8183575646512249,0.8141005453963792,0.7786146687378092,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,Sun_sample1_CS,1725,8,0.8758340301675618,0.8706110111236526,0.8439117217726836,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,Sun_sample2_KC,2281,9,0.8818012766410298,0.8808236039259011,0.8550979919652293,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,Sun_sample3_TB,2403,9,0.8766249858832528,0.8693149434481047,0.826844876927049,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,Sun_sample4_TC,2420,9,0.8905591448108946,0.8848520243697795,0.852295917117345,0
+immune-all-human,scimilarity,pca50+harmony,foundation,True,scimilarity_pca50_harmony,batch-corrected,Villani,1022,4,0.5489824563774663,0.5567354331254463,0.5420632011414361,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,10X,10727,12,0.8023069950012522,0.7959607666337166,0.728744404738069,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,Freytag,3347,9,0.8263379691503288,0.8140016943651109,0.7855016067517231,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,Oetjen_A,2586,16,0.8177053898653681,0.8192649709021728,0.7663439944130201,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,Oetjen_P,3265,15,0.7762329844707996,0.7720105136272754,0.7326366876313227,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,Oetjen_U,3730,16,0.7816155802387637,0.7772082996450007,0.7320053685584268,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,Sun_sample1_CS,1725,8,0.8380996441272468,0.8467779871551058,0.8125218545407715,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,Sun_sample2_KC,2281,9,0.8168791579508861,0.8127913298589396,0.7734727525208115,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,Sun_sample3_TB,2403,9,0.8368003380980326,0.8172694970877854,0.7698121240814806,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,Sun_sample4_TC,2420,9,0.8295028267239787,0.8277133473805598,0.7872042259957942,0
+immune-all-human,scgpt,as-is,foundation,False,scgpt,no batch correction,Villani,1022,4,0.6721802402643933,0.7071133446469042,0.6501362223412757,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,10X,10727,12,0.7976839741536459,0.791901016496129,0.7243699816097093,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,Freytag,3347,9,0.8215587256203671,0.8127202528900788,0.7856762726357283,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,Oetjen_A,2586,16,0.8162147003848046,0.826546855561483,0.7729690238647704,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,Oetjen_P,3265,15,0.7776361396232919,0.7761675523206989,0.7347971597781079,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,Oetjen_U,3730,16,0.7891574441842236,0.7860746453467075,0.7419552531455239,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,Sun_sample1_CS,1725,8,0.8511465172745043,0.8561468886889481,0.8211087933286605,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,Sun_sample2_KC,2281,9,0.8015581044731499,0.8093705890486557,0.7683086609955699,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,Sun_sample3_TB,2403,9,0.8331855443350142,0.8183987214679123,0.7733547114064492,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,Sun_sample4_TC,2420,9,0.8266876407263616,0.828286154338617,0.787441294908851,0
+immune-all-human,scgpt,pca50,foundation,False,scgpt_pca50,no batch correction,Villani,1022,4,0.6607583484547157,0.7188644213356948,0.6638694734596398,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,10X,10727,12,0.7852561686662639,0.7986064325715745,0.7345594921615022,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,Freytag,3347,9,0.8335758400215573,0.8223313556577262,0.7840035890426134,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,Oetjen_A,2586,16,0.8187045850058652,0.8088077619318834,0.7507317608849493,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,Oetjen_P,3265,15,0.7782082387731272,0.7712526123522996,0.7292482725170661,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,Oetjen_U,3730,16,0.7807681940806014,0.7731042932889259,0.725617709301436,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,Sun_sample1_CS,1725,8,0.8579403762888591,0.8496407926916503,0.8069058621489749,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,Sun_sample2_KC,2281,9,0.8595216820722785,0.8411516269164396,0.7967787860244262,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,Sun_sample3_TB,2403,9,0.8151531120772492,0.8132284113650705,0.7552379660033082,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,Sun_sample4_TC,2420,9,0.8186622704112911,0.8260506317989623,0.7717988788433677,0
+immune-all-human,scgpt,pca50+harmony,foundation,True,scgpt_pca50_harmony,batch-corrected,Villani,1022,4,0.695033720590367,0.6898756371359335,0.6666578653542536,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,10X,10727,12,0.7925728582690317,0.8016370589995292,0.7303582246409137,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,Freytag,3347,9,0.8431558610286145,0.8322892312415554,0.8016445396477838,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,Oetjen_A,2586,16,0.8232111541806776,0.8195114431880042,0.7620400272521707,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,Oetjen_P,3265,15,0.7671456312940922,0.7752344581278028,0.7267814345084052,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,Oetjen_U,3730,16,0.8095164430978992,0.7944214020695572,0.7574737282826465,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,Sun_sample1_CS,1725,8,0.8296650965441368,0.848519930171771,0.817283845725473,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,Sun_sample2_KC,2281,9,0.7866427833572147,0.8130187564048881,0.7767561092119025,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,Sun_sample3_TB,2403,9,0.8523367975039697,0.8479618375414503,0.8047797731053373,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,Sun_sample4_TC,2420,9,0.8655410126184865,0.8606223647149449,0.828782727921062,0
+immune-all-human,geneformer,as-is,foundation,False,geneformer,no batch correction,Villani,1022,4,0.3902134786408729,0.2911054111179664,0.217366686394258,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,10X,10727,12,0.8378031432535348,0.7716645692057057,0.7079285098347109,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,Freytag,3347,9,0.8400300636045793,0.832482634360875,0.8022324102394146,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,Oetjen_A,2586,16,0.8257405058889828,0.8198838164446978,0.7642657939552236,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,Oetjen_P,3265,15,0.7624888932884206,0.7651256227376408,0.7172217663078229,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,Oetjen_U,3730,16,0.8080077101414495,0.7922764716792625,0.7568428859597294,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,Sun_sample1_CS,1725,8,0.8341768779682458,0.8477470967232469,0.8144338298308662,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,Sun_sample2_KC,2281,9,0.791376722785905,0.8078486359687872,0.7772095691732481,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,Sun_sample3_TB,2403,9,0.8558491246791389,0.847874898415411,0.8062134428267007,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,Sun_sample4_TC,2420,9,0.8704676346428096,0.8626101737588766,0.8349580406170986,0
+immune-all-human,geneformer,pca50,foundation,False,geneformer_pca50,no batch correction,Villani,1022,4,0.0336979161973755,0.2338935054617974,0.1006807614834666,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,10X,10727,12,0.7411077961159228,0.7416126968496211,0.6777727044225705,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,Freytag,3347,9,0.816751894107075,0.7829504548974283,0.7445078653535542,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,Oetjen_A,2586,16,0.8267105693158836,0.8184740671818267,0.7637544126879721,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,Oetjen_P,3265,15,0.7474513927337588,0.7333464760860583,0.6899655179484233,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,Oetjen_U,3730,16,0.8208307771863305,0.7938237600237814,0.7593066101091044,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,Sun_sample1_CS,1725,8,0.857253091966472,0.8290189927315226,0.7927034864536384,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,Sun_sample2_KC,2281,9,0.850737485254159,0.8388472838723048,0.8011736606180899,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,Sun_sample3_TB,2403,9,0.8467540401460524,0.8283398146828742,0.7815061670456221,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,Sun_sample4_TC,2420,9,0.8615089650495481,0.8644165194045595,0.8201812579907141,0
+immune-all-human,geneformer,pca50+harmony,foundation,True,geneformer_pca50_harmony,batch-corrected,Villani,1022,4,0.3314777807232791,0.3258927355082516,0.3047206556819787,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,10X,10727,12,0.8318507366226414,0.8202348371254514,0.7550446196536479,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,Freytag,3347,9,0.8240697714238541,0.8425932817972619,0.8007637353325969,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,Oetjen_A,2586,16,0.8455505287255404,0.8295943821419965,0.7774450612597092,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,Oetjen_P,3265,15,0.753643433514508,0.7549111910405222,0.7091017602056796,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,Oetjen_U,3730,16,0.7940680522537362,0.7904628602855018,0.7481590330013314,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,Sun_sample1_CS,1725,8,0.8687129157251854,0.8719096207843977,0.8396326438823538,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,Sun_sample2_KC,2281,9,0.8537582304600867,0.8709544505093809,0.8329479424352958,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,Sun_sample3_TB,2403,9,0.8419265912008723,0.8574179478788593,0.8055556929659304,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,Sun_sample4_TC,2420,9,0.880248322061075,0.876220437709152,0.8368565972912964,0
+immune-all-human,uce,as-is,foundation,False,uce,no batch correction,Villani,1022,4,0.7468331486203593,0.7564727901006703,0.7358763303319356,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,10X,10727,12,0.8381924157518874,0.8386212213513612,0.7814762750769663,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,Freytag,3347,9,0.8397689649412847,0.8402008335123733,0.8032631214110568,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,Oetjen_A,2586,16,0.8399532692031486,0.8330028066427345,0.7787923265035934,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,Oetjen_P,3265,15,0.7631296741781576,0.7567302536622121,0.7158074587131934,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,Oetjen_U,3730,16,0.8024674168657716,0.8002372569834683,0.7610767518112006,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,Sun_sample1_CS,1725,8,0.8795798952687963,0.8764956471281689,0.8433717217596006,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,Sun_sample2_KC,2281,9,0.8151292981990041,0.8575843652977289,0.8172945725007899,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,Sun_sample3_TB,2403,9,0.8400880337569185,0.8420581205621771,0.7884675106105702,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,Sun_sample4_TC,2420,9,0.8627833628853021,0.8583341406908639,0.8186071688406471,0
+immune-all-human,uce,pca50,foundation,False,uce_pca50,no batch correction,Villani,1022,4,0.7955122255961123,0.7303469960733147,0.700668166191933,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,10X,10727,12,0.8087595184268066,0.8194005796833709,0.7539390964767464,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,Freytag,3347,9,0.8395553868991983,0.8492863344204657,0.8134448100401017,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,Oetjen_A,2586,16,0.8300090530959906,0.8205988038801793,0.7649441615347824,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,Oetjen_P,3265,15,0.7684612143195496,0.7548817031615278,0.7097357440105873,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,Oetjen_U,3730,16,0.7871364006987072,0.7841153511109666,0.7408087990703544,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,Sun_sample1_CS,1725,8,0.8500623083908913,0.8594522675665377,0.8139935864521635,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,Sun_sample2_KC,2281,9,0.8658449973211733,0.8701925730324729,0.8366767549121291,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,Sun_sample3_TB,2403,9,0.8587294687384555,0.8554511930174581,0.8046321597456907,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,Sun_sample4_TC,2420,9,0.8670626853643935,0.8625484332386503,0.8171877801806607,0
+immune-all-human,uce,pca50+harmony,foundation,True,uce_pca50_harmony,batch-corrected,Villani,1022,4,0.670236182976867,0.6774691098441766,0.6476490282421311,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,10X,10727,12,0.84065621120652,0.839094104622982,0.7801450689339592,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,Freytag,3347,9,0.8476078058275469,0.8349092943132361,0.7997893909474597,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,Oetjen_A,2586,16,0.8265820651692919,0.8301003383127916,0.7754811252053464,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,Oetjen_P,3265,15,0.7844649496300947,0.7730299677567921,0.7375964237663344,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,Oetjen_U,3730,16,0.8137273646077332,0.8008247532365871,0.7640058324309815,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,Sun_sample1_CS,1725,8,0.8529317424071869,0.8689162166032001,0.8347837927946209,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,Sun_sample2_KC,2281,9,0.7822098438496025,0.8304775505359141,0.7802777915201828,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,Sun_sample3_TB,2403,9,0.854416451734402,0.8533399374375773,0.8119281381334957,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,Sun_sample4_TC,2420,9,0.8694297375066976,0.8640335656312026,0.8338937329004883,0
+immune-all-human,transcriptformer,as-is,foundation,False,transcriptformer,no batch correction,Villani,1022,4,0.1119145499761224,0.1800092283376417,0.1171152530485496,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,10X,10727,12,0.8538797306336087,0.8200885929916059,0.7621602550334662,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,Freytag,3347,9,0.8511599223645585,0.8301066548558701,0.7953392018189562,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,Oetjen_A,2586,16,0.831954563044556,0.8359692550723904,0.7838554327264352,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,Oetjen_P,3265,15,0.7843052929828239,0.7718479227793156,0.733946969183098,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,Oetjen_U,3730,16,0.8094834900077172,0.7968102732719922,0.7610896426812579,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,Sun_sample1_CS,1725,8,0.8585880396445074,0.8684144979923774,0.8362309833490499,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,Sun_sample2_KC,2281,9,0.8047073701528854,0.8306137677629559,0.7861593416014838,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,Sun_sample3_TB,2403,9,0.8600051990607649,0.848570188000139,0.8060166587550123,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,Sun_sample4_TC,2420,9,0.8645084953198354,0.8597589948267402,0.8280002378856037,0
+immune-all-human,transcriptformer,pca50,foundation,False,transcriptformer_pca50,no batch correction,Villani,1022,4,0.0018726591760299,0.0184376210771019,0.0087076449235253,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,10X,10727,12,0.82827722351022,0.8434769467965474,0.7901475897575244,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,Freytag,3347,9,0.8455426427581288,0.8239375931717944,0.7864090134377376,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,Oetjen_A,2586,16,0.8409915172656091,0.8308787117643037,0.7823931119456944,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,Oetjen_P,3265,15,0.7366508617758016,0.7343856593000556,0.6916243430793749,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,Oetjen_U,3730,16,0.7937659381381376,0.7730676584117159,0.7308971207299334,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,Sun_sample1_CS,1725,8,0.8690682149828903,0.8491332255149955,0.8127928719708386,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,Sun_sample2_KC,2281,9,0.8541553892116797,0.8545427845597569,0.8177175940438337,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,Sun_sample3_TB,2403,9,0.8348667545501844,0.8336739642822926,0.7825149873918344,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,Sun_sample4_TC,2420,9,0.8748067000515147,0.8529738141567912,0.8134584839969778,0
+immune-all-human,transcriptformer,pca50+harmony,foundation,True,transcriptformer_pca50_harmony,batch-corrected,Villani,1022,4,0.0023408239700374,0.0022471910112359,0.0021815922061708,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,10X,10727,12,0.818971170808545,0.8262584432646424,0.7571328002856612,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,Freytag,3347,9,0.8620082612834258,0.8614489215889485,0.8366870193501076,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,Oetjen_A,2586,16,0.8349234243544016,0.8448777064739633,0.7928678297711436,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,Oetjen_P,3265,15,0.7872907042863537,0.7797664253664656,0.746547384331804,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,Oetjen_U,3730,16,0.8136066401536659,0.8071692482871,0.7725070786858718,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,Sun_sample1_CS,1725,8,0.8653586132042698,0.8768486069371517,0.8466695969326935,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,Sun_sample2_KC,2281,9,0.7912641273919394,0.8290785048260431,0.7858306231759608,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,Sun_sample3_TB,2403,9,0.8876139639181143,0.87795573526955,0.8438344218575546,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,Sun_sample4_TC,2420,9,0.8794552549657539,0.8806560033442298,0.8537684111596101,0
+immune-all-human,tahoe_x1,as-is,foundation,False,tahoe_x1,no batch correction,Villani,1022,4,0.7339221622530778,0.7557609611381924,0.7320515351909085,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,10X,10727,12,0.7974559756527569,0.8219941504858119,0.7544428105542124,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,Freytag,3347,9,0.8673501422414392,0.859781133530314,0.8359244346696671,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,Oetjen_A,2586,16,0.842908300813937,0.8539137766393907,0.8047310026251878,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,Oetjen_P,3265,15,0.7815646370625814,0.7748295371859506,0.74281921201171,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,Oetjen_U,3730,16,0.8151090946249855,0.8166476547180055,0.7839145407053614,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,Sun_sample1_CS,1725,8,0.8528218417980583,0.8784215951560349,0.8482173287173597,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,Sun_sample2_KC,2281,9,0.7971938055036735,0.8343953519937739,0.7902098102116755,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,Sun_sample3_TB,2403,9,0.8844752051104587,0.8744699039319777,0.8393781302180715,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,Sun_sample4_TC,2420,9,0.8875215866330295,0.8798423613335641,0.8543899021368776,0
+immune-all-human,tahoe_x1,pca50,foundation,False,tahoe_x1_pca50,no batch correction,Villani,1022,4,0.5663555454438969,0.7019746492706089,0.6144564351223747,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,10X,10727,12,0.8093092241605001,0.8252456808506423,0.7740877404865366,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,Freytag,3347,9,0.8522972850138372,0.8492363699099389,0.820526203276853,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,Oetjen_A,2586,16,0.8139186918200563,0.82198823341772,0.7683572131272299,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,Oetjen_P,3265,15,0.7508727463593393,0.7421612143400065,0.7061464034214456,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,Oetjen_U,3730,16,0.8277893566263973,0.8108272586468382,0.7752216154896058,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,Sun_sample1_CS,1725,8,0.8882926221335992,0.8776289908993089,0.850707967108266,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,Sun_sample2_KC,2281,9,0.881816626217894,0.8751477047415136,0.8479598784311988,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,Sun_sample3_TB,2403,9,0.8911967428835994,0.8808904545006929,0.8426854246365258,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,Sun_sample4_TC,2420,9,0.8823535933285178,0.8776764378628985,0.8409445919731885,0
+immune-all-human,tahoe_x1,pca50+harmony,foundation,True,tahoe_x1_pca50_harmony,batch-corrected,Villani,1022,4,0.5949912373967184,0.5914343938561161,0.5824212355000077,0

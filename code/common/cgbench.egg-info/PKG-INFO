@@ -1,0 +1,11 @@
+Metadata-Version: 2.4
+Name: cgbench
+Version: 0.1.0
+Summary: Shared data loading and embedding I/O for the FM vs. baseline benchmark
+Requires-Python: >=3.10
+Requires-Dist: anndata>=0.10
+Requires-Dist: h5py>=3.8
+Requires-Dist: numpy
+Requires-Dist: pandas
+Requires-Dist: pyarrow
+Requires-Dist: scipy
